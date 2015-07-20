@@ -1,4 +1,4 @@
-* **ORB** : 
+* **[ORB]** : 
  * Underhive : 
     * [english](en_orb_rule_underhive) 
     * [français](fr_orb_rule_underhive)
@@ -6,7 +6,7 @@
     * [english](en_orb_rule_outlanders) 
     * [français](fr_orb_rule_outlanders)
 
-* **CE** : 
+* **[CE]** : 
  * Underhive: 
     * [english](en_ce_rule_underhive)
     * [français](fr_ce_rule_underhive)
