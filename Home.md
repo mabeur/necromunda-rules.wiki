@@ -3,9 +3,9 @@
 Original Rulebook
 
 ## English
-* [Base](rules/en/base)
-* [Outlanders](rules/en/outlanders)
+* [Base](en_rule_base)
+* [Outlanders](en_rule_outlanders)
 
 ## Français
-* [Base](rules/fr/base.md)
-* [Outlanders](rules/fr/outlanders.md)
+* [Base](fr_rule_base)
+* [Outlanders](fr_rule_outlanders)
