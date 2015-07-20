@@ -3,8 +3,8 @@
 Original Rulebook
 
 ## English
-* [Base](rules/en/base.md)
-* [Outlanders](rules/en/outlanders.md)
+* [Base](rules/en/base)
+* [Outlanders](rules/en/outlanders)
 
 ## Français
 * [Base](rules/fr/base.md)
