@@ -1,11 +1,14 @@
-# necromunda-rules
+# NECROMUNDA RULES
 
-Original Rulebook
+> This is a wiki to translate and archive rules of NECROMUNDA (TM) FROM GAMES WORKSHOP.
+> You can get two different set of rules : 
+* **[ORB] Original Rulebook** from [GW](https://www.google.fr/webhp#q=games%20workshop)
+* **[CE] Community Edition** from [Yaktribe](http://gaming.yaktribe.org/community/threads/community-edition.1385/) 
 
-## English
-* [Base](en_rule_base)
-* [Outlanders](en_rule_outlanders)
+## [ORB] Original Rulebook
+* underhive rule : [english](en_orb_rule_underhive) - [français](fr_orb_rule_underhive)
+* Outlanders rule : [english](en_orb_rule_outlanders) - [français](fr_orb_rule_outlanders)
 
-## Français
-* [Base](fr_rule_base)
-* [Outlanders](fr_rule_outlanders)
+## [CE] Community Edition
+* underhive rule : [english](en_ce_rule_underhive) - [français](fr_ce_rule_underhive)
+* Outlanders rule : [english](en_ce_rule_outlanders) - [français](fr_ce_rule_outlanders)
