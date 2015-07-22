@@ -2,8 +2,8 @@
 
 ## SOMMAIRE
 
-#### [INTRODUCTION](introduction.md)
-* PLATEAU DE JEU
+#### [INTRODUCTION](#introduction-1)
+* [PLATEAU DE JEU](#le-jeu)
 * CONSTRUIRE VOTRE GANG
 * LE LIVRE DE RÈGLES
 * NOUVEAUX JOUEURS
