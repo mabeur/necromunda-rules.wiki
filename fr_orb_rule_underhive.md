@@ -374,26 +374,6 @@ les autres mouvements.
 obligatoires effectués, vous pouvez déplacer vos
 autres figurines.
 
-> *La justice est sévère et expéditive dans le Sous-
- monde, elle est rendue par les Cours de Guilde qui
- sont dirigées par les membres les plus puissants des
- Guildes de chaque colonie. Ces personnages riches et
- influents supervisent le maintient de l’ordre ainsi que
- les échanges commerciaux dans leur communauté.*
- 
-> *Les Guildes recrutent des combattants locaux dans la
- milice qui garde les portes et les rues des quartiers.
- Si des problèmes graves surgissent, comme des
- attaques de criminels organisés, elles engagent alors
- les gangs des alentours pour éliminer le problème.
- Ces arrangements sont lucratifs pour les gangers les
- plus efficaces. Les étrangers, les trouble-fêtes et les
- citoyens querelleurs sont les cibles de la milice qui
- les moleste et les emprisonne quelques jours. Les
- récidivistes et les plus belliqueux sont détenus, en
- attente de leur procès, jusqu’aux prochaines audiences
- de la Cour de Guilde.*
-
 #### DÉPLACEMENT
 
 Durant la phase de déplacement, les figurines peuvent
