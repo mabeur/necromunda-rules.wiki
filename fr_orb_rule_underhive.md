@@ -544,7 +544,7 @@ terrain infranchissable, des fosses ou des couches de
 poussière meuble profondes et bien sûr, des murs
 épais, des tunnels effondrés et autres choses de ce genre.
 
-####### MURS ET BARRIÈRES
+###### MURS ET BARRIÈRES
 
 Les murs, tuyaux, petits tas de débris et autres
 obstacles bas constituent des barrières que vous
@@ -640,149 +640,108 @@ dans le chapitre Arsenal de ce livre. Les exemples
 suivants précisent les portées courtes, longues et
 maximales des quelques armes les plus utilisées.
 
-Arme
-Portée
- Portée
- Portée
-Courte
- Longue
- Max.
-Pistolet Laser
-Pistolet Bolter
-Fusil d’Assaut
-Fusil Laser
-Bolter
-Fuseur
-Fusil
-Lance-missiles
-Mitrailleuse
-0-8ps
- 8-16ps
- 16ps
-0-8ps
- 8-16ps
- 16ps
-0-12ps
- 12-24ps
- 24ps
-0-12ps
- 12-24ps
- 24ps
-0-12ps
- 12-24ps
- 24ps
-0-6ps
- 6-12ps
- 12ps
-0-4ps
- 4-18ps
- 18ps
-0-20ps
- 20-72ps
- 72ps
-0-20ps
- 20-40ps
- 40ps
+| Arme | Portée Courte | Portée Longue | Portée Max. |
+| ---- | -------------:| -------------:| -----------:|
+|Pistolet Laser|0-8ps| 8-16ps|16ps|
+|Pistolet Bolter|0-8ps| 8-16ps|16ps|
+|Fusil d’Assaut|0-12ps|12-24ps|24ps
+|Fusil Laser|0-12ps|12-24ps|24ps
+|Bolter|0-12ps|12-24ps|24ps
+|Fuseur|0-6ps|6-12ps|12ps
+|Fusil|0-6ps|6-12ps|12ps
+|Lance-missiles|0-20ps|20-72ps|72ps
+|Mitrailleuse|0-20ps|20-40ps|40ps
+
 Si votre cible est à portée, vous pouvez tirer. Si la
 cible est hors de portée, votre tire rate
 automatiquement, mais vous devez quand même
 effectuer le test de munitions pour voir si un incident
 de tir se produit (voyez Test de munitions, un peu
 plus loin dans ce chapitre).
-TOUCHER LA CIBLE
+
+### TOUCHER LA CIBLE
+
 Pour déterminer si le tir touche sa cible, lancez 1D6.
 Le résultat à obtenir dépend de l'habileté du tireur,
 indiquée par sa Capacité de Tir (CT). Le tableau ci-
 dessous indique le résultat minimum à obtenir pour
 toucher la cible.
-CT du
-Tireur
- 1
- 2
- 3
- 4
- 5
- 6
- 7
- 8 9 10
-Résultat D6 6
- 5
- 4
- 3
- 2
- 1
- 0
- -1 -2 -3
+
+CT du Tireur  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8  | 9  | 10
+------------- | - | - | - | - | - | - | - | -  | -  | -
+Résultat D6   | 6 | 5 | 4 | 3 | 2 | 1 | 0 | -1 | -2 | -3
+
 Par exemple: Si le tireur est un ganger dont la CT est de
 3, un résultat de 4+ est nécessaire pour toucher. Une
 bonne manière de calculer le résultat à obtenir pour
 toucher est:
-7 - CT du tireur.
+
+> 7 - CT du tireur.
+
 Vous avez pu constater que le tableau donne des
 résultats de 1, 0, -1, etc. De toute façon, un résultat de 1
 est toujours un échec quelles que soient les
 circonstances. Le tir certain n'existe pas, si vous obtenez
 1, vous avez raté!
-MODIFICATEURS
+
+### MODIFICATEURS
+
 Certains tirs sont plus faciles que d'autres. Il est plus
 facile de toucher une cible à découvert qu'une cible
 partiellement protégée. Une cible proche est aussi
 plus facile à toucher qu'une autre plus éloignée. Ces
 cas de figures sont précisés dans le tableau ci-dessous.
--1 CIBLE PARTIELLEMENT À COUVERT
-Jusqu'à la moitié de la cible est cachée, voir la
+
+* **-1 CIBLE PARTIELLEMENT À COUVERT**
+
+   Jusqu'à la moitié de la cible est cachée, voir la
 section sur les Couverts.
--2 CIBLE À COUVERT
-Plus de la moitié de la cible est cachée, voir la
+
+* **-2 CIBLE À COUVERT**
+
+   Plus de la moitié de la cible est cachée, voir la
 section sur les Couverts.
--1 CIBLE APPARAISSANT/DISPARAISSANT/EN CHARGE
-Le tireur en alerte fait feu sur une cible apparaissant
-/disparaissant soudainement ou en charge. Voir les
-règles sur la mise en alerte dans ce chapitre.
--1 CIBLE SE DÉPLAÇANT RAPIDEMENT
-La cible s'est déplacée de 10 ps ou plus dans sa
+
+* **-1 CIBLE APPARAISSANT/DISPARAISSANT/EN CHARGE**
+
+   Le tireur en alerte fait feu sur une cible apparaissant/disparaissant soudainement ou en charge. 
+Voir les règles sur la mise en alerte dans ce chapitre.
+
+* **-1 CIBLE SE DÉPLAÇANT RAPIDEMENT**
+
+   La cible s'est déplacée de 10 ps ou plus dans sa
 phase de Mouvement précédente.
--1 PETITE CIBLE
-La cible en entier fait moins de 0,5 ps de haut ou
+
+* **-1 PETITE CIBLE**
+
+    La cible en entier fait moins de 0,5 ps de haut ou
 de large. Ces cibles peuvent être des bombes
 n'ayant pas explosé, des petits appareils ou un
 point précis du sol ou d'un mur. Les combattants
 ennemis sont toujours plus grands que ça !
-+1 GRANDE CIBLE
-La cible en entier fait plus de 2ps de haut ou de large.
+
+* **+1 GRANDE CIBLE**
+
+    La cible en entier fait plus de 2ps de haut ou de large.
 Ces cibles peuvent être de grands réservoirs, des
 portes et tout équipement industriel de cette taille.
+
 Les modifications dues à la portée dépendent de l'arme
 utilisée. Toutes les armes ont une portée de tir
 particulière et différents modificateurs à courte ou à
 longue portée, comme indiqué dans le chapitre Arsenal
 de ce livre. Voici quelques exemples.
-Arme
-Portée
-Courte
-Portée
-Longue
-Pistolet Laser
-Pistolet Bolter
-Pistolet à Plasma
-Fusil d’Assaut
-Bolter
-Bolter Lourd
-Fusil (Balles Ordinaires)
-+2
-+2
-+2
-+1
-+1
-–
-–
--1
-–
--1
-–
-–
-–
--1
+
+| Arme | Portée Courte | Portée Longue |
+| ---- | ------------- | ------------- | 
+| Pistolet Laser | +2  | -1 | 
+| Pistolet Bolter | +2 | - | 
+| Pistolet à Plasma | +2 | -1 | 
+| Fusil d’Assaut | +1 | - | 
+| Bolter | +1 | - | 
+| Bolter Lourd | - | - | 
+| Fusil (Balles Ordinaires) | - | -1 | 
+
 Comme vous pouvez le voir, les pistolets sont très
 affectés par la portée, ils sont efficaces à courte
 portée mais imprécis à longue portée (ce qui n’est
@@ -793,30 +752,32 @@ courte portée car il est difficile de suivre une cible
 très proche et en mouvement avec une arme qui pèse
 lourd. La plupart des autres armes sont plus efficaces
 à courte portée, comme vous pouviez vous y attendre.
-14
-NECROMUNDA
-CoUVERT
+
+COUVERT
+
 Les nombreux murs, poutrelles, renfoncements et ruines qui existent dans le Sous-Monde fournissent de
-nombreux abris. Si une cible est partiellement cachée par un élément de terrain, elle est plus difficile à
-toucher. Plus elle est cachée et plus elle est difficile à toucher.
-Si le tireur peut voir au moins la moitié du corps de sa cible, mais pas le corps entier, alors la cible est dite
-"partiellement à couvert". Le tireur subit une pénalité de -1 pour toucher.
-Si le tireur peut voir une partie du corps de sa cible, mais moins que la moitié, la cible est dite "à couvert". Le
-tireur subit une pénalité de -2 pour toucher.
-Si une figurine est à couvert et cachée ou partiellement à couvert et cachée, alors elle ne peut pas être vue et
-choisie pour cible, même si le tireur peut théoriquement voir une partie de son corps. Le combattant est
-immobile, aplati dans l'ombre et collé au maximum à son abri (voir paragraphe Se Cacher, chapitre Mouvement).
-Il vous faudra une certaine dose de bon sens pour déterminer si des figurines sont visibles, sont à couvert,
-peuvent continuer à se cacher, etc. Dans la pratique, les joueurs mettent rapidement au point une méthode
-pour trancher ces cas de figures. Dans les cas où vous ne pouvez vraiment pas vous mettre d'accord, les deux
-joueurs lancent chacun 1D6, le résultat le plus fort prend la décision.
+nombreux abris. Si une cible est partiellement cachée par un élément de terrain, elle est plus difficile à toucher. 
+
+Plus elle est cachée et plus elle est difficile à toucher.
+Si le tireur peut voir au moins la moitié du corps de sa cible, mais pas le corps entier, alors la cible est dite "partiellement à couvert". Le tireur subit une pénalité de -1 pour toucher.
+
+Si le tireur peut voir une partie du corps de sa cible, mais moins que la moitié, la cible est dite "à couvert". Le tireur subit une pénalité de -2 pour toucher.
+
+Si une figurine est à couvert et cachée ou partiellement à couvert et cachée, alors elle ne peut pas être vue et choisie pour cible, même si le tireur peut théoriquement voir une partie de son corps. Le combattant est immobile, aplati dans l'ombre et collé au maximum à son abri (voir paragraphe Se Cacher, chapitre Mouvement).
+
+Il vous faudra une certaine dose de bon sens pour déterminer si des figurines sont visibles, sont à couvert, peuvent continuer à se cacher, etc. Dans la pratique, les joueurs mettent rapidement au point une méthode pour trancher ces cas de figures. Dans les cas où vous ne pouvez vraiment pas vous mettre d'accord, les deux joueurs lancent chacun 1D6, le résultat le plus fort prend la décision.
+
+INSERER IMAGES
+
 À Couvert : moins de la moitié du corps
 du ganger est visible.
 Partiellement à Couvert : plus de la
 moitié du corps du ganger est visible.
 À Découvert: les tirs ne subissent aucune
 pénalité de Couvert pour toucher.
-PETITES ET GRANDES CIBLES
+
+### PETITES ET GRANDES CIBLES
+
 Ces modificateurs sont rarement utilisés, à moins de
 prendre pour cible un objet spécialement petit ou
 gros. Par exemple, vous pouvez avoir à détruire une
@@ -825,7 +786,9 @@ chimiques pour accomplir votre mission. Les
 combattants ennemis ne sont jamais ni des petites ni
 des grosses cibles et vous ne pouvez jamais choisir
 pour cible un objet particulier qu'ils transportent.
-7+ POUR TOUCHER
+
+### 7+ POUR TOUCHER
+
 Il peut arriver qu'à cause des modificateurs vous
 deviez obtenir un résultat de 7+ ou au-delà pour
 toucher votre cible. Ceci est bien sûr impossible avec
@@ -833,39 +796,35 @@ un seul D6, mais vous pouvez quand même réussir si
 vous avez de la chance. Lancez le D6. Si vous obtenez
 6, vous pouvez toucher. Lancez un autre D6, le
 second résultat à obtenir est indiqué par ce tableau :
-Résultat Requis
- 7
- 8
- 9
- 10
-Pour Toucher
-Résultat à Obtenir
-sur le Second D6
-4+
- 5+
- 6+
- Raté
+
+| Résultat Requis Pour Toucher | 7 | 8 | 9 | 10 |
+| Résultat à Obtenir sur le Second D6 | 4+ | 5+ | 6+ | Raté |
+
 Exemple : Un kid tire avec son pistolet laser sur une
 cible située à 12 ps, partiellement à couvert. Sa CT est
 de 2, il touche donc sur 5+. Mais deux modificateurs
 de -1 (longue portée et couvert partiel) portent le
 résultat à obtenir à 7+, soit un 6 suivi d’un 4+.
-15
-ECROMUNDA
-COMBATTANT BLOQUÉ
+
+### COMBATTANT BLOQUÉ
+
 Quand un combattant est touché, la figurine doit être
 couchée sur le dos. Nous disons que cette figurine
 est Bloquée par le tir ennemi.
+
 L'impact du tir a renversé le combattant, le tir peut
 l'avoir blessé ou même tué, ou avec un peu de chance
 il peut s'en sortir indemne. Même s'il survit, il est
 momentanément désorienté et, dans le meilleur des
 cas, son instinct le poussera à s'aplatir dans la
 poussière et à baisser la tête.
+
 Plus tard, nous expliquerons ce qui arrive à un
 combattant bloqué qui s'en sort indemne. Pour
 l'instant, nous allons définir si le tir l'a blessé ou pas.
-BLESSER LA CIBLE
+
+### BLESSER LA CIBLE
+
 Quand vous avez touché votre cible, vous devez
 déterminer si vous l'avez blessée. Un tir réussi peut
 toujours ricocher sur l'équipement ou l’arme portés
@@ -874,34 +833,26 @@ que tout brave guerrier ignore avec courage. Si vous
 ne provoquez pas de blessure, la cible est indemne
 mais elle est cependant bloquée par votre tir, comme
 décrit plus loin.
+
 Pour déterminer si votre tir a blessé, vous devez
 comparer la Force (F) de votre arme avec l'Endurance
 (E) de votre cible. Vous trouverez une description
 complète des différentes armes avec leurs Forces et
 règles spéciales respectives dans le chapitre Arsenal.
 Quelques exemples sont cependant donnés ici.
-ARME
-Pistolet Laser
-Pistolet Bolter
-Pistolet Automatique
-Fusil d’Assaut
-Fusil Laser
-Bolter
-Fuseur
-Canon Laser
-Autocanon
-Mitrailleuse
-FORCE
-3
-4
-3
-3
-3
-4
-8
-9
-8
-4
+
+| ARME | FORCE |
+| Pistolet Laser |  3 |
+| Pistolet Bolter | 4 |
+| Pistolet Automatique | 3 |
+| Fusil d’Assaut | 3 |
+| Fusil Laser | 3 |
+| Bolter | 4 |
+| Fuseur | 8 |
+| Canon Laser | 9 | 
+| Autocanon | 8 |
+| Mitrailleuse | 4 |
+
 Le tableau ci-dessous indique le résultat à obtenir
 avec 1D6 pour transformer une touche en blessure.
 Souvenez-vous, la valeur d'Endurance la plus
@@ -910,118 +861,23 @@ créatures dont l’endurance peut être très importante.
 Note : Dans le tableau ci-dessous, un “N” indique
 qu’il est impossible de causer la moindre blessure à
 la cible visée avec une arme de cette Force.
-ENDURANCE DE LA CIBLE
-1
- 2
- 3
- 4
- 5
- 6
- 7
- 8
- 9
- 10
-1
- 4
- 5
- 6
- 6
- N
-2
- 3
- 4
- 5
- 6
- 6
- N
-F
- 3
- 2
- 3
- 4
- 5
- 6
- 6
- N
-O
- 4
- 2
- 2
- 3
- 4
- 5
- 6
- 6
- N
-5
- 2
- 2
- 2
- 3
- 4
- 5
- 6
- 6
- N
-R
-6
- 2
- 2
- 2
- 2
- 3
- 4
- 5
- 6
- 6
- N
-C
-7
- 2
- 2
- 2
- 2
- 2
- 3
- 4
- 5
- 6
- 6
-E
- 8
- 2
- 2
- 2
- 2
- 2
- 2
- 3
- 4
- 5
- 6
-9
- 2
- 2
- 2
- 2
- 2
- 2
- 2
- 3
- 4
- 5
-10
- 2
- 2
- 2
- 2
- 2
- 2
- 2
- 2
- 3
- 4
-16
+
+** ENDURANCE DE LA CIBLE **
+
+|    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| -- | - | - | - | - | - | - | - | - | - | -  | 
+| 1  | 4 | 5 | 6 | 6 | N |   |   |   |   |    |
+| 2  | 3 | 4 | 5 | 6 | 6 | N |   |   |   |    |
+| 3  | 2 | 3 | 4 | 5 | 6 | 6 | N |   |   |    |
+| 4  | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N |   |    |
+| 5  | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N |    |
+| 6  | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N  |
+| 7  | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6  |
+| 8  | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6  |
+| 9  | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5  |
+| 10 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4  |
+
+
 DOMMAGES SUBIS
 La plupart des combattants ne possèdent qu'un seul
 Point de Vie (PV), mais certains en ont 2 ou plus. Si la
