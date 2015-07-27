@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-* **[ORB]** : 
+* **[LRB]** : 
  * Underhive : 
     * [english](en_orb_rule_underhive) 
     * [français](fr_orb_rule_underhive)
