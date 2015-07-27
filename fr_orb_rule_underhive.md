@@ -4,28 +4,28 @@
 
 #### [INTRODUCTION](#introduction-1)
 * [PLATEAU DE JEU](#le-jeu)
-* CONSTRUIRE VOTRE GANG
-* LE LIVRE DE RÈGLES
-* NOUVEAUX JOUEURS
-* CE DONT VOUS AUREZ BESOIN
+* [CONSTRUIRE VOTRE GANG](#recruter-votre-gang)
+* [LE LIVRE DE RÈGLES](#le-livre-de-rÈgles)
+* [NOUVEAUX JOUEURS](#nouveaux-joueurs)
+* [CE DONT VOUS AUREZ BESOIN](#ce-dont-vous-aurez-besoin)
 
 #### [LES RÈGLES](#les-regles)
-* CARACTÉRISTIQUES
+* [CARACTÉRISTIQUES](#caractÉristiques)
 * [LE TOUR](#le-tour)
-* PHASES
-* MOUVEMENT
-* DÉPLACEMENT
-* PAS DE COURSE
-* CHARGE !
-* SE CACHER
-* TERRAIN
-* TIR
-* QUI PEUT TIRER
-* CIBLE LA PLUS PROCHE
-* PORTÉE
-* TOUCHER LA CIBLE
-* COMBATTANT BLOQUÉ
-* DOMMAGES
+* [PHASES](#phases)
+* [MOUVEMENT](#mouvement)
+* [DÉPLACEMENT](#dÉplacement)
+* [PAS DE COURSE](#pas-de-course)
+* [CHARGEZ !](#chargez-)
+* [SE CACHER](#se-cacher)
+* [TERRAIN](#terrain)
+* [TIR](#tir)
+* [QUI PEUT TIRER](#qui-peut-tirer)
+* [CIBLE LA PLUS PROCHE](#cible-la-plus-proche)
+* [PORTÉE](#portÉe)
+* [TOUCHER LA CIBLE](#toucher-la-cible)
+* [COMBATTANT BLOQUÉ](#combattant-bloqué)
+* [DOMMAGES](#blesser-la-cible)
 * BLESSURES
 * BLESSURES MULTIPLES
 * ARMURE
@@ -157,6 +157,97 @@ Ce livret contient les règles du jeu. Il n'est pas nécessaire de les connaîtr
 #### NOUVEAUX JOUEURS
 
 Si vous êtes nouveau dans l'univers de Games Workshop, rassurez-vous, trouver d'autres joueurs n'est généralement pas un problème. Vous serez même surpris de constater leur nombre ! Il existe probablement un magasin Games Workshop près de chez vous, où vous trouverez figurines, peintures et suppléments de jeu. Les magasins Games Workshop ne sont pas seulement des points de vente, ce sont des lieux de rencontre où les vendeurs seront heureux de vous aider à comprendre les règles, à peindre vos figurines et vous guideront pour compléter votre collection. Les vendeurs Games Workshop sont aussi des passionnés qui collectionnent et peignent leurs propres armées et livrent des combats acharnés. 
+
+## CE DONT VOUS AUREZ BESOIN
+
+### FIGURINES
+
+Necromunda se joue avec des figurines d’environ
+28 mm de haut. Avant de commencer une partie, il
+faut les assembler et réunir un gang, comme
+expliqué plus loin dans les règles. Il existe de
+nombreuses figurines différentes vendues par
+Games Workshop, dont certaines figurent en photo
+dans le livre, notamment dans la section couleurs
+des pages centrales.
+
+### GABARITS
+
+Des gabarits spéciaux sont utilisés pour déterminer
+les effets de nombreuses armes. Par exemple, les
+explosions de grenades ou les tirs de lance-flammes.
+Vous les trouverez page 142 de ce livre. Vous êtes
+libre de les photocopier et de les découper pour un
+usage personnel. Vous pouvez également vous
+procurer leur version en plastique rigide dans un
+magasin Games Workshop.
+
+### DÉS
+
+Trois dés différents sont utilisés :
+
+INSERER IMAGES
+
+** De gauche à droite ** : deux D6, dé de dispersion et
+dé d’artillerie.
+
+** Dé ordinaire (ou D6) ** Les dés ordinaires sont
+marquées de 1 à 6. Ils sont souvent utilisés durant la
+partie et pour simplifier les règles ils sont nommés
+D6 (“D” signifie dé). Ainsi, quand les règles vous
+demandent de lancer 1D6, il faut simplement lancer
+un dé ordinaire. 1D6+1 signifie que vous devez
+lancer un dé et ajouter 1 au résultat. 2D6 signifie que
+vous devez lancer deux dés ordinaires pour un
+résultat allant de 2 à 12.
+
+**Le dé de dispersion** possède quatre faces marquées
+d'une flèche et deux marquées "HIT". Ce dé est utilisé
+pour les déviations des grenades et des tirs qui ratent
+leur cible. Le jet du dé définit aléatoirement la
+direction de déviation. Notez que dans ce but, les
+faces "HIT" sont elles aussi munies de petites flèches.
+
+**Les faces du dé d'artillerie** indiquent 2, 4, 6, 8, 10
+et un incident de tir. Ce dé est utilisé de pair avec le
+dé de dispersion pour déterminer l'amplitude de
+déviation d'un tir. La face *incident de tir* indique un
+incident de tir (et oui !).
+
+Il arrive qu’il soit fait référence à un dé nommé D3.
+Malgré toutes nos recherches nous n’avons pas
+trouvé de dés à trois faces, c’est pourquoi on utilise
+tout simplement 1D6 dont le résultat est divisé par
+deux et arrondi à l’entier supérieur.
+Par exemple, 1 ou 2 = 1, 3 ou 4 = 2 et 5 ou 6 = 3.
+
+### ET QUOI D’AUTRE ?
+
+Non inclus dans ce livre, vous devrez trouver deux
+joueurs ou plus et une table ou un espace de parquet
+suffisamment grand. Une table de cuisine devrait faire
+l'affaire. Certains joueurs fabriquent leur propre table
+de jeu à partir d'une planche de contreplaqué. D'autres
+joueurs mettent une couverture sur la table ou par
+terre pour obtenir une surface de jeu plus agréable.
+
+Vous pourrez avoir besoin d'un mètre ruban gradué
+en pouces ou en centimètres. Toutes les distances
+dans Necromunda sont calculées en Pas Standard
+(ps). Le ps correspond à un pouce ou à 2,5 cm. Si
+vous voulez utiliser les centimètres, n’oubliez pas de
+toujours multiplier les distances indiquées par 2,5.
+
+Stylos, crayons et feuilles de papier seront aussi
+nécessaires. Vous aurez besoin en cours de partie de
+comptabiliser les blessures reçues par vos
+combattants, les armes qu'ils portent et d'autres
+détails. Ceci sera plus facile si vous utilisez une feuille
+de gang (voir plus loin dans ce livre). Nous vous
+recommandons de photocopier les feuilles de gang
+vierges pour vous en servir dans vos parties. Nous
+vous en dirons plus sur les feuilles de gang et leur
+utilisation plus loin dans ce livre.
 
 ## LES REGLES
 
@@ -641,7 +732,7 @@ suivants précisent les portées courtes, longues et
 maximales des quelques armes les plus utilisées.
 
 | Arme | Portée Courte | Portée Longue | Portée Max. |
-| ---- | -------------:| -------------:| -----------:|
+| ---- |:-------------:|:-------------:|:-----------:|
 |Pistolet Laser|0-8ps| 8-16ps|16ps|
 |Pistolet Bolter|0-8ps| 8-16ps|16ps|
 |Fusil d’Assaut|0-12ps|12-24ps|24ps
@@ -667,9 +758,9 @@ indiquée par sa Capacité de Tir (CT). Le tableau ci-
 dessous indique le résultat minimum à obtenir pour
 toucher la cible.
 
-CT du Tireur  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8  | 9  | 10
-------------- | - | - | - | - | - | - | - | -  | -  | -
-Résultat D6   | 6 | 5 | 4 | 3 | 2 | 1 | 0 | -1 | -2 | -3
+| CT du Tireur    | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 |
+| -------------   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Résultat D6** | 6  | 5  | 4  | 3  | 2  | 1  | 0  | -1 | -2 | -3 |
 
 Par exemple: Si le tireur est un ganger dont la CT est de
 3, un résultat de 4+ est nécessaire pour toucher. Une
@@ -733,7 +824,7 @@ longue portée, comme indiqué dans le chapitre Arsenal
 de ce livre. Voici quelques exemples.
 
 | Arme | Portée Courte | Portée Longue |
-| ---- | ------------- | ------------- | 
+| ---- |:-------------:|:-------------:| 
 | Pistolet Laser | +2  | -1 | 
 | Pistolet Bolter | +2 | - | 
 | Pistolet à Plasma | +2 | -1 | 
@@ -797,8 +888,9 @@ vous avez de la chance. Lancez le D6. Si vous obtenez
 6, vous pouvez toucher. Lancez un autre D6, le
 second résultat à obtenir est indiqué par ce tableau :
 
-| Résultat Requis Pour Toucher | 7 | 8 | 9 | 10 |
-| Résultat à Obtenir sur le Second D6 | 4+ | 5+ | 6+ | Raté |
+| Résultat Requis Pour Toucher            | 7   | 8   | 9   | 10   |
+| -----------------------------------     | --- | --- | --- | ---  |
+| **Résultat à Obtenir sur le Second D6** | 4+  | 5+  | 6+  | Raté |
 
 Exemple : Un kid tire avec son pistolet laser sur une
 cible située à 12 ps, partiellement à couvert. Sa CT est
@@ -842,6 +934,7 @@ règles spéciales respectives dans le chapitre Arsenal.
 Quelques exemples sont cependant donnés ici.
 
 | ARME | FORCE |
+| ---- |:-----:|
 | Pistolet Laser |  3 |
 | Pistolet Bolter | 4 |
 | Pistolet Automatique | 3 |
@@ -858,27 +951,28 @@ avec 1D6 pour transformer une touche en blessure.
 Souvenez-vous, la valeur d'Endurance la plus
 courante est 3. Cependant, le Sous-monde abrite des
 créatures dont l’endurance peut être très importante.
-Note : Dans le tableau ci-dessous, un “N” indique
+
+Note : Dans le tableau ci-dessous, un `“N”` indique
 qu’il est impossible de causer la moindre blessure à
 la cible visée avec une arme de cette Force.
 
-** ENDURANCE DE LA CIBLE **
 
-|    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| -- | - | - | - | - | - | - | - | - | - | -  | 
-| 1  | 4 | 5 | 6 | 6 | N |   |   |   |   |    |
-| 2  | 3 | 4 | 5 | 6 | 6 | N |   |   |   |    |
-| 3  | 2 | 3 | 4 | 5 | 6 | 6 | N |   |   |    |
-| 4  | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N |   |    |
-| 5  | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N |    |
-| 6  | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6 | N  |
-| 7  | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6 | 6  |
-| 8  | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5 | 6  |
-| 9  | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4 | 5  |
-| 10 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 4  |
+|       |        |   E   |   N   |   D   |   U   |   R   |   A   |   N   |   C   |   E   |        |
+|:-----:| ------ | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ------ |
+|       |        | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | 
+|       | **1**  |   4   |   5   |   6   |   6   |  `N`  |       |       |       |       |        |
+| **F** | **2**  |   3   |   4   |   5   |   6   |   6   |  `N`  |       |       |       |        |
+| **O** | **3**  |   2   |   3   |   4   |   5   |   6   |   6   |  `N`  |       |       |        |
+| **R** | **4**  |   2   |   2   |   3   |   4   |   5   |   6   |   6   |  `N`  |       |        |
+| **C** | **5**  |   2   |   2   |   2   |   3   |   4   |   5   |   6   |   6   |  `N`  |        |
+| **E** | **6**  |   2   |   2   |   2   |   2   |   3   |   4   |   5   |   6   |   6   |  `N`   |
+|       | **7**  |   2   |   2   |   2   |   2   |   2   |   3   |   4   |   5   |   6   |   6    |
+|       | **8**  |   2   |   2   |   2   |   2   |   2   |   2   |   3   |   4   |   5   |   6    |
+|       | **9**  |   2   |   2   |   2   |   2   |   2   |   2   |   2   |   3   |   4   |   5    |
+|       | **10** |   2   |   2   |   2   |   2   |   2   |   2   |   2   |   2   |   3   |   4    |
 
+### DOMMAGES SUBIS
 
-DOMMAGES SUBIS
 La plupart des combattants ne possèdent qu'un seul
 Point de Vie (PV), mais certains en ont 2 ou plus. Si la
 cible possède plus d'un PV, retirez 1 PV à chaque
