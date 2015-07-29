@@ -55,17 +55,17 @@
 * [CHEFS DE GANGS](#chefs-de-gangs)
 * [TEST DE DÉROUTE](#test-de-dÉroute)
 
-#### RÈGLES AVANCÉES
-* CHUTE
-* BALLES PERDUES
-* EXPLOSION D’ARMES
-* GRENADES ET OBUS
-* S’ATTAQUER AUX STRUCTURES
-* TESTS DE PEUR
-* TESTS DE TERREUR
-* TESTS DE STUPIDITÉ
-* TESTS DE HAINE
-* TESTS DE FRÉNÉSIE
+#### [RÈGLES AVANCÉES](#rÈgles-avancÉes)
+* [CHUTE](#chute)
+* [BALLES PERDUES](#balles-perdues)
+* [EXPLOSION D’ARMES](#explosion-darmes)
+* [GRENADES ET OBUS](#grenades-et-obus)
+* [S’ATTAQUER AUX STRUCTURES](#sattaquer-aux-structures)
+* [TESTS DE PEUR](#peur)
+* [TESTS DE TERREUR](#terreur)
+* [TESTS DE STUPIDITÉ](#stupiditÉ)
+* [TESTS DE HAINE](#haine)
+* [TESTS DE FRÉNÉSIE](#frÉnÉsie)
 
 
 #### ARSENAL
