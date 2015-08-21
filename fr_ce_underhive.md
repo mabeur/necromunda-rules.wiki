@@ -161,25 +161,16 @@ Le Orlock A tire sur le Goliath mais fait 1 sur son jet pour toucher. Comme le O
 
 Certaines armes lance de courte flammes de produits chimiques qui non seulement brûlent la chair de la victime, mais peuvent également enflammer leurs vêtements. Si un combattant est touché par une arme de de type, il peut prendre feu. La possibilité que cela se produise est basée sur la puissance de l'arme utilisée et son mode de propagation des flammes. Toute figurine touchée par une arme à flamme et qui n'est pas mise hors de combat doit lancer un D6. Si le résultat est égal ou supérieur au nombre indiqué ci-dessous le combattant prend feu !
 
-Arme
+Arme                 Résultat pour prendre feu
 
-Balle incendiaire
+Balle incendiaire      5+
 
-Lance-flamme léger
+Lance-flamme léger     5+
 
-Lance-flamme
+Lance-flamme           4+
 
-Lance-flamme Lourd
+Lance-flamme Lourd     3+
 
-Résultat pour prendre feu
-
-5+
-
-5+
-
-4+
-
-3+
 
 Les figurines en feu doivent passer un test de Force au début de leur tour. Si le test est réussi alors le combattant parvient à étouffer les flammes. La figurine n'est plus en feu, mais ne peut rien faire d'autre pour le reste du tour.
 
@@ -469,7 +460,7 @@ L'épée énergétique ressemble beaucoup à une épée ordinaire mais c'est en 
 Le champ de force démolecularises toutes les matières permettant à l'épée de passer facilement au travers des matériaux les plus dur.
 
 Portée           Force         Dommages  Svg.
-Corps à corps  Utilisateur +2   1         -
+Corps à corps  Utilisateur +2    1         -
 
 Parade : Vous pouvez parer avec une épée énergétique, voir le chapitre correspondant du livre de règles.
 
@@ -567,11 +558,9 @@ Le pistolet à aiguilles ou aiguilleur est une arme laser plus complexe. Son ray
 
 Le pistolet à aiguilles est une arme chère et très rare dans le Sous-monde. Son principal avantage est d'être silencieux, ce qui en fait l'arme préférée des assassins et autres fourbes.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-16 +2 -  3 1 -1  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-16     +2       -     3     1   -1            6+
 
 Aiguille Toxique : Aucun jet de blessure n'est nécessaire avec cette arme. Si la cible est touchée, le poison inflige automatiquement 1 blessure. Les sauvegardes d'armures sont effectuées normalement.
 
@@ -627,11 +616,9 @@ Une victime qui se débat trop risque d'être étranglée ou même écrasée par
 
 Puissance Maximum :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-6 6-9 - -1  - spéciale -  6+
+Portée         Pour toucher    F  Dom.   Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-6      6-9      -      -1    - spéciale     -          6+
 
 Cibles Entoilées : Dès que la cible est touchée, elle est automatiquement entoilée, aucun jet de blessure n'est requis et aucune sauvegarde d'armure n'est permise. Ceci s'applique également au corps-à-corps, mais toute touche après la première causée par le lance-toile n'est pas comptabilisée.
 
@@ -651,11 +638,9 @@ Cette arme est aussi appelée pistolet lance-flammes ou brûleur parmi les gangs
 
 Le lance-flammes est une arme très dangereuse qui crache un jet de flammes sur une courte distance et plusieurs adversaires peuvent être touchés par un seul tir.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-Gabarit  - -  3 1 -1  5+
+PPortée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+Gabarit          -        -     3   1       -1           5+
 
 Souffle : le tir du lance-flammes léger est représenté par le gabarit de souffle. Il est utilisé comme décrit dans la section tir. Toutefois, en raison des munitions limitées du lance-flammes léger, les figurines complètement couverts par le gabarit sont touchées sur un 4+.
 
@@ -687,11 +672,9 @@ Les bolters projettent un bolt, un petit missile explosif capable de pénétrer 
 
 En dépit de leurs inconvénients, ce sont des armes très appréciées. Ils font beaucoup de bruit et provoquent de terribles dommages aux cibles qu'ils touchent. Ce sont des armes prestigieuses portées par les chefs de gangs et les guerriers qui ne craignent pas d'afficher leur prospérité. Un guerrier possédant un bolter est toujours un guerrier riche.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-12 12-24 +1 -  4 1 -1  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-12    12-24    +1      -     4   1       -1           6+
 
 FUSIL LASER
 
@@ -699,11 +682,9 @@ Les armes laser sont fabriquées en grandes quantités dans la Cité-ruche et so
 
 La technologie laser est facile à produire et, bien que les armes ne soient pas très puissantes, elles sont certainement les plus fiables. Un accumulateur laser dure longtemps et peut être rechargé à partir d'une source d'énergie standard ou en étant exposé à la lumière ou à la chaleur. En cas d'urgence, il peut être rechargé en étant placé dans un feu, mais cela tend à réduire sa durée de vie et augmente les probabilités de pannes. Pour ces raisons, de nombreux guerriers expérimentés préfèrent les fusils laser à des armes plus puissantes.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-24 +1 -  3 1 -1  2+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-24     +1       -    3   1        -1         2+
 
 
 
@@ -711,11 +692,9 @@ FUSIL DE CHASSE
 
 Le fusil de chasse à répétition est conçu pour tirer à une grande distance. En raison de l'aspect renfermé et délabré des dômes du Sous-Monde, les fusils de chasse ne sont pas particulièrement populaires chez les gangs qui y vivent. Mais ils ont leur utilité les hivers et excellent dans le combat de longue distance en particulier les zones découverte des désolations, tels que les plaines désertique de cendre.
 
-Portée           Pour toucher                 F        Dom.        Mod. de Svg         Jet de Mun.
-
-Courte Longue        Courte Longue
-
-0-8        8-32        -1        -                3        1        -1                4+
+Portée           Pour toucher                 F        Dom.    Mod. de Svg      Jet de Mun.
+Courte Longue      Courte Longue
+0-8      8-32        -1      -                3        1        -1                4+
 
 Tir parfait : Si un combattant tirant avec un fusil de chasse ne s'étant pas déplacer pendant son tour inflige D3 blessure s'il obtient un 6 pour blesser.
 
@@ -729,43 +708,33 @@ Munitions : Il existe une grande variété de munitions et vous pouvez choisir c
 
 Balle Normale : C'est le type standard de munitions. Il s'agit d'un projectile solide, plutôt imprécis mais assez puissant.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-4 4-18 +1 -1  4 1 -  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-4     4-18     +1      -1    4   1        -           4+
 
 Plombs : Il s'agit d'une cartouche remplie de billes de plomb de type chevrotine. Bien que ce type de munitions ne soit pas aussi puissant que les autres, il est très utile pour toucher l'ennemi à couvert. Les plombs ricochent partout et touchent souvent des cibles partiellement cachées. Lorsque vous utilisez des plombs, ignorez les modificateurs pour toucher dus au couvert de la cible : les billes couvrent toute la zone et peuvent toucher les cibles partiellement masquées comme si elles étaient à découvert. D'autre part, jetez un dé pour chaque figurine en contact socle à socle avec la cible, ou à portée de balle perdue (voir les règles avancées), ces figurines sont elles aussi touchées sur 4+, comme pour un tir avec gabarit. Résolvez les touches de façon habituelle.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-4 4-18 +1 -1  3 1 -  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-4     4-18     +1      -1    3   1        -           4+
 
 Balle Tueuse : Ce projectile particulièrement lourd dispose de sa propre charge propulsive. Cette balle est plus puissante et plus précise qu'une balle normale, mais aussi plus chère.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-4 4-18 +1 -  4 1 -  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-4     4-18     +1      -     4   1         -          4+
 
 Balle Incendiaire : Cette balle creuse contient une petite charge de produit chimique inflammable. À l'impact, elle enveloppe sa cible de flammes qui prend feu sur un 5+.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-4 4-18 +1 -1  4 1 -  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-4      4-18    +1     -1     4   1       -           6+
 
 Bolt: Il s'agit d'un petit missile autopropulsé. C'est en fait une adaptation du projectile de bolter et ses propriétés sont similaires, y compris le fait d'être quelque peu capricieux).
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-4 4-24 +1 -  4 1 -1  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-4     4-24     +1      -     4   1        -1         6+
 
 ARMES SPÉCIALES
 
@@ -777,11 +746,9 @@ Le lance-flammes crache un jet de produits chimiques inflammables, une matière 
 
 Le lance-flammes est une arme très dangereuse qui projette une vague de flammes sur une courte distance. À cette portée il est presque impossible de rater et plusieurs cibles peuvent être touchées par un même tir.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-Gabarit  - -  4 1 -2  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+Gabarit          -       -     4   1       -2          4+
 
 Souffle : Le tir d'un lance-flammes est représenté par le gabarit de souffle. Reportez-vous aux règles de tir pour plus de détails.
 
@@ -807,11 +774,9 @@ Un lance-grenades est un lanceur léger tubulaire capable d'expédier la plupart
 
 Cette arme est rudimentaire et très robuste. Sa réserve de gaz comprimé est vite consommée, mais la recharger demande simplement une source de gaz à relier au réservoir interne.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-14        14-28 - -1  - 1 -  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-14    14-28    -       -1    -    1       -           6+
 
 Munitions : les grenades doivent être spécialement modifiée afin pour être adaptées au lance grenade, de sorte qu'elles doivent être attribués à un combattant à la fois. Les grenades chargées dans un lance-grenade ne peuvent être retirées lors d'un match. De même, les grenades qui ne sont pas chargées dans le lance-grenade ne pourront pas être utilisées de cette manière. Les grenades suivent les règles habituelles de munitions, comme expliqué dans la section jet de munition.
 
@@ -823,11 +788,9 @@ Le fuseur est également appelé micro-ondes, ramollisseur ou vaporisateur. Il p
 
 L'arme ne fait aucun bruit lorsqu'elle est utilisée. Le passage du rayon chauffe l'air jusqu'à des températures incroyables, provoquant un sifflement caractéristique qui devient un véritable vacarme lorsque la chair vivante est touchée et que l'humidité du corps se vaporise bruyamment.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-6 6-12 +1 -  8 D6 -5  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-6     6-12     +1      -     8   D6     -5           4+
 
 
 
@@ -835,11 +798,9 @@ FUSIL À AIGUILLES
 
 Le fusil à aiguilles est une arme de tireur d'élite et pour cette raison, il est souvent désigné comme une arme de snipers. C'est un appareil laser complexe et relativement rare dans le Sous-monde. Son fin rayon laser guide une minuscule aiguille toxique qui pénètre facilement dans la peau et injecte un poison mortel dans l'organisme. Le rayon laser dissout ou perce armures et vêtements, exposant ainsi la chair et permettant à l'aiguille de pénétrer profondément. Le principal avantage d'un fusil à aiguilles est son silence, c'est par conséquent l'arme favorite des assassins et autres personnages animés de mauvaises intentions mais voulant rester discrets.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-16 16-32 +1 -  3 1 -1  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-16   16-32     +1      -     3   1       -1          6+
 
 Aiguille Toxique : Aucun jet de blessure n'est nécessaire avec cette arme. Si la cible est touchée, le poison inflige automatiquement 1 blessure. Les sauvegardes d'armures sont effectuées normalement.
 
@@ -865,19 +826,15 @@ Les armes à plasma projettent des boules de matière plasmatique incandescente.
 
 Basse Énergie :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-24 +1 -  5 1 -2  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-24     +1      -     5   1       -2         4+
 
 Puissance Maximum :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-12 12-24 +1 -  6 1 -3  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-12    12-24    +1      -     6   1       -3           6+
 
 Tir soutenu : 1 Dé. Remarque : ce mode de tir ne peut être choisit qu'à puissance maximum.
 
@@ -907,11 +864,9 @@ L'autocanon est une arme lourde automatique, une version plus grosse et plus pui
 
 Puissance Maximum :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-72 - -  8 D6 -5  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-72    -        -    8   D6     -5            4+
 
 Tir soutenu : 1 Dé
 
@@ -923,11 +878,9 @@ Comme tous les bolters, elle est extrêmement bruyante et ses projectiles explos
 
 Seuls des combattants expérimentés et physiquement très résistants peuvent prétendre à l'utilisation d'un bolter lourd. La nécessité d'entretien constant le rend également inaccessible à un novice. Pour ceux qui savent s'en servir, c'est une arme prestigieuse, maniée par les plus dangereux des combattants.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-40 - -  5 1D3 -2  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-40   -        -     5  1D3      -2           6+
 
 Tir soutenu : 2 Dés
 
@@ -971,7 +924,7 @@ Le canon laser projette un puissant rayon d'énergie, une décharge pouvant carb
 
 Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
 Courte Longue  Courte  Longue
-0-20    20-60    -       -     9 2D3       -6           2+
+0-20    20-60    -       -     9   2D3     -6           2+
 
 Forte terrifiante : Les effets d'une explosion d'un canon laser sur une cible vivante sont horribles à voir. Si un combattant est mis au tapis ou hors de combat par un tir de canon laser les combattants se trouvant à 6" doivent effectuer un test de commandement au lieu des 2" habituels.
 
@@ -1192,7 +1145,7 @@ Si des combattants adverses se retrouvent engagés au corps à corps dans le nua
 
 Un nuage de fumée peut persister pendant plusieurs tours, ou se disperser plus ou moins rapidement et se déplacer. Au début de chaque tour de jeu d'un joueur, lancez 1D6.
 
-1-2 Le nuage rétrecie à la taille du petit gabarit. Si le nuage à précédement rétrecie, il se dissipe san autre effet.
+1-2 Le nuage rétrécie à la taille du petit gabarit. Si le nuage à précédemment rétrécie, il se dissipe sans autre effet.
 
 3-5 Le nuage reste sur place.
 
@@ -1231,7 +1184,7 @@ Règles Spéciales
 
 Sauvegarde : Un combattant équipé d'une armure carapace bénéficie d'une sauvegarde de 4+.
 
-Initiative : Le poids de l'armure entraine une pénalité de -1 à l'initiative du porteur.
+Initiative : Le poids de l'armure entraîne une pénalité de -1 à l'initiative du porteur.
 
 Bouclier énergétique
 
@@ -1285,7 +1238,7 @@ BOLT FEU D'ENFER
 
 Les Bolts feu d'enfer contiennent un cœur d'acide très corrosif qui inflige des blessures horribles au contact des chairs.
 
-Faute de maintenance appropriée, les bolt feu d'enfer ont souvent des fuites d'acide qui corrodent l'intérieur du dispositif et entraine son explosion.
+Faute de maintenance appropriée, les bolt feu d'enfer ont souvent des fuites d'acide qui corrodent l'intérieur du dispositif et entraîne son explosion.
 
 Un pistolet bolter ou Bolter tirant des bolt feu d'enfer inflige D3 blessures. Cependant, une arme tirant avec ce type de munition explose sur un résultat de 1, 2 ou 3 au lieu de un résultat de 1 à leur jet de munition.
 
