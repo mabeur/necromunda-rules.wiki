@@ -409,17 +409,15 @@ Règles spéciales : Tous les combattants portent un poignard en plus de leurs a
 
 Ces armes primitives sont souvent utilisées par les kids, les guerriers pauvres et les hordes de mutants qui infestent le Sous-Monde. Ce type d'armes comprend les massues et les barres de métal, les marteaux et les haches et d'autres instruments pesants et contondants, comme des matraques cloutées ou des gourdins. Elles peuvent être utilisées à une main, laissant l'autre libre de porter un pistolet ou une autre arme de corps à corps. Comme ces armes sont lourdes, elles sont un peu plus dangereuses que des armes avec lames, mais il est impossible de s'en servir pour parer.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +1   1  -
+Portée             Force       Dommages  Svg.
+Corps à corps  Utilisateur +1     1       -
 
 **Epée tronçonneuse**
 
 L'épée tronçonneuse est une arme bruyante et redoutable, munie d'une lame de scie énergétique. Ses dents acérées sont faites d'adamantium affûté au niveau moléculaire qui peut découper le plastacier. C'est une arme chère et prestigieuse, très prisée des chefs de gangs.
 
-Portée   Force   Dommages   Svg.
-
-Corps à corps  4   1    -2
+Portée       Force   Dommages   Svg.
+Corps à corps  4        1       -2
 
 Règle Spéciale
 
@@ -431,9 +429,8 @@ Bruyante : Cette arme émet un bruit fort et distinctif qui oblige à faire un t
 
 Quelques déséquilibrés préfèrent combattre avec une épée, un gourdin, une barre de métal, une hache, un marteau ou autre arme à deux mains improvisée. Une arme aussi massive est difficile à manier du fait de son poids, mais lorsqu'elle touche un ennemi elle le coupe en deux ou en fait de la chair à pâté.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +2   1  -
+Portée               Force     Dommages  Svg.
+Corps à corps  Utilisateur +2   1         -
 
 À deux mains : Il faut deux mains pour manipuler une telle arme, qui ne peut donc ne jamais être utilisée en même temps qu'une autre.
 
@@ -447,9 +444,8 @@ Une chaîne, libre ou rattachée à une barre de métal, est une arme dangereuse
 
 Un guerrier qui utilise une chaîne ne peut utiliser en même temps une autre arme de corps à corps, à cause de la concentration requise pour continuer à faire tourner la chaîne.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +1   1  -
+Portée               Force      Dommages  Svg.
+Corps à corps  Utilisateur +1   1          -
 
 Annuler : Chaque fléau annule une parade adverse.
 
@@ -461,9 +457,8 @@ Faux Mouvements : L'arme est si difficile à manipuler que chaque fléau va doub
 
 Chaque guerrier nécromundien porte au moins un poignard. Les lourds coutelas à un seul tranchant sont les plus courants, mais certains combattants préfèrent les petits stylets acérés ou les longues dagues à double tranchant. Des lames plus longues sont portées par certains guerriers au lieu de, ou en plus de leur poignard. Les épées courtes et larges sont faciles à porter et bien adaptées aux combats rapides et sanglants. Les épées plus longues sont portées par les guerriers qui préfèrent ce type de combat aux tirs. Les combattants utilisent une grande variété de lames, y compris des machettes et des hachoirs. Toutes ces armes sont similaires et ont-le même profil. La seule différence entre l'épée et le poignard est que l'épée permet de parer.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur   1  -
+Portée            Force   Dommages  Svg.
+Corps à corps  Utilisateur   1       -
 
 Parade : Les épées permettent de parer, voir les détails dans les règles sur les parades.
 
@@ -473,9 +468,8 @@ L'épée énergétique ressemble beaucoup à une épée ordinaire mais c'est en 
 
 Le champ de force démolecularises toutes les matières permettant à l'épée de passer facilement au travers des matériaux les plus dur.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +2  1  -
+Portée           Force         Dommages  Svg.
+Corps à corps  Utilisateur +2   1         -
 
 Parade : Vous pouvez parer avec une épée énergétique, voir le chapitre correspondant du livre de règles.
 
@@ -485,9 +479,8 @@ La hache énergétique est une arme avec une large lame, souvent aussi haute qu'
 
 A cause de sa taille, cette arme est souvent manipulée à deux mains, mais peut aussi l'être à une main, avec une légère réduction de ses effets.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +3  1  -
+Portée              Force      Dommages  Svg.
+Corps à corps  Utilisateur +3    1       -
 
 A-deux-mains : Une hache de force utilisée à une main en utilisant le profil ci-dessus. Sinon, vous pouvez choisir l'utiliser avec les deux mains, en auquel cas ajoutez +1 au bonus de force du profil ci-dessus.
 
@@ -499,9 +492,8 @@ Le champ de démolécularisation permet à l'utilisateur d'arracher et de broyer
 
 Pendant les corps à corps, il est impossible de tenir une autre arme dans le gantelet, mais celui-ci peut être désactivé et utilisé pour tenir une autre arme.
 
-Portée   Force   Dommages  Svg.
-
-Corps à corps  Utilisateur +5  1  -
+Portée         Force           Dommages  Svg.
+Corps à corps  Utilisateur +5   1         -
 
 Matraque électrique
 
@@ -509,24 +501,18 @@ Cette arme n'est utilisée que par les arbitrators, les garants de la justice im
 
 La matraque contient un générateur d'énergie réglable qui peut produire une puissante décharge électrique. Cela permet à l'utilisateur de faire un trou dans un mur ou plus fréquemment d'étourdir un être vivant.
 
-Portée   Force  Dommages  Svg.
-
-Corps à corps  5  1  -2
+Portée        Force  Dommages  Svg.
+Corps à corps  5        1       -2
 
 Hors de Combat : Un guerrier mis au tapis d'un coup de matraque électrique est automatiquement hors de combat, même dans des combats multiples où cela ne devrait normalement pas être le cas.
 
 Blessure : à cause des propriétés particulières de la matraque électrique, les figurines misent hors de combat lance les blessures sur le tableau suivant à la place du tableau des blessures graves.
 
 D6 Résultat
-
 1 Blessure au torse
-
 2 Choc
-
 3 Vieilles blessures
-
 4-5 Récupération totale
-
 6 Capture
 
 PISTOLETS
@@ -537,11 +523,9 @@ PISTOLET MITRAILLEUR
 
 Le pistolet mitrailleur est une version plus petite et plus maniable du fusil d'assaut, capable de fournir un tir rapide. Les armes automatiques, faciles à fabriquer et à utiliser, font partie des plus répandues du Sous-monde. La plupart des armes sont fabriquées dans les usines de la Cité-ruche et vendues dans les profondeurs. Des copies grossières mais tout aussi efficaces sont réalisées dans les ateliers du Sous-monde. Les munitions, pièces détachées et lieux de réparation peuvent être facilement trouvés partout dans le Sousmonde et les commerçants ont toujours un stock d'armes à la disposition de leurs clients. Grâce à sa rapidité de tir, le pistolet mitrailleur est particulièrement efficace à courte portée, ce qui plaît beaucoup à de nombreux gangers.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-12 +2 -  3 1 -  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-12      +2     -     3   1       -             4+
 
 Pistolet bolter
 
@@ -549,21 +533,17 @@ Les pistolets bolters sont des armes sophistiquées qui tirent des munitions exp
 
 Malgré ces inconvénients, le pistolet bolter reste une arme très prisée. Il ne fonctionne pas toujours correctement, mais quand il fonctionne, les résultats sont impressionnants. Les détonations sont assourdissantes et les dommages causés sont redoutables. Plus dangereux qu'un pistolet mitrailleur ou laser, c'est l'arme de poing idéale pour augmenter l'impact personnel d'un chef de gang sur ses rivaux.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-16 +2 -  4 1 -1  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-16     +2      -     4   1       -1           6+
 
 Pistolet automatique
 
 Le pistolet automatique est une arme de poing primitive qui tire des balles classiques. Il est très semblable aux revolvers ou aux petites armes automatiques très prisées au vingtième siècle. Les pistolets automatiques sont fabriqués localement dans le Sous-monde et sont facilement disponibles, simples à entretenir et assez fiables. Les qualités et aspects de ce type d'arme sont très variés. Leur efficacité peut être augmentée en utilisant des balles dum-dum qui sont plus puissantes mais aussi plus chères.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-16 +1 -1  3 1 -  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8     8-16     +1     -1     3    1     -             4+
 
 Balles Dum-dum : Un pistolet automatique peut être chargé avec des balles dum-dum. Ces munitions doivent être achetées séparément, mais elles sont plus efficaces que les munitions classiques et ajoutent +1 à la Force de chaque touche (Force = 4, au lieu de 3).
 
@@ -577,11 +557,9 @@ Les pistolets laser sont introduits dans le Sous-monde par les marchands. Les ac
 
 La technologie laser est facile à produire et, bien que ces armes ne soient pas les plus puissantes, elles sont les plus fiables. Un accumulateur permet de tirer plusieurs fois et peut être rechargé à partir d'une source d'énergie standard ou en exposant ses capteurs à la chaleur ou à la lumière. En cas d'urgence, il peut être rechargé en étant placé dans un feu, mais un tel traitement tend à réduire sa durée de vie et augmente les probabilités de panne. De nombreux combattants expérimentés préfèrent le pistolet laser à d'autres armes plus puissantes pour toutes ces raisons.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-16 +1 -  3 1 -  2+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-8    8-16     +1      -      3   1        -           2+
 
 PISTOLET À AIGUILLES
 
@@ -618,20 +596,14 @@ LANCE-PLASMA
 Les armes à plasma projettent des boules de matière plasmatique incandescente. Quand un projectile de plasma frappe, toute son énergie se disperse et sa cible est volatilisée dans une explosion gigantesque. Les armes à plasma sont extrêmement efficaces et très dangereuses, cependant, elles sont aussi très instables, difficiles à entretenir et souvent dysfonctionnement. L'utilisateur peut réduire cet inconvénient en ne tirant que de petits éclairs d'énergie, mais ceci réduit l'efficacité de l'arme.
 
 Basse Énergie :
-
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-8 8-16 +1 -  4 1 -1  4+
+Portée         Pour toucher   F   Dom.   Mod. de Svg    Jet de Mun.
+Courte Longue  Courte Longue
+0-8    8-16     +1      -     4    1       -1            4+
 
 Puissance Maximum :
-
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
+Portée        Pour toucher    F  Dom.   Mod. de Svg  Jet de Mun.
 Courte Longue Courte Longue
-
-0-8 8-16 +2 -  5 1 -2  6+
+0-8     8-16    +2     -      5  1       -2            6+
 
 Niveaux d'Énergie : Vous pouvez décider d'effectuer un tir à basse énergie ou à puissance maximum. Le profil est différent pour les deux modes. Si vous tirez à puissance maximale après que tous les tirs soient résolus, vous devez lancer un D6 sur le tableau de surchauffe ci-dessous pour voir si l'arme dysfonctionne. Remarque un pistolet à plasma ne peut être utilisé à puissance maximale pendant un corps à corps.
 
@@ -703,11 +675,9 @@ Le fusil d'assaut est une arme automatique à tir rapide. Les fusils d'assaut so
 
 Les fusils d'assaut sont réalisés dans les usines de la Cité-ruche et vendus dans toute la ruche. Des versions rudimentaires mais tout aussi efficaces sont fabriquées dans les ateliers du Sous-monde. Les munitions, pièces de rechange et ateliers de réparations sont relativement faciles à trouver dans le Sous-monde et les marchands ont toujours ce type d'armes et de munitions en stock.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-12 12-24 +1 -  3 1 -  4+
+Portée          Pour toucher   F   Dom.   Mod. de Svg      Jet de Mun.
+Courte Longue   Courte Longue
+0-12   12-24    +1      -      3    1        -                 4+
 
 BOLTER
 
@@ -969,19 +939,15 @@ Quand une boule de plasma frappe sa cible, l'impact et la décharge d'énergie l
 
 Basse Énergie :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-40 - -  7 D3 -4  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-40    -        -    7   D3      -4          4+
 
 Puissance Maximum :
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-72 - -  8 D6 -5  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-72    -       -     8   D6     -5             6+
 
 Explosion / Nuage de gaz : La puissance du lance-plasma lourd est telle que l'explosion recouvre toute une zone : utilisez le petit gabarit d'explosion lorsque vous tirez à basse énergie et utilisez le grand gabarit lorsque vous tirez à puissance maximum.
 
@@ -1003,11 +969,9 @@ Le canon laser est la plus puissante des armes laser disponibles dans le Sous-mo
 
 Le canon laser projette un puissant rayon d'énergie, une décharge pouvant carboniser sa cible ou vaporiser le plastacier. Il a été conçu pour détruire les tanks et autres véhicules lourdement blindés, et sa débauche d'énergie est réellement exagérée dans les espaces confinés du Sous-monde où les cibles sont généralement des êtres humains. Ceci n'en fait pas une arme très prisée, la plupart des combattants lui préfèrent des armes ayant une zone d'effet plus large ou une cadence de tir plus rapide.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-60 - -  9 2D3 -6  2+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-60    -       -     9 2D3       -6           2+
 
 Forte terrifiante : Les effets d'une explosion d'un canon laser sur une cible vivante sont horribles à voir. Si un combattant est mis au tapis ou hors de combat par un tir de canon laser les combattants se trouvant à 6" doivent effectuer un test de commandement au lieu des 2" habituels.
 
@@ -1031,11 +995,9 @@ MITRAILLEUSE
 
 Cette arme lourde d'une conception antédiluvienne est surnommée affectueusement la "grosse mémère". Elle tire des rafales de balles lourdes qui peuvent stopper net un homme en pleine course. Les ateliers du Sous-Monde peuvent assez facilement produire des armes de ce type, l'apparence peut varier légèrement d'un modèle à l'autre, mais le principe de base et les effets sont les mêmes. C'est une arme d'un coût assez bas et qui demande relativement peu d'entretien. En opération, de nombreux gangs assurent leurs arrières avec une mitrailleuse et les véritables pluies de balles qu'elles délivrent ont mis un point final à la carrière d'un bon nombre de combattants du Sous-monde.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-40 - -  4 1 -1  4+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-40    -       -     4   1     -1            4+
 
 Tir soutenu : 1 Dé
 
@@ -1055,27 +1017,20 @@ Deux types de munitions sont couramment disponibles. Les missiles antichars cont
 
 Munition : les missiles suivent la règle habituelle de jet de munition du chapitre tir.
 
-Portée    Pour toucher   F Dom. Mod. de Svg  Jet de Mun.
-
-Courte Longue Courte Longue
-
-0-20 20-72 - -  - - -  6+
+Portée         Pour toucher    F  Dom. Mod. de Svg  Jet de Mun.
+Courte Longue  Courte  Longue
+0-20    20-72    -        -     -   -         -         6+
 
 
 
 Missile antichar
-
 Force   Dommage  Mod. de Svg  Spécial
-
-8 D6  -5  forte puissance d'impact
-
+ 8        D6         -5       forte puissance d'impact
 
 
 Missile à fragmentation
-
 Force   Dommage  Mod. de Svg  Spécial
-
-4 1  -2                 grands gabarits
+ 4         1         -2       grands gabarits
 
 Nuage de gaz : Un missile de frag déverse son contenu explosifs sur une grande surface, ainsi utilisez le grand gabarit.
 
@@ -1094,8 +1049,7 @@ Les grenades antichars sont conçues pour percer les blindages, elles contiennen
 Grenade antichar
 
 Force   Dommage  Mod. de Svg  Spécial
-
-6 D6  -3  -
+ 6        D6         -3         -
 
 
 
@@ -1112,8 +1066,7 @@ Une grenade à fragmentation contient une charge explosive enfermée dans une en
 Grenade à fragmentation
 
 Force   Dommage  Mod. de Svg  Spécial
-
-6 1  -1  grand gabarit
+ 6         1         -1       grand gabarit
 
 Explosion : Comme son nom l'indique, une grenade à fragmentation explose en envoyant des éclats sur une vaste zone, elle utilise donc le gabarit de nuage de gaz lorsqu'elle est tirée.
 
@@ -1122,10 +1075,8 @@ Explosion : Comme son nom l'indique, une grenade à fragmentation explose en env
 Une grenade à fusion ou bombe thermique contient une charge thermique subatomique capable de vaporiser aussi bien la chair qu'une plaque de plastacier. Les effets de la chaleur intense provoquée sont très localisés, cette arme est très rarement utilisée en combat conventionnel, elle est plutôt destinée à démolir des portes ou des machines. Dans ce but, elle est munie d'une surface de contact qui permet de la fixer sur une cible statique.
 
 Grenade à Fusion
-
 Force   Dommage  Mod. de Svg  Spécial
-
-8 2D6                -5  -
+ 8       2D6         -5          -
 
 Démolition seulement : Une grenade à fusion ne peut pas être lancée comme une grenade ordinaire et sa taille l'empêche de l'être par un lance-grenades. Elle doit être fixée sur une cible statique comme expliqué dans le chapitre s'attaquer aux structures.
 
@@ -1190,8 +1141,7 @@ Le combattant est immédiatement mis hors de combat, mais obtient automatiquemen
 Le plasma est une matière dangereuse et instable contenant énormément d'énergie. Quand une grenade à plasma explose, elle génère une sphère de plasma semblable à un soleil miniature.
 
 Force   Dommage  Mod. de Svg  Spécial
-
-5 1  -2  petit gabarit
+ 5        1          -2        petit gabarit
 
 Utilisation : Lancez la grenade normalement et, une fois le point de chute déterminé, placez-y le gabarit d'explosion. Calculez normalement les dommages subis par les figurines recouvertes par le gabarit. Une fois les dommages résolus, n'enlevez pas le gabarit.
 
@@ -1216,8 +1166,7 @@ Egalement connues sous le nom de grenades flash, les grenades photoniques explos
 Cette grenade peut éblouir les ennemis et endommager des équipements sensibles à la lumière, comme les viseurs.
 
 Force   Dommage  Mod. de Svg  Spécial
-
-- -  -  petit gabarit
+ -        -           -       petit gabarit
 
 Utilisation : Lancez la grenade et placez le gabarit d'explosion. Toute figurine touchée est affectée comme décrit plus loin. Notez cependant que les combattants touchés par des flashs ne sont pas bloqués. Autrement dit, bien que touchée, la cible n'est pas blessée et la touche n'est pas considérée comme une touche d'arme ordinaire.
 
