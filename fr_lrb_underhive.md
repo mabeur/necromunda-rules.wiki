@@ -1,5 +1,5 @@
 # NECROMUNDA, *LE JEU DE BATAILLES DANS LE SOUS-MONDE*
-
+<!--
 ## SOMMAIRE
 
 #### [INTRODUCTION](#introduction-1)
@@ -125,7 +125,7 @@
 * GABARITS DE SOUFFLE, D’EXPLOSION ET DE
 * NUAGE DE GAZ
 * RÉSUMÉS DES RÈGLES
-
+-->
 ## INTRODUCTION
 
 Necromunda est un jeu qui met en scène les combats féroces opposant des gangs rivaux dans le dangereux Sous-Monde des Ruches de Necromunda.
