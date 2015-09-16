@@ -528,11 +528,13 @@ réduire ce temps de recharge en ne tirant que de petits
 éclairs d'énergie, mais ceci réduit l'efficacité de l'arme.
 
 **Puissance maximum :**
-| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F    | D   | Mod. de Svg. | Jet de Mun. |
 | ---- | ----- | --- | --- | --- | --- | --- | --- |
-| 0-6 | 6-18 | +2 |  -1 | 6 | 1 | -1 | 4+ |
+| 0-6 | 6-18 | +2 | -1 | 6 | 1 | -1 | 4+ |
 
 **Basse énergie :**
+
 | Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
 | ---- | ----- | --- | --- | --- | --- | --- | --- |
 | 0-6 | 6-12 | +2 | -1 | 4 | 1 | - | 4+ |
