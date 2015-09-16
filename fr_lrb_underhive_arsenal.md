@@ -575,13 +575,7 @@ Cependant, si un test de munitions est raté alors que
 l'arme est chargée de balles dum-dum, l'arme explose
 automatiquement (voyez Explosions d'armes).
 
---------------------- Fin mise en page 2015/09/16 --------
-
-
-37
-
-NECROMUNDA
-LANCE-FLAMMES LÉGER
+#### LANCE-FLAMMES LÉGER
 Cette arme est aussi appelée pistolet lance-flammes ou
 brûleur parmi les gangs du Sous-monde. Il projette un
 jet de liquide inflammable au contact de l'air. Ce
@@ -592,60 +586,29 @@ inutilisable après quelques tirs. La nature instable du
 combustible fait aussi que certains réservoirs se
 révèlent inutilisables et que d'autres explosent d'une
 manière inexpliquée quand ils sont mis en place.
+
 Le lance-flammes est une arme très dangereuse qui
 crache un jet de flammes sur une courte distance.
 À cette portée, il est presque impossible de rater sa
 cible et plusieurs adversaires peuvent être touchés
 par un seul tir.
 
-LANCE-TOILE
-Le lance-toile, ou pistolet à colle comme il est
-surnommé, n'est pas une arme courante. Elle est
-utilisée par les forces de sécurité des Maisons de
-Necromunda pour maîtriser les manifestations et
-capturer vivant des individus.
+| Portée Courte - Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| --------- | --- | --- | --- | --- | --- | --- |
+| Souffle ou corps à corps | - | - | 4 | 1 | -2 | - |
 
-Portée
-Courte Longue
-Souffle ou
-corps à corps
+#####Règles Spéciales
+**Souffle :** Le tir d'un lance-flammes léger est
+représenté par le gabarit de souffle. Il est utilisé
+exactement comme un lance-flammes, reportez-vous
+aux règles de ce dernier pour plus de détails.
 
-L'arme projette un filament de toile gluante qui
-enveloppe et immobilise la cible. Les fils collants se
-solidifient rapidement, maintenant la cible et
-l'empêchant d'effectuer le moindre mouvement.
-Une victime qui se débat trop risque d'être
-étranglée ou même écrasée par la toile qui se
-resserre de plus en plus.
-
-0-4
-
-4-8
-
-Pour toucher
-Courte Longue F
-
--
-
--1
-
--
-
--
-
-4
-
-1
-
--2
-
--
-
-Tir Unique : Le lance-flammes léger n’a que très peu
+**Tir Unique :** Le lance-flammes léger n’a que très peu
 de carburant, bien moins qu’un lance-flammes
 ordinaire. Pour cette raison, il ne peut effectuer
 qu’un seul tir par partie.
-Corps à corps : Tant que le lance-flammes léger ne
+
+**Corps à corps :** Tant que le lance-flammes léger ne
 tire pas, il peut être utilisé au corps à corps comme
 les autres pistolets : le combattant ne relâche que de
 petites langues de flammes qui ne vident pas le
@@ -656,37 +619,34 @@ lance-flammes léger a tiré de la façon normale, il ne
 peut plus être utilisé au corps à corps pour le restant
 de la partie.
 
-Mod. Jet de
-Dom. de Svg. Mun.
 
-- Spécial
+#### LANCE-TOILE
+Le lance-toile, ou pistolet à colle comme il est
+surnommé, n'est pas une arme courante. Elle est
+utilisée par les forces de sécurité des Maisons de
+Necromunda pour maîtriser les manifestations et
+capturer vivant des individus.
 
--
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-Règles Spéciales
-Souffle : Le tir d'un lance-flammes léger est
-représenté par le gabarit de souffle. Il est utilisé
-exactement comme un lance-flammes, reportez-vous
-aux règles de ce dernier pour plus de détails.
+L'arme projette un filament de toile gluante qui
+enveloppe et immobilise la cible. Les fils collants se
+solidifient rapidement, maintenant la cible et
+l'empêchant d'effectuer le moindre mouvement.
+Une victime qui se débat trop risque d'être
+étranglée ou même écrasée par la toile qui se
+resserre de plus en plus.
 
 Le pistolet est massif, possède un canon en forme de
 cône et un petit réservoir séparé contenant la toile
 chimique elle-même. L'arme et son réservoir forment
 un équipement assez encombrant, aussi n'est-elle pas
 très populaire parmi les combattants du Sous-Monde.
-Portée
-Courte Longue
 
-Pour toucher
-Courte Longue F
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-8 | - | -1 | - | Spécial | - | 6+ |
 
-6+
-
-Règles Spéciales
-Cibles Entoilées : Dès que la cible est touchée, elle est
+##### Règles Spéciales
+**Cibles Entoilées :** Dès que la cible est touchée, elle est
 automatiquement entoilée, aucun jet de blessure n'est
 requis et aucune sauvegarde d'armure n'est permise.
 Une cible entoilée ne peut rien faire d'autre que tenter
@@ -697,7 +657,8 @@ la figurine se libère et peut continuer à jouer
 normalement. Si le total est inférieur à 9, la victime
 subit immédiatement une blessure, avec une possibilité
 de sauvegarde d'armure si elle en possède une.
-Libération : Tout lance-toile est muni d'un réservoir
+
+**Libération :** Tout lance-toile est muni d'un réservoir
 de produit solvant pour dissoudre la toile
 synthétique. Toute figurine équipée d'un lance-toile
 peut automatiquement libérer une figurine entoilée
@@ -707,24 +668,31 @@ libérer elle-même de cette façon, la toile est trop
 serrée pour lui permettre d'accéder à son
 pulvérisateur de solvant.
 
-38
 
-NECROMUNDA
+### ARMES DE BASE
+Ce chapitre couvre les armes conçues pour être portées et utilisées des deux mains comme les divers fusils et mitraillettes. Cette catégorie comprend certaines des armes les plus efficaces et les plus fréquemment utilisées par les guerriers du Sous-monde.
 
-ARMES DE BASE
-Ce chapitre couvre les armes conçues pour être portées et utilisées des deux mains comme les divers
-fusils et mitraillettes. Cette catégorie comprend certaines des armes les plus efficaces et les plus
-fréquemment utilisées par les guerriers du Sous-monde.
-
-FUSIL D’ASSAUT
-
-FUSIL LASER
-
+#### FUSIL D’ASSAUT
 Le fusil d'assaut est une arme automatique à tir
 rapide. Les fusils d'assaut sont faciles à fabriquer et
 simples à utiliser. Ils font partie des armes les plus
 répandues dans le Sous-monde.
 
+Les fusils d'assaut sont réalisés dans les usines de la
+Cité-ruche et vendus dans toute la ruche. Des
+versions rudimentaires mais tout aussi efficaces sont
+fabriquées dans les ateliers du Sous-monde. Les
+munitions, pièces de rechange et ateliers de
+réparations sont relativement faciles à trouver dans le
+Sous-monde et les marchands ont toujours ce type
+d'armes et de munitions en stock.
+
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-12 | 12-24 | +1 | - | 3 | 1 | - | 4+ |
+
+####FUSIL LASER
 Les armes laser sont fabriquées en grandes quantités
 dans la Cité-ruche et sont exportées dans toute la
 galaxie pour équiper les forces armées de
@@ -735,21 +703,6 @@ cargaisons. Les accumulateurs énergétiques
 proviennent de la même source ou sont réalisés
 localement. Les pièces de rechange se trouvent
 aisément et les réparations sont faciles à effectuer.
-
-Les fusils d'assaut sont réalisés dans les usines de la
-Cité-ruche et vendus dans toute la ruche. Des
-versions rudimentaires mais tout aussi efficaces sont
-fabriquées dans les ateliers du Sous-monde. Les
-munitions, pièces de rechange et ateliers de
-réparations sont relativement faciles à trouver dans le
-Sous-monde et les marchands ont toujours ce type
-d'armes et de munitions en stock.
-Portée
-Courte Longue
-
-0-12
-
-12-24
 
 La technologie laser est facile à produire et, bien que
 les armes ne soient pas très puissantes, elles sont
@@ -763,23 +716,11 @@ de pannes. Pour ces raisons, de nombreux guerriers
 expérimentés préfèrent les fusils laser à des armes
 plus puissantes.
 
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-12 | 12-24 | +1 | - | 3 | 1 | -1 | 2+ |
 
-+1
-
--
-
-3
-
-1
-
--
-
-4+
-
-BOLTER
+#### BOLTER
 Le bolter est l'arme standard des Space Marines,
 l'élite des troupes de l'Imperium. C'est une arme
 fabriquée en quantités limitées et sa technique de
@@ -788,17 +729,13 @@ extrêmement coûteux. Son bon fonctionnement
 nécessite une attention de tous les instants et une
 maintenance continuelle.
 
-Portée
-Courte Longue
-
-0-12
-
 Les bolters projettent un bolt, un petit missile
 explosif capable de pénétrer les blindages. Les bolts
 sont difficiles à fabriquer et sont rarement
 manufacturés dans le Sous-Monde. Dans l'ensemble,
 les bolters sont rares, chers et ont une forte tendance
 à tomber en panne. Ils sont cependant très efficaces.
+
 En dépit de leurs inconvénients, ce sont des armes
 très appréciées. Ils font beaucoup de bruit et
 provoquent de terribles dommages aux cibles qu'ils
@@ -806,56 +743,14 @@ touchent. Ce sont des armes prestigieuses portées
 par les chefs de gangs et les guerriers qui ne
 craignent pas d’afficher leur prospérité. Un guerrier
 possédant un bolter est toujours un guerrier riche.
-Portée
-Courte Longue
 
-0-12
 
-12-24
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-12 | 12-24 | +1 | - | 4 | 1 | -1 | 6+ |
 
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
 
-+1
-
--
-
-4
-
-1
-
--1
-
-6+
-
-39
-
-12-24
-
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
-
-+1
-
--
-
-3
-
-1
-
--1
-
-2+
-
-NECROMUNDA
-Balle Tueuse : Ce projectile particulièrement lourd
-dispose de sa propre charge propulsive. Cette balle
-est plus puissante et plus précise qu'une balle
-normale, mais aussi plus chère.
-
-FUSIL
+#### FUSIL
 Les fusils sont des armes simples à basse vélocité que
 tous les ateliers du Sous-Monde peuvent produire.
 Leur aspect est très variable et présente souvent des
@@ -870,29 +765,32 @@ conçu pour un tir ou une portée particulière.
 L'ingéniosité des armuriers est assez remarquable à
 ce niveau.
 
-Portée
-Courte Longue
 
-0-4
+##### Règles Spéciales
+**Impact :** L'impact produit par un fusil est capable de
+renverser ou de déséquilibrer un homme. Pour
+représenter cela, une cible effectuant un test de
+chute après avoir été touchée par un fusil applique
+une pénalité de -1 à son Initiative. Ainsi, si son I est
+de 3, elle tombera sur un résultat de 3-6 au lieu de 4-6.
 
-Portée
-Courte Longue
+**Munitions :** Il existe une grande variété de munitions
+et vous pouvez choisir celles que vous utilisez avant
+chaque tir. Les différents effets sont résumés sur le
+profil. Chaque type a ses avantages. Certains sont
+efficaces mais chers et souvent peu fiables. Si vous
+ratez un test de munitions, l'arme et toutes ses
+munitions sont inutilisables pour le reste de la partie.
 
-0-4
+**Balle Normale :** C'est le type standard de munitions.
+Il s'agit d'un projectile solide, plutôt imprécis mais
+assez puissant.
 
--1
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-18 | - | -1 | 4 | 1 | - | 4+ |
 
-4
-
-1
-
--
-
-0-4
-
-4+
-
-Plombs : Il s'agit d'une cartouche remplie de billes de
+**Plombs :** Il s'agit d'une cartouche remplie de billes de
 plomb de type chevrotine. Bien que ce type de
 munitions ne soit pas aussi puissant que les autres, il
 est très utile pour toucher l'ennemi à couvert. Les
@@ -907,147 +805,45 @@ socle à socle avec la cible, ou a portée de balle
 perdue (voir les règles avancées), ces figurines sont
 elles aussi touchées sur 4+, comme pour un tir avec
 gabarit. Résolvez les touches de façon habituelle.
-Portée
-Courte Longue
 
-0-4
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-18 | +1 | -1 | 3 | 1 | - | 4+ |
 
-4-18
+**Balle Tueuse :** Ce projectile particulièrement lourd
+dispose de sa propre charge propulsive. Cette balle
+est plus puissante et plus précise qu'une balle
+normale, mais aussi plus chère.
 
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-18 | - | - | 4 | 1 | -2 | 4+ |
 
-+1
-
--1
-
-3
-
-1
-
--
-
-4-18
-
-Portée
-Courte Longue
-
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
-
--
-
-4
-
-1
-
--2
-
-4+
-
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
-
--
-
--1
-
-4
-
-1
-
--
-
-6+
-
-en fait une adaptation du projectile de bolter et ses
-propriétés sont similaires (y compris le fait d'être
-quelque peu capricieux). La longue portée du fusil
-passe à 24 ps quand il tire ce type de projectile.
-
-Balle Normale : C'est le type standard de munitions.
-Il s'agit d'un projectile solide, plutôt imprécis mais
-assez puissant.
-
-4-18
-
--
-
-Bolt : Il s'agit d'un petit missile autopropulsé. C'est
-
-Munitions : Il existe une grande variété de munitions
-et vous pouvez choisir celles que vous utilisez avant
-chaque tir. Les différents effets sont résumés sur le
-profil. Chaque type a ses avantages. Certains sont
-efficaces mais chers et souvent peu fiables. Si vous
-ratez un test de munitions, l'arme et toutes ses
-munitions sont inutilisables pour le reste de la partie.
-
-0-4
-
--
-
-Balle Incendiaire : Cette balle creuse contient une
+**Balle Incendiaire :** Cette balle creuse contient une
 petite charge de produit chimique inflammable. À
 l’impact, elle enveloppe sa cible de flammes qui
 brûlent les vêtements et se rient de toute protection.
 Une balle incendiaire permet de relancer les jets
 pour blesser ratés.
 
-Règles Spéciales
-Impact : L'impact produit par un fusil est capable de
-renverser ou de déséquilibrer un homme. Pour
-représenter cela, une cible effectuant un test de
-chute après avoir été touchée par un fusil applique
-une pénalité de -1 à son Initiative. Ainsi, si son I est
-de 3, elle tombera sur un résultat de 3-6 au lieu de 4-6.
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-18 | - | -1 | 4 | 1 | - | 6+ |
 
-Portée
-Courte Longue
+**Bolt :** Il s'agit d'un petit missile autopropulsé. C'est
+en fait une adaptation du projectile de bolter et ses
+propriétés sont similaires (y compris le fait d'être
+quelque peu capricieux). La longue portée du fusil
+passe à 24 ps quand il tire ce type de projectile.
 
-4-18
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-4 | 4-24 | - | - | 4 | 1 | - | 6+ |
 
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
+### ARMES SPÉCIALES
+Les armes spéciales sont similaires en taille et en conception aux armes de base et, tout comme elles, elles requièrent les deux mains pour être utilisées. Ce sont des armes techniquement sophistiquées qui nécessitent soin et compétence. Pour cette raison, tout le monde ne peut pas utiliser ces armes qui restent le plus souvent l'apanage des balaises ou des chefs de gangs.
 
-4+
-
-40
-
-4-24
-
-Pour toucher
-Mod. Jet de
-Courte Longue F Dom. de Svg. Mun.
-
--
-
--
-
-4
-
-1
-
--1
-
-6+
-
-NECROMUNDA
-
-ARMES SPÉCIALES
-Les armes spéciales sont similaires en taille et en conception aux armes de base et, tout comme elles,
-elles requièrent les deux mains pour être utilisées. Ce sont des armes techniquement sophistiquées
-qui nécessitent soin et compétence. Pour cette raison, tout le monde ne peut pas utiliser ces armes qui
-restent le plus souvent l'apanage des balaises ou des chefs de gangs.
-
-LANCE-FLAMMES
-
-LANCE-GRENADES
-
+#### LANCE-FLAMMES
 Le lance-flammes crache un jet de produits chimiques
 inflammables, une matière instable qui prend feu au
 contact de l'air. Ce combustible volatile est conservé
@@ -1059,6 +855,27 @@ instable et capricieuse du combustible rend également
 certains réservoirs inutilisables alors que d'autres
 explosent soudain quand ils sont mis en place.
 
+Le lance-flammes est une arme très dangereuse qui
+projette une vague de flammes sur une courte distance.
+À cette portée il est presque impossible de rater et
+plusieurs cibles peuvent être touchées par un même tir.
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| Spécial | Spécial | - | - | 4 | 1 | -2 | 4+ |
+
+##### Règles Spéciales
+**Test de Munitions :** Un test de munitions est requis
+chaque fois que le lance-flammes tire, quel que soit le
+résultat pour toucher. Les lance-flammes sont des
+armes très peu fiables, il ne vaut donc mieux pas
+compter sur eux pour toute la partie.
+
+**Souffle :** Le tir d'un lance-flammes est représenté par
+le gabarit de souffle. Reportez-vous aux règles de tir
+pour plus de détails.
+
+#### LANCE-GRENADES
 Un lance-grenades est un lanceur léger tubulaire
 capable d'expédier la plupart des types de grenades
 au moyen d'une charge de gaz comprimé. Les
@@ -1067,27 +884,11 @@ fragmentation et les grenades antichars conçues pour
 éventrer des cibles blindées. Ces grenades,
 suffisamment simples pour être réalisées dans le
 Sous-monde, sont souvent fabriquées sur place.
+
 Cette arme est rudimentaire et très robuste. Sa
 réserve de gaz comprimé est vite consommée, mais la
 recharger demande simplement une source de gaz à
 relier au réservoir interne.
-
-Le lance-flammes est une arme très dangereuse qui
-projette une vague de flammes sur une courte distance.
-À cette portée il est presque impossible de rater et
-plusieurs cibles peuvent être touchées par un même tir.
-Portée
-Courte Longue
-Spécial
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-4
 
 Les grenades à fragmentation et antichars sont décrites
 dans le chapitre grenades. Lorsque vous équipez une
@@ -1097,101 +898,38 @@ ou jusqu'à ce que vous ratiez un test de munitions. Les
 autres grenades sont : asphyxiantes, photoniques, à
 plasma, cauchemar, fumigènes et hallucinogènes.
 
-Mod. Jet de
-Dom. de Svg. Mun.
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-60 | - | -1 | - | - | - | Auto |
 
-1
-
--2
-
-4+
-
-Règles Spéciales
-Test de Munitions : Un test de munitions est requis
-chaque fois que le lance-flammes tire, quel que soit le
-résultat pour toucher. Les lance-flammes sont des
-armes très peu fiables, il ne vaut donc mieux pas
-compter sur eux pour toute la partie.
-
-Portée
-Courte Longue
-
-0-20
-
-20-60
-
-Pour toucher
-Courte Longue F
-
--
-
--1
-
--
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
--
-
--
-
-Auto
-
-Règle Spéciale
-Mouvement ou Tir : Le recul important de l’arme
+##### Règle Spéciale
+**Mouvement ou Tir :** Le recul important de l’arme
 empêche un combattant d'utiliser un lance-grenades
 et de se déplacer dans le même tour. Il peut tirer ou
 se déplacer, mais pas les deux.
 
-Souffle : Le tir d'un lance-flammes est représenté par
-le gabarit de souffle. Reportez-vous aux règles de tir
-pour plus de détails.
 
-FUSEUR
+#### FUSEUR
 Le fuseur est également appelé micro-ondes,
 ramollisseur ou vaporisateur. Il provoque une
 agitation thermique sub-moléculaire qui cuit
 littéralement la cible, la fait fondre ou la vaporise. Un
 fuseur peut même liquéfier du plastacier et ses effets
 sur les tissus vivants sont réellement abominables.
+
 L'arme ne fait aucun bruit lorsqu'elle est utilisée. Le
 passage du rayon chauffe l'air jusqu'à des
 températures incroyables, provoquant un sifflement
 caractéristique qui devient un véritable vacarme
 lorsque la chair vivante est touchée et que l'humidité
 du corps se vaporise bruyamment.
-Portée
-Courte Longue
 
-0-6
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-6 | 6-12 | +1 | - | 8 | 1D6 | -4 | 4+ |
+
+#### FUSIL À AIGUILLES
 
-41
-
-6-12
-
-Pour toucher
-Courte Longue F
-
-+1
-
--
-
-8
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1D6
-
--4
-
-4+
-
-NECROMUNDA
-FUSIL À AIGUILLES
-
-LANCE-PLASMA
 
 Le fusil à aiguilles est une arme de snipers. C'est un
 appareil laser complexe et relativement rare dans le
@@ -1205,114 +943,51 @@ aiguilles est le silence, c’est par conséquent l'arme
 favorite des assassins et autres personnages animés de
 mauvaises intentions mais voulant rester discrets.
 
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-16 | 16-32 | +1 | - | 3 | 1 | -1 | 6+ |
+
+##### Règles Spéciales
+**Aiguilles Toxiques :** Aucun jet de blessure n'est requis pour cette arme. Si la cible est touchée, les toxines infligent automatiquement 1 blessure. Effectuez normalement les sauvegardes d'armures.
+
+**Dommages :** Une cible perdant son dernier Point de
+Vie à cause d'une aiguille toxique ne lance pas sur le
+Tableau des Dommages. Elle lance un dé sur le tableau
+ci-dessous lorsque la blessure est subie et au cours
+des phases de ralliement suivantes. Lancez 1D6.
+
+| 1D6 | Résultat |
+| --- | -------- |
+| 1-2 | **Aucun Effet :** Le poison a perdu toute efficacité. La cible peut continuer à combattre normalement, comme si elle avait subi une blessure légère, sauf qu'elle ne perd pas de point de CC et de CT. |
+| 3-4 | **Sonné :** La cible est suffisamment consciente pour ramper sur 2 ps mais elle ne peut rien faire d'autre. Ces effets sont les mêmes que pour un combattant “au tapis”. |
+| 5 | **Comateux :** La cible est inconsciente et tombe au sol. Elle ne peut pas du tout se déplacer. | 
+| 6 | **Hors de Combat :** La cible est au sol sans donner le moindre signe de vie. Elle peut être morte ou agonisante, mais elle est de toute façon neutralisée par le poison pour le reste de la partie. Retirez la figurine du jeu comme toute autre figurine hors de combat. | 
+
+#### LANCE-PLASMA
 Les armes à plasma tirent des boules de plasma, une
 matière incandescente énergétisée. Lorsque le
 plasma touche une cible, l'énergie est libérée et la
 victime disparaît dans une formidable explosion.
 
-Portée
-Courte Longue
+Les armes à plasma sont très efficaces et très dangereuses. Le plus gros désavantage d'un lanceplasma est qu'il lui faut un long moment pour se recharger après avoir tiré.
 
-0-16 16-32
+L'utilisateur peut éviter ce problème en tirant de courtes rafales mais ceci réduit sensiblement l'efficacité du tir.
 
-Pour toucher
-Courte Longue F
+**Basse énergie**
 
-+1
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-6 | 6-16 | +1 | - | 5 | 1 | -1 | 4+ |
+
+**Puissance maximum**
 
--
-
-3
-
-Les armes à plasma sont très efficaces et très
-dangereuses. Le plus gros désavantage d'un lanceplasma est qu'il lui faut un long moment pour se
-recharger après avoir tiré.
-L'utilisateur peut éviter ce problème en tirant de
-courtes rafales mais ceci réduit sensiblement
-l'efficacité du tir.
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--1
-
-Basse Énergie :
-
-6+
-
-Portée
-Courte Longue
-
-Règles Spéciales
-Aiguilles Toxiques : Aucun jet de blessure n'est
-requis pour cette arme. Si la cible est touchée, les
-toxines infligent automatiquement 1 blessure.
-Effectuez normalement les sauvegardes d'armures.
-
-0-6
-
-Portée
-Courte Longue
-
-3-4
-
-Sonné : La cible est suffisamment consciente
-pour ramper sur 2 ps mais elle ne peut rien
-faire d'autre. Ces effets sont les mêmes que
-pour un combattant “au tapis”.
-
-5
-
-Comateux : La cible est inconsciente et tombe
-au sol. Elle ne peut pas du tout se déplacer.
-
-6
-
-Hors de Combat : La cible est au sol sans
-donner le moindre signe de vie. Elle peut être
-morte ou agonisante, mais elle est de toute
-façon neutralisée par le poison pour le reste de
-la partie. Retirez la figurine du jeu comme toute
-autre figurine hors de combat.
-
--
-
-5
-
-1
-
--1
-
-4+
-
-0-6
-
-6-24
-
-Pour toucher
-Courte Longue F
-
-+1
-
--
-
-7
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--2
-
-4+
-
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-6 | 6-24 | +1 | - | 7 | 1 | -2 | 4+ |
 Tir Soutenu : 1D3
 
-Règle Spéciale
-Niveaux d’Énergie : Vous pouvez choisir de régler
+##### Règle Spéciale
+**Niveaux d’Énergie :** Vous pouvez choisir de régler
 l'arme sur basse énergie ou sur puissance maximum.
 Comme vous pouvez le voir, le profil pour chaque
 réglage est différent. Si vous tirez en puissance
@@ -1321,58 +996,17 @@ que l'arme ne se soit rechargée, ce qui nécessite
 l’intégralité du tour suivant du tireur. Cette
 restriction ne s'applique pas au tir à basse énergie.
 
-1D6 Résultat
-Aucun Effet : Le poison a perdu toute
-efficacité. La cible peut continuer à combattre
-normalement, comme si elle avait subi une
-blessure légère, sauf qu'elle ne perd pas de
-point de CC et de CT.
-
-+1
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-Puissance Maximum :
-
-Dommages : Une cible perdant son dernier Point de
-Vie à cause d'une aiguille toxique ne lance pas sur le
-Tableau des Dommages. Elle lance un dé sur le tableau
-ci-dessous lorsque la blessure est subie et au cours
-des phases de ralliement suivantes. Lancez 1D6.
-
-1-2
-
-6-16
-
-Pour toucher
-Courte Longue F
-
 Notez que le tir soutenu n'est possible qu'en cas
 d'utilisation de l'arme en puissance maximum.
 
-42
+### ARMES LOURDES
+Cette catégorie représente les armes particulièrement volumineuses et puissantes. Trop lourdes et encombrantes pour être utilisées par un combattant ordinaire, elles sont aussi difficiles à entretenir et à réparer. Seuls des combattants possédant des connaissances spéciales peuvent espérer posséder une arme lourde et la plupart des gangs n’en ont qu'un ou deux capables d'en porter. Ces individus sont appelés “balaises” car ils ont réellement besoin de l'être, aussi bien au niveau technique qu’au niveau musculaire.
 
-NECROMUNDA
+Toutes les armes lourdes décrites ici sont encombrantes et d'un poids élevé, ce qui monopolise une partie de la force physique et de l'énergie de l'utilisateur. Des pièces détachées, les munitions et un outillage de
+base ajoutent du poids supplémentaire. Un combattant équipé d'une arme lourde ne peut donc pas se déplacer et tirer dans le même tour. Si vous décidez de vous déplacer, vous ne pourrez pas tirer, bien que
+vous puissiez vous mettre en alerte et tirer durant le tour ennemi si vous le souhaitez. Ces règles s'appliquant à toutes les armes lourdes, elles ne sont donc pas rappelées dans les règles de chaque arme.
 
-ARMES LOURDES
-Cette catégorie représente les armes particulièrement volumineuses et puissantes. Trop lourdes et
-encombrantes pour être utilisées par un combattant ordinaire, elles sont aussi difficiles à entretenir
-et à réparer. Seuls des combattants possédant des connaissances spéciales peuvent espérer posséder
-une arme lourde et la plupart des gangs n’en ont qu'un ou deux capables d'en porter. Ces individus
-sont appelés “balaises” car ils ont réellement besoin de l'être, aussi bien au niveau technique qu’au
-niveau musculaire.
-Toutes les armes lourdes décrites ici sont encombrantes et d'un poids élevé, ce qui monopolise une partie
-de la force physique et de l'énergie de l'utilisateur. Des pièces détachées, les munitions et un outillage de
-base ajoutent du poids supplémentaire. Un combattant équipé d'une arme lourde ne peut donc pas se
-déplacer et tirer dans le même tour. Si vous décidez de vous déplacer, vous ne pourrez pas tirer, bien que
-vous puissiez vous mettre en alerte et tirer durant le tour ennemi si vous le souhaitez. Ces règles
-s'appliquant à toutes les armes lourdes, elles ne sont donc pas rappelées dans les règles de chaque arme.
-
-AUTOCANON
-
-LANCE-PLASMA LOURD
-
+#### AUTOCANON
 L'autocanon est une arme lourde automatique, une
 version plus grosse et plus puissante du fusil d'assaut.
 Il possède une cadence de tir élevée, tirant des
@@ -1383,46 +1017,35 @@ recul brutal en font une arme très difficile à utiliser qui
 sape l'énergie de son utilisateur. Étant très efficace, elle
 reste cependant une des armes les plus appréciées.
 
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-72 | - | - | 8 | 1D6 | -3 | 4+ |
+Tir Soutenu : 1D3
+
+####LANCE-PLASMA LOURD
 Le lance-plasma lourd ou “canon soleil” comme il est
 aussi appelé, projette des boules d'énergie plasmatique
 incandescentes, de la matière surchauffée.
 
-Portée
-Courte Longue
+Quand une boule de plasma frappe sa cible, l'impact et la décharge d'énergie l'éparpillent en une violente explosion. Les armes à plasma sont extrêmement
+efficaces et très dangereuses, et cette version lourde est la plus redoutable. Le principal inconvénient des armes à plasma est leur forte consommation d'énergie qui entraîne un temps de rechargement assez long. L'utilisateur d'un lance-plasma lourd peut modérer cet inconvénient en tirant à basse énergie pour économiser sa réserve d'énergie.
 
-0-20 20-72
+**Basse énergie**
 
-Pour toucher
-Courte Longue F
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-40 | - | - | 7 | 1D3 | -2 | 4+ |
 
--
+**Puissance maximum**
 
--
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-72 | - | - | 10 | 1D6 | -6 | 4+ |
+Tir Soutenu : 1D3
 
-Quand une boule de plasma frappe sa cible, l'impact
-et la décharge d'énergie l'éparpillent en une violente
-explosion. Les armes à plasma sont extrêmement
-efficaces et très dangereuses, et cette version lourde
-est la plus redoutable. Le principal inconvénient des
-armes à plasma est leur forte consommation
-d'énergie qui entraîne un temps de rechargement
-assez long. L'utilisateur d'un lance-plasma lourd peut
-modérer cet inconvénient en tirant à basse énergie
-pour économiser sa réserve d'énergie.
 
-Mod. Jet de
-Dom. de Svg. Mun.
-
-8 1D6
-
--3
-
-4+
-
-Tir soutenu : 1D3
-
-Règles Spéciales
-Niveaux d’Énergie : Vous pouvez décider de tirer à
+#####Règles Spéciales
+**Niveaux d’Énergie :** Vous pouvez décider de tirer à
 basse énergie ou à puissance maximum. Le profil
 pour chaque mode est différent. Si vous tirez en
 utilisant la puissance maximum, vous ne pourrez pas
@@ -1430,7 +1053,13 @@ le faire à nouveau avant que l'arme ne se soit rechargée
 (c’est-à-dire pas de tir lors du prochain tour). Cette
 restriction ne s'applique pas à un tir à basse énergie.
 
-BOLTER LOURD
+**Explosion :** Quel que soit le niveau d’énergie choisi,
+la puissance du lance-plasma lourd est telle que
+l’explosion recouvre toute une zone : utilisez le petit
+gabarit d’explosion lorsque vous tirez.
+
+
+####BOLTER LOURD
 Toutes les armes à bolts sont sophistiquées et
 perfectionnées, et cette version lourde est à la fois
 efficace et complexe. Elle est très volumineuse et
@@ -1438,12 +1067,6 @@ ceux qui la portent la surnomment “brise-reins”.
 Comme tous les bolters, elle est extrêmement
 bruyante et ses projectiles explosent au contact de
 leur cible, provoquant d'énormes dégâts.
-
-Explosion : Quel que soit le niveau d’énergie choisi,
-la puissance du lance-plasma lourd est telle que
-l’explosion recouvre toute une zone : utilisez le petit
-gabarit d’explosion lorsque vous tirez.
-
 Seuls des combattants expérimentés et physiquement
 très résistants peuvent prétendre à l'utilisation d'un
 bolter lourd. La nécessité d'entretien constant le rend
@@ -1451,79 +1074,13 @@ bolter lourd. La nécessité d'entretien constant le rend
 savent s'en servir, c'est une arme prestigieuse, maniée
 par les plus dangereux des combattants.
 
-Basse Énergie :
-Portée
-Courte Longue
 
-0-20 20-40
-Portée
-Courte Longue
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-40 | - | - | 5 | 1D3 | -2 | 6+ |
+Tir soutenu: 2D3
 
-0-20 20-40
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-5 1D3
-
--2
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-7 1D3
-
--2
-
-4+
-
-Puissance Maximum :
-
-6+
-
-Portée
-Courte Longue
-
-Tir soutenu : 2D3
-
-0-20 20-72
-
-43
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-10 1D6
-
--6
-
-4+
-
-NECROMUNDA
-MITRAILLEUSE
-
-LANCE-MISSILES
+####MITRAILLEUSE
 
 Cette arme lourde d'une conception antédiluvienne est
 surnommée affectueusement la “grosse mémère”. Elle
@@ -1538,31 +1095,24 @@ avec une mitrailleuse et les véritables pluies de balles
 qu'elles délivrent ont mis un point final à la carrière
 d'un bon nombre de combattants du Sous-monde.
 
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-40 | - | - | 4 | 1 | -1 | 4+ |
+Tir soutenu: 2D3
+
+####LANCE-MISSILES
 Le lance-missiles est un appareil complexe et lourd.
 Bien que d'un coût très élevé, cette arme est très
 appréciée pour sa polyvalence et ceux qui peuvent
 l'acheter et payer ensuite l'entretien et des munitions
 n'hésitent pas à le faire.
 
-Portée
-Courte Longue
-
-0-20 20-40
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-4
-
 Tous les lance-missiles ne sont pas identiques, mais la
 plupart sont similaires et fabriqués dans les usines de
 la Cité-ruche plutôt que dans les ateliers du Sousmonde. Certains artisans adaptent ou modifient les
 lance-missiles, mais ceci nécessite un talent
 considérable.
+
 Deux types de munitions sont couramment
 disponibles. Ce sont des missiles autopropulsés placés
 dans un chargeur ou un magasin, même si certaines
@@ -1573,41 +1123,32 @@ missiles à fragmentation contiennent une charge
 explosive qui couvre une zone d'effet plus large. Ces
 derniers sont les plus utilisés dans le Sous-monde.
 
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--1
-
-4+
-
-Tir soutenu : 2D3
-
-Portée
-Courte Longue
-
-0-20 20-72
-
-Pour toucher
-Courte Longue F
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-selon le missile (voir ci-dessous)
-
-auto
-
-Règles Spéciales
-Missile Antichar : Ce missile est conçu pour déchirer
+##### Règles Spéciales
+**Missile Antichar :** Ce missile est conçu pour déchirer
 l'épais blindage d'une cible à l'aide d'une charge
 creuse concentrée. Il est donc particulièrement
 efficace pour détruire les machines de guerre et
 autres cibles fortement blindées. Le profil du missile
 est le suivant.
 
-CANON LASER
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-72 | - | - | 8 | 1D6 | -6 | auto |
+
+**Missile à Fragmentation :** Ce missile explose à
+l’impact, arrosant les environs de shrapnels. Ce
+missile est idéal pour décimer les groupes de
+combattants évoluant à découvert. Le profil du
+missile est le suivant, il utilise le gabarit d’explosion.
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-72 | - | - | 4 | 1 | -1 | auto |
+Petit gabarit d'explosion
+
+
+
+#### CANON LASER
 Le canon laser est la plus puissante des armes laser
 disponibles dans le Sous-monde. C'est une arme de
 guerre, fabriquée dans les usines de la Cité-ruche
@@ -1616,41 +1157,6 @@ exemplaires se retrouvent comme par magie entre les
 mains des combattants des gangs, bien que les
 marchands hésitent à introduire des armes d'une telle
 puissance dans la société anarchique du Sous-monde.
-
-0-20 20-60
-
-Pour toucher
-Courte Longue F
-
--
-
--
-
-9
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-2D6
-
--6
-
-Dom.
-
-8
-
-1D6
-
-Mod. de Svg. Spécial
--6
-
--
-
-Missile à Fragmentation : Ce missile explose à
-l’impact, arrosant les environs de shrapnels. Ce
-missile est idéal pour décimer les groupes de
-combattants évoluant à découvert. Le profil du
-missile est le suivant, il utilise le gabarit d’explosion.
 
 Le canon laser projette un puissant rayon d'énergie,
 une décharge pouvant carboniser sa cible ou
@@ -1662,50 +1168,24 @@ généralement des êtres humains. Ceci n'en fait pas
 une arme très prisée, la plupart des combattants lui
 préfèrent des armes ayant une zone d'effet plus large
 ou une cadence de tir plus rapide.
-Portée
-Courte Longue
 
-Force
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-20 | 20-40 | - | - | 9 | 2D6 | -6 | 4+ |
 
-4+
 
-44
+#### GRENADES
 
-Force
-
-Dom.
-
-4
-
-1
-
-Mod. de Svg. Spécial
--1
-
-Petit gabarit
-d’explosion
-
-NECROMUNDA
-
-GRENADES
 Les grenades peuvent être lancées à la main ou projetées grâce à un lance-grenades, une arme
 tubulaire utilisant du gaz sous pression ou une décharge électromagnétique. Il existe de nombreux
 types différents de grenades, y compris des engins étranges et peu fiables bricolés par les combattants
 eux-mêmes, mais les plus courantes sont les grenades à fragmentation et les grenades antichars.
+
 Quelles que soient les grenades dont vous êtes
 équipé, en lancer une compte comme un tir dans la
 phase de tir, un combattant peut donc tirer avec ses
 armes ou lancer une grenade, mais pas les deux. Voir
 le paragraphe Grenades dans le chapitre Tir.
-
-À FRAGMENTATION
-Une grenade à fragmentation contient une charge
-explosive enfermée dans une enveloppe conçue pour
-s'éparpiller en de redoutables éclats tranchants lors de
-l'explosion. C'est une arme très courante, facile à
-fabriquer et très efficace. Les grenades à fragmentation
-sont souvent fabriquées dans de petits ateliers du
-Sous-monde ou par les combattants eux-mêmes.
 
 Quand vous équipez un combattant avec des
 grenades, on considère qu'il en porte assez pour
@@ -1714,10 +1194,9 @@ de grenades s'il doit effectuer un test de munitions, le
 jet de munitions pour toutes les grenades lors d'un
 tel test est donc “Auto”.
 
-Force
-3
-
 Si vous êtes à cours de munitions avec un lancegrenades, le type de grenades est épuisé et le lancegrenades est inutilisable.
+
+#### ANTICHAR
 
 Les grenades antichars sont conçues pour percer les
 blindages, elles contiennent pour cela une charge
@@ -1727,32 +1206,56 @@ concentrée la rend moins efficace qu'une grenade à
 fragmentation dans les combats livrés dans le Sousmonde. Elle est très efficace contre les cibles
 résistantes, comme les bâtiments, ou pour anéantir
 un terrier fortifié.
-Dommages
-1D6
 
-Mod. de Svg.
--3
+| Force | Dommages | Mod. de Svg. | Spécial |
+| --- | ---- | ---- | ---- |
+| 6 | 1D6 | -3 | - |
 
-Mod. de Svg. Spécial
--1
-Petit gabarit
-d’explosion
+#####Règles Spéciales
+**-1 pour Toucher :** Une grenade antichar est une
+grosse grenade provoquant une explosion concentrée.
+Il est donc plus difficile de toucher une cible avec
+une telle grenade qu'avec une d'un autre type et une
+pénalité pour toucher de -1 s'applique quand on en
+lance une.
 
-Règle Spéciale
-Explosion : Comme son nom l’indique, une grenade
+**Dispersion :** Bien que cette grenade n'utilise pas de
+gabarit, elle est déviée si elle rate sa cible, comme les
+autres grenades. Pour toucher sa cible, elle doit
+exploser en plein dessus.
+
+**Destruction :** Une grenade antichar peut être fixée
+directement sur une cible immobile située à 1 ps ou
+moins du combattant, durant la phase de tir (sur une
+porte, une pompe à eau ou toute autre
+construction). La grenade touche automatiquement
+sans qu'un jet pour toucher ou de dispersion ne soit
+requis. Il n'est pas possible d'utiliser une autre arme
+pendant le tour où la grenade est mise en place.
+
+
+
+####À FRAGMENTATION
+Une grenade à fragmentation contient une charge
+explosive enfermée dans une enveloppe conçue pour
+s'éparpiller en de redoutables éclats tranchants lors de
+l'explosion. C'est une arme très courante, facile à
+fabriquer et très efficace. Les grenades à fragmentation
+sont souvent fabriquées dans de petits ateliers du
+Sous-monde ou par les combattants eux-mêmes.
+
+| Force | Dommages | Mod. de Svg. | Spécial |
+| --- | ---- | ---- | ---- |
+| 3 | 1 | -3 | Petit gabarit d'explosion |
+
+#####Règle Spéciale
+**Explosion :** Comme son nom l’indique, une grenade
 à fragmentation explose en envoyant des éclats sur
 une vaste zone, elle utilise donc le petit gabarit
 d’explosion lorsqu’elle est tirée.
 
-ANTICHAR
 
-Force
-6
-
-Dommages
-1
-
-À FUSION
+####À FUSION
 Une grenade à fusion ou bombe thermique contient
 une charge thermique subatomique capable de
 vaporiser aussi bien la chair qu'une plaque de
@@ -1763,31 +1266,12 @@ destinée à démolir des portes ou des machines. Dans
 ce but, elle est munie d'une surface de contact qui
 permet de la fixer sur une cible statique.
 
-Spécial
--
+| Force | Dommages | Mod. de Svg. | Spécial |
+| --- | ---- | ---- | ---- |
+| 8 | 1D6 | -4 | - |
 
-Règles Spéciales
--1 pour Toucher : Une grenade antichar est une
-grosse grenade provoquant une explosion concentrée.
-Il est donc plus difficile de toucher une cible avec
-une telle grenade qu'avec une d'un autre type et une
-pénalité pour toucher de -1 s'applique quand on en
-lance une.
-
-Force
-8
-
-Dommages
-1D6
-
-Mod. de Svg.
--4
-
-Spécial
--
-
-Règle Spéciale
-Démolition : Une grenade à fusion ne peut pas être
+#####Règle Spéciale
+**Démolition :** Une grenade à fusion ne peut pas être
 lancée comme une grenade ordinaire et sa taille
 l'empêche de l'être par un lance-grenades. Elle doit
 être fixée sur une cible statique (porte, pompe à eau
@@ -1798,20 +1282,9 @@ dispersion. Le combattant ne peut pas utiliser d'autre
 arme pendant la phase de tir durant laquelle il a
 placé la grenade.
 
-Dispersion : Bien que cette grenade n'utilise pas de
-gabarit, elle est déviée si elle rate sa cible, comme les
-autres grenades. Pour toucher sa cible, elle doit
-exploser en plein dessus.
-Destruction : Une grenade antichar peut être fixée
-directement sur une cible immobile située à 1 ps ou
-moins du combattant, durant la phase de tir (sur une
-porte, une pompe à eau ou toute autre
-construction). La grenade touche automatiquement
-sans qu'un jet pour toucher ou de dispersion ne soit
-requis. Il n'est pas possible d'utiliser une autre arme
-pendant le tour où la grenade est mise en place.
 
-45
+
+--------------------- Fin mise en page 2015/09/16 --------
 
 NECROMUNDA
 À GAZ
