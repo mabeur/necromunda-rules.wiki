@@ -1,4 +1,3 @@
-
 ## ARSENAL
 Ce chapitre du livre de règles de Necromunda décrit les différentes armes utilisées par les gangers
 ainsi que leur équipement, comme les armures et les viseurs. En plus du matériel classique et facile
@@ -149,7 +148,7 @@ rencontrée dans le Sous-monde.
 
 | Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Modificateur de Sauvegarde | Jet de Munition |
 | ---- | ----- | --- | --- | --- | --- | --- | --- |
-| 0-12 | 12-24 | +1 |  a | 3 | 1 | -1 | 2+ |
+| 0-12 | 12-24 | +1 |  - | 3 | 1 | -1 | 2+ |
 
 ##### Courte Portée
 La portée courte de l'arme. Celle-ci est donnée en ps,
@@ -188,7 +187,7 @@ armes ratent automatiquement leur jet de munition,
 elles sont indiquées "Auto" (échec automatique).
 
 
-ARMES DE CORPS À CORPS
+### ARMES DE CORPS À CORPS
 Les armes de corps à corps comprennent des armes primitives comme des poignards, des gourdins et
 d'autres plus modernes comme des haches énergétiques. Elles ne peuvent pas être utilisées pour tirer,
 mais servent exclusivement pour les corps à corps. Comme cela est vrai pour toutes les armes de cette
@@ -196,10 +195,7 @@ catégorie, ceci n'est pas noté dans les descriptions des règles spéciales ma
 par le terme “Corps à corps”. Tous les combattants portent un poignard en plus de leurs autres armes.
 S'il n'est pas apparent sur la figurine, il est censé être dissimulé dans une botte ou dans ses vêtements.
 
-HACHE, ÉPÉE OU GOURDIN À DEUX MAINS
-
-CHAÎNE & FLÉAU
-
+#### HACHE, ÉPÉE OU GOURDIN À DEUX MAINS
 Quelques déséquilibrés préfèrent combattre avec une
 épée, un gourdin, une barre de métal, une hache, un
 marteau ou autre arme à deux mains improvisée. Une
@@ -209,6 +205,19 @@ en deux ou en fait de la chair à pâté. Il faut deux mains
 pour manipuler une telle arme, qui ne peut donc
 jamais être utilisée en même temps qu'une autre.
 
+| Portée | Force | Dommages | Svg. |
+| ------ | ----- | -------- | ---- |
+| Corps à corps | Utilisateur +2 | 1 | - |
+
+##### Règle Spéciale
+**Nuls** : A cause de l'élan nécessaire pour manier ces
+armes encombrantes, tout combat qui se termine par
+un match nul est toujours gagné par votre adversaire,
+quelles que soient votre Capacité de Combat et votre
+Initiative. Votre ennemi vous surprend quand l'inertie
+de votre arme vous emporte et vous expose à ses coups.
+
+#### CHAÎNE & FLÉAU
 Une chaîne, libre ou rattachée à une barre de métal,
 est une arme dangereuse et imprévisible. Seuls les
 guerriers les plus dingues utilisent une telle arme, la
@@ -220,47 +229,23 @@ la chaîne. Cette arme est également dangereuse pour
 le manipulateur qui doit s'efforcer de conserver son
 équilibre et de ne pas se blesser lui-même.
 
-Portée
-Corps à corps
+| Porté | Force | Dommages | Svg. | 
+| ----- | ----- | -------- | ---- |
+| Corps à corps | Utilisateur +1 | 1 | - |
 
-Force
-Dommages
-Utilisateur +2
-1
-
-Svg.
--
-
-Portée
-Corps à corps
-
-Règle Spéciale
-Nuls : A cause de l'élan nécessaire pour manier ces
-armes encombrantes, tout combat qui se termine par
-un match nul est toujours gagné par votre adversaire,
-quelles que soient votre Capacité de Combat et votre
-Initiative. Votre ennemi vous surprend quand l'inertie
-de votre arme vous emporte et vous expose à ses coups.
-
-Force Dommages
-Utilisateur +1
-1
-
-Svg.
--
-
-Règle Spéciale
-Parade : Il est impossible de parer contre un guerrier
+##### Règle Spéciale
+**Parade** : Il est impossible de parer contre un guerrier
 qui est armé d'une chaîne. L'épée serait tout
 simplement déviée.
-Faux Mouvements : L'arme est si difficile à
+
+
+**Faux Mouvements** : L'arme est si difficile à
 manipuler que tout faux mouvement obtenu en
 corps à corps compte double. Ainsi, chaque 1 obtenu
 ajoute +2 au résultat de combat de votre adversaire.
 
-ÉPÉE TRONÇONNEUSE
+#### ÉPÉE TRONÇONNEUSE
 
-GOURDIN, MATRAQUE & Hache
 L'épée tronçonneuse est une arme bruyante et
 redoutable, munie d'une lame de scie énergétique.
 Ses dents acérées sont faites d'adamantium affûté au
@@ -268,6 +253,16 @@ niveau moléculaire qui peut découper le plastacier.
 C'est une arme chère et prestigieuse, très prisée des
 chefs de gangs.
 
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | 4 | 1 | -1 |
+
+##### Règle Spéciale
+**Parade** : Une épée tronçonneuse permet de faire des
+parades.
+
+
+#### GOURDIN, MATRAQUE & Hache
 Ces armes primitives sont souvent utilisées par les
 kids, les guerriers pauvres et les hordes de mutants
 qui infestent le Sous-Monde. Ce type d'armes
@@ -280,39 +275,76 @@ ou une autre arme de corps à corps. Comme ces
 armes sont lourdes, elles sont un peu plus
 dangereuses que des armes avec lames, mais il est
 impossible de s'en servir pour parer.
-Portée
-Corps à corps
 
-Force
-Dommages
-Utilisateur +1
-1
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | Utilisateur +1 | 1 | - |
 
-Portée
-Corps à corps
 
-Force
-4
+#### POIGNARD & ÉPÉE
+Chaque guerrier nécromundien porte au moins un
+poignard. Les lourds coutelas à un seul tranchant
+sont les plus courants, mais certains combattants
+préfèrent les petits stylets acérés ou les longues
+dagues à double tranchant.
 
-Dommages
-1
+Des lames plus longues sont portées par certains
+guerriers au lieu de, ou en plus de leur poignard. Les
+épées courtes et larges sont faciles à porter et bien
+adaptées aux combats rapides et sanglants. Les épées
+plus longues sont portées par les guerriers qui
+préfèrent ce type de combat aux tirs. Les combattants
+utilisent une grande variété de lames, y compris des
+machettes et des hachoirs.
 
-Svg.
--1
+Toutes ces armes sont similaires et ont le même
+profil. La seule différence entre l’épée et le poignard
+est que l’épée permet de parer.
 
-Règle Spéciale
-Parade : Une épée tronçonneuse permet de faire des
-parades.
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | Utilisateur| 1 | - |
 
-Svg.
--
+##### Règles Spéciale
+**Epées :** Les épées permettent de parer, voir les détails
+dans les règles sur les parades.
 
-34
+#### ÉPÉE ÉNERGÉTIQUE
+L'épée énergétique ressemble beaucoup à une épée
+ordinaire mais c’est en fait une arme sophistiquée et
+redoutable. La garde de l'épée et sa lame contiennent
+une source d'énergie et un générateur qui entoure la
+lame d'un champ de force bleuté et brillant. Lorsque
+la lame frappe, une décharge d'énergie enveloppe la
+cible et la découpe en morceaux.
 
-NECROMUNDA
-POIGNARD & ÉPÉE
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | 5 | 1 | -3 |
 
-GANTELET ÉNERGÉTIQUE
+##### Règle Spéciale
+**Parade :** Vous pouvez parer avec une épée énergétique,
+voir le chapitre correspondant du livre de règles.
+
+
+#### HACHE ÉNERGÉTIQUE
+La hache énergétique est une arme avec une large
+lame, souvent aussi haute qu'un homme. Elle utilise
+la même technologie que l'épée énergétique mais sa
+grande taille et son générateur plus puissant la
+rendent encore plus dévastatrice.
+
+A cause de sa taille, cette arme est souvent manipulée
+à deux mains, mais peut aussi l'être à une main, avec
+une légère réduction de ses effets.
+
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| 2 mains (corps à corps) | 6 | 1 | -3 |
+| 1 main (corps à corps) | 5 | 1 | -2 |
+
+
+#### GANTELET ÉNERGÉTIQUE
 Le gantelet énergétique est l'arme la plus puissante
 de ce genre, encore plus redoutable qu'une hache
 énergétique. C'est une arme très rare dont le
@@ -325,105 +357,11 @@ il est impossible de tenir une autre arme dans le
 gantelet, mais celui-ci peut être désactivé et utilisé
 pour tenir une autre arme.
 
-Chaque guerrier nécromundien porte au moins un
-poignard. Les lourds coutelas à un seul tranchant
-sont les plus courants, mais certains combattants
-préfèrent les petits stylets acérés ou les longues
-dagues à double tranchant.
-Des lames plus longues sont portées par certains
-guerriers au lieu de, ou en plus de leur poignard. Les
-épées courtes et larges sont faciles à porter et bien
-adaptées aux combats rapides et sanglants. Les épées
-plus longues sont portées par les guerriers qui
-préfèrent ce type de combat aux tirs. Les combattants
-utilisent une grande variété de lames, y compris des
-machettes et des hachoirs.
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | 8 | 1 | -5 |
 
-Portée
-Corps à corps
-
-Toutes ces armes sont similaires et ont le même
-profil. La seule différence entre l’épée et le poignard
-est que l’épée permet de parer.
-Portée
-Corps à corps
-
-Force
-Dommages
-Utilisateur
-1
-
-La matraque renferme un générateur d'énergie
-ajustable qui peut permettre à l'utilisateur de faire un
-trou dans un mur ou d'assommer un adversaire. Elle
-est portée à une main, laissant l'autre libre pour une
-autre arme.
-
-L'épée énergétique ressemble beaucoup à une épée
-ordinaire mais c’est en fait une arme sophistiquée et
-redoutable. La garde de l'épée et sa lame contiennent
-une source d'énergie et un générateur qui entoure la
-lame d'un champ de force bleuté et brillant. Lorsque
-la lame frappe, une décharge d'énergie enveloppe la
-cible et la découpe en morceaux.
-Dommages
-1
-
-Portée
-Corps à corps
-
-La hache énergétique est une arme avec une large
-lame, souvent aussi haute qu'un homme. Elle utilise
-la même technologie que l'épée énergétique mais sa
-grande taille et son générateur plus puissant la
-rendent encore plus dévastatrice.
-A cause de sa taille, cette arme est souvent manipulée
-à deux mains, mais peut aussi l'être à une main, avec
-une légère réduction de ses effets.
-Dommages
-1
-1
-
-Dommages
-1
-
-Svg.
--3
-
-Récupération : Un guerrier mis hors de combat par
-une matraque énergétique ne subira jamais de blessures
-graves. Après la partie, il récupère automatiquement,
-aucun jet sur le Tableau des Blessures Graves n'est
-donc exigé.
-
-HACHE ÉNERGÉTIQUE
-
-Force
-2 mains (corps à corps)
-6
-1 main (corps à corps)
-5
-
-Force
-5
-
-Règles Spéciales
-Hors de Combat : Un guerrier mis au tapis d'un
-coup de matraque énergétique est automatiquement
-hors de combat, même dans des combats multiples
-où cela ne devrait normalement pas être le cas.
-
-Svg.
--3
-
-Règle Spéciale
-Parade : Vous pouvez parer avec une épée énergétique,
-voir le chapitre correspondant du livre de règles.
-
-Portée
-
-Svg.
--5
+#### MATRAQUE ÉNERGÉTIQUE
 
 Cette arme n'est utilisée que par les arbitrators, les
 garants de la justice impériale. Il est très rare de
@@ -434,49 +372,43 @@ au plus haut niveau. Néanmoins, il arrive que des
 matraques énergétiques parviennent dans le SousMonde, où elles sont une alternative acceptable et
 prestigieuse à l'épée énergétique.
 
-Svg.
--
+La matraque renferme un générateur d'énergie
+ajustable qui peut permettre à l'utilisateur de faire un
+trou dans un mur ou d'assommer un adversaire. Elle
+est portée à une main, laissant l'autre libre pour une
+autre arme.
 
-ÉPÉE ÉNERGÉTIQUE
+| Portée | Force | Dommages | Svg. |
+| ----- | ----- | -------- | ---- |
+| Corps à corps | 5 | 1 | -3 |
 
-Force
-5
+##### Règles Spéciales
+**Hors de Combat :** Un guerrier mis au tapis d'un
+coup de matraque énergétique est automatiquement
+hors de combat, même dans des combats multiples
+où cela ne devrait normalement pas être le cas.
 
-Dommages
-1
+**Récupération :** Un guerrier mis hors de combat par
+une matraque énergétique ne subira jamais de blessures
+graves. Après la partie, il récupère automatiquement,
+aucun jet sur le Tableau des Blessures Graves n'est
+donc exigé.
 
-MATRAQUE ÉNERGÉTIQUE
 
-Règles Spéciale
-Epées : Les épées permettent de parer, voir les détails
-dans les règles sur les parades.
-
-Portée
-Corps à corps
-
-Force
-8
-
-Svg.
--3
--2
-
-35
-
-NECROMUNDA
-
-PISTOLETS
+### PISTOLETS
 Les pistolets sont des armes de poing particulièrement utiles à faible distance ou au corps à corps.
 À courte portée, leur légèreté permet de les armer et de tirer facilement, mais leur manque de
 stabilité et de puissance les rendent nettement moins efficaces à longue portée.
+
 Les pistolets peuvent être utilisés pour tirer pendant la phase de tir, puis pour combattre au corps à
 corps. Tous les pistolets pouvant être utilisés au corps à corps, ceci n'est pas précisé dans leurs règles.
 
-PISTOLET MITRAILLEUR
+#### PISTOLET MITRAILLEUR
 Le pistolet mitrailleur est une version plus petite et plus
 maniable du fusil d'assaut, capable de fournir un tir
 rapide. Les armes automatiques, faciles à fabriquer et à
 utiliser, font partie des plus répandues du Sous-monde.
+
 La plupart des armes sont fabriquées dans les usines
 de la Cité-ruche et vendues dans les profondeurs.
 Des copies grossières mais tout aussi efficaces sont
@@ -484,37 +416,17 @@ réalisées dans les ateliers du Sous-monde. Les
 munitions, pièces détachées et lieux de réparation
 peuvent être facilement trouvés partout dans le Sousmonde et les commerçants ont toujours un stock
 d'armes à la disposition de leurs clients.
+
 Grâce à sa rapidité de tir, le pistolet mitrailleur est
 particulièrement efficace à courte portée, ce qui plaît
 beaucoup à de nombreux gangers.
-Portée
-Courte Longue
 
-0-8
 
-8-16
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | +2 |  - | 3 | 1 | - | 4+ |
 
-Pour toucher
-Courte Longue F
-
-+2
-
--
-
-3
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--
-
-4+
-
-PISTOLET BOLTER
-PISTOLET LASER
-
+#### PISTOLET BOLTER
 Les pistolets bolters sont des armes sophistiquées qui
 tirent des munitions explosives ressemblant à de petits
 missiles auto-propulsés appelés bolts. Les pistolets
@@ -527,6 +439,20 @@ chères. De plus, les munitions fabriquées dans le Sousmonde manquent très sou
 est plutôt destinée aux armées spécialisées comme les
 Space Marines.
 
+Malgré ces inconvénients, le pistolet bolter reste une
+arme très prisée. Il ne fonctionne pas toujours
+correctement, mais quand il fonctionne, les
+résultats sont impressionnants. Les détonations sont
+assourdissantes et les dommages causés sont
+redoutables. Plus dangereux qu'un pistolet mitrailleur
+ou laser, c'est l'arme de poing idéale pour augmenter
+l'impact personnel d'un chef de gang sur ses rivaux.
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | +2 |  - | 4 | 1 | -1 | 6+ |
+
+#### PISTOLET LASER
 Les pistolets laser sont fabriqués en grandes quantités
 dans les usines de la Cité-ruche et sont exportés à
 travers toute la galaxie vers les armées de l'Imperium.
@@ -535,6 +461,7 @@ par les marchands. Les accumulateurs d'énergie
 proviennent de la même origine, mais également
 d'ateliers des colonies. Les pièces détachées sont
 répandues et les réparations facilement effectuées.
+
 La technologie laser est facile à produire et, bien que
 ces armes ne soient pas les plus puissantes, elles sont
 les plus fiables. Un accumulateur permet de tirer
@@ -547,71 +474,11 @@ les probabilités de panne. De nombreux combattants
 expérimentés préfèrent le pistolet laser à d'autres
 armes plus puissantes pour toutes ces raisons.
 
-Malgré ces inconvénients, le pistolet bolter reste une
-arme très prisée. Il ne fonctionne pas toujours
-correctement, mais quand il fonctionne, les
-résultats sont impressionnants. Les détonations sont
-assourdissantes et les dommages causés sont
-redoutables. Plus dangereux qu'un pistolet mitrailleur
-ou laser, c'est l'arme de poing idéale pour augmenter
-l'impact personnel d'un chef de gang sur ses rivaux.
-Portée
-Courte Longue
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | +2 |  -1 | 3 | 1 | - | 2+ |
 
-0-8
-
-8-16
-
-Pour toucher
-Courte Longue F
-
-+2
-
--
-
-4
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--1
-
-Portée
-Courte Longue
-
-6+
-
-0-8
-
-36
-
-8-16
-
-Pour toucher
-Courte Longue F
-
-+2
-
--1
-
-3
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--
-
-2+
-
-NECROMUNDA
-PISTOLET À AIGUILLES
-
-PISTOLET À PLASMA
-
+#### PISTOLET À AIGUILLES
 Le pistolet à aiguilles ou aiguilleur est une arme laser
 plus complexe. Son rayon concentré véhicule une
 minuscule aiguille toxique qui peut facilement
@@ -620,6 +487,35 @@ corps de la cible. Le rayon laser vecteur perce ou
 dissout l'armure et les vêtements et permet à l'aiguille
 d'accéder directement à la chair.
 
+Le pistolet à aiguilles est une arme chère et très rare
+dans le Sous-monde. Son principal avantage est
+d'être silencieux, ce qui en fait l'arme préférée des
+assassins et autres fourbes.
+
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | +2 |  - | 3 | 1 | -1 | 6+ |
+
+#### Règles Spéciales
+**Aiguille Toxique :** Aucun jet de blessure n'est
+nécessaire avec cette arme. Si la cible est touchée, le
+poison inflige automatiquement 1 blessure. Les
+sauvegardes d'armures sont effectuées normalement.
+
+**Dommages :** Une cible subissant une blessure causée
+par une aiguille n'effectue pas de jet sur le Tableau de
+Dommages ordinaire. À la place, le jet est effectué sur
+le tableau ci-dessous, quand la blessure est infligée,
+puis lors de chaque phase de ralliement suivante.
+
+| 1D6 | Résultat |
+| --- | -------- |
+| 1-2 | **Aucun Effet :** Le poison a perdu toute efficacité. La cible peut continuer à combattre normalement, comme si elle avait subi une blessure légère, sauf qu'elle ne perd pas de point de CC et de CT. |
+| 3-4 | **Sonné :** La cible est suffisamment consciente pour ramper sur 2 ps mais elle ne peut rien faire d'autre. Ces effets sont les mêmes que pour un combattant “au tapis”. |
+| 5 | **Comateux :** La cible est inconsciente et tombe au sol. Elle ne peut pas du tout se déplacer. |
+| 6 | **Hors de Combat :** La cible est au sol sans donner le moindre signe de vie. Elle peut être morte ou agonisante, mais elle est de toute façon neutralisée par le poison pour le reste de la partie. Retirez la figurine du jeu comme toute autre figurine hors de combat.
+
+#### PISTOLET À PLASMA
 Les armes à plasma projettent des boules de matière
 plasmatique incandescente. Quand un projectile de
 plasma frappe, toute son énergie se disperse et sa cible
@@ -631,117 +527,17 @@ recharger l'arme une fois qu'elle a tiré. L'utilisateur peut
 réduire ce temps de recharge en ne tirant que de petits
 éclairs d'énergie, mais ceci réduit l'efficacité de l'arme.
 
-Le pistolet à aiguilles est une arme chère et très rare
-dans le Sous-monde. Son principal avantage est
-d'être silencieux, ce qui en fait l'arme préférée des
-assassins et autres fourbes.
-Portée
-Courte Longue
+**Puissance maximum :**
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-6 | 6-18 | +2 |  -1 | 6 | 1 | -1 | 4+ |
 
-0-8
+**Basse énergie :**
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-6 | 6-12 | +2 | -1 | 4 | 1 | - | 4+ |
 
-8-16
-
-Pour toucher
-Courte Longue F
-
-+2
-
--
-
-3
-
-Puissance Maximum :
-Portée
-Courte Longue
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--1
-
-0-6
-
-6+
-
-6-18
-
-Pour toucher
-Courte Longue F
-
-+2
-
--1
-
-6
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--1
-
-4+
-
-Basse Énergie :
-Portée
-Courte Longue
-
-Règles Spéciales
-Aiguille Toxique : Aucun jet de blessure n'est
-nécessaire avec cette arme. Si la cible est touchée, le
-poison inflige automatiquement 1 blessure. Les
-sauvegardes d'armures sont effectuées normalement.
-
-0-6
-
-1D6 Résultat
-Aucun Effet : Le poison a perdu toute
-efficacité. La cible peut continuer à combattre
-normalement, comme si elle avait subi une
-blessure légère, sauf qu'elle ne perd pas de
-point de CC et de CT.
-
-3-4
-
-Sonné : La cible est suffisamment consciente
-pour ramper sur 2 ps mais elle ne peut rien
-faire d'autre. Ces effets sont les mêmes que
-pour un combattant “au tapis”.
-
-5
-
-Comateux : La cible est inconsciente et tombe
-au sol. Elle ne peut pas du tout se déplacer.
-
-6
-
-Hors de Combat : La cible est au sol sans
-donner le moindre signe de vie. Elle peut être
-morte ou agonisante, mais elle est de toute
-façon neutralisée par le poison pour le reste de
-la partie. Retirez la figurine du jeu comme toute
-autre figurine hors de combat.
-
-+2
-
--1
-
-4
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--
-
-4+
-
-Niveaux d’Énergie : Vous pouvez décider d'effectuer
+**Niveaux d’Énergie :** Vous pouvez décider d'effectuer
 un tir à basse énergie ou à puissance maximum. Le
 profil est différent pour les deux modes. Si vous tirez
 en utilisant la puissance maximum, vous devez
@@ -750,20 +546,8 @@ tirer à nouveau. Il faut le tour de jeu suivant entier
 du tireur pour que l'arme soit rechargée. Cette
 restriction ne s'applique pas au tir à basse énergie.
 
-Dommages : Une cible subissant une blessure causée
-par une aiguille n'effectue pas de jet sur le Tableau de
-Dommages ordinaire. À la place, le jet est effectué sur
-le tableau ci-dessous, quand la blessure est infligée,
-puis lors de chaque phase de ralliement suivante.
 
-1-2
-
-6-12
-
-Pour toucher
-Courte Longue F
-
-PISTOLET AUTOMATIQUE
+#### PISTOLET AUTOMATIQUE
 Le pistolet automatique est une arme de poing
 primitive qui tire des balles classiques. Il est très
 semblable aux revolvers ou aux petites armes
@@ -774,33 +558,13 @@ le Sous-monde et sont facilement disponibles, simples
 ce type d'arme sont très variés. Leur efficacité peut être
 augmentée en utilisant des balles dum-dum qui sont
 plus puissantes mais aussi plus chères.
-Portée
-Courte Longue
 
-0-8
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | - | - | 3 | 1 | - | 4+ |
 
-8-16
-
-Pour toucher
-Courte Longue F
-
--
-
--1
-
-3
-
-Mod. Jet de
-Dom. de Svg. Mun.
-
-1
-
--
-
-4+
-
-Règle Spéciale
-Balles Dum-dum : Un pistolet automatique peut être
+##### Règle Spéciale
+**Balles Dum-dum :** Un pistolet automatique peut être
 chargé avec des balles dum-dum. Ces munitions
 doivent être achetées séparément, mais elles sont plus
 efficaces que les munitions classiques et ajoutent +1
@@ -808,6 +572,9 @@ efficaces que les munitions classiques et ajoutent +1
 Cependant, si un test de munitions est raté alors que
 l'arme est chargée de balles dum-dum, l'arme explose
 automatiquement (voyez Explosions d'armes).
+
+--------------------- Fin mise en page 2015/09/16 --------
+
 
 37
 
