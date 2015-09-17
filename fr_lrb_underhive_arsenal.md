@@ -1282,12 +1282,7 @@ dispersion. Le combattant ne peut pas utiliser d'autre
 arme pendant la phase de tir durant laquelle il a
 placé la grenade.
 
-
-
---------------------- Fin mise en page 2015/09/16 --------
-
-NECROMUNDA
-À GAZ
+####À GAZ
 Il existe plusieurs types de grenades à gaz. Certaines
 sont fabriquées dans les usines de la Cité-Ruche,
 d'autres le sont par des armuriers talentueux du
@@ -1295,6 +1290,7 @@ Sous-Monde. Ces armes sont rares et destinées à une
 utilisation bien particulière, elles sont donc peu
 utilisées par les gangs. Les différents effets de ces
 grenades sont décrits un peu plus loin.
+
 Quand vous lancez une grenade à gaz, désignez votre
 cible et déterminez le point de chute réel. Placez un
 gabarit de nuage de gaz, ou un morceau de coton
@@ -1308,11 +1304,6 @@ touche. Autrement dit, bien que touchées, les cibles
 ne sont pas blessées et les touches ne comptent pas
 comme des touches d'armes ordinaires.
 
-Note : Si un nuage hallucinogène se dissipe, il affecte
-quand même les figurines qu'il recouvrait au début
-du tour. S’il dérive, il affecte toute figurine touchée
-en cours de mouvement.
-
 Toute figurine touchée par une grenade à gaz doit
 lancer 1D6. Si le résultat est inférieur à son Endurance,
 elle n'est pas affectée. Si le résultat est supérieur ou
@@ -1321,96 +1312,23 @@ décrit ci-dessous. Une figurine non encore affectée
 par un gaz doit effectuer ce jet si elle se trouve dans
 le nuage en début de son tour de jeu.
 
-1
-
-Résister ! Des images délirantes flottent devant
-les yeux de la victime qui se bat pour garder son
-sang-froid. lancez un autre D6. Sur un résultat
-de 1-3, la victime résiste et n'est pas affectée. Sur
-un résultat de 4+, effectuez un autre jet sur ce
-tableau.
-
-2
-
-Y'a des bêtes ! La victime est convaincue d'être
-couverte d'araignées, de rats et autres créatures
-déplaisantes. Elle est paralysée de peur. Elle ne
-peut effectuer aucun test pour éviter cela et ne
-pourra rien faire pendant son prochain tour.
-
-3
-
-Y sont partout ! La victime est convaincue que
-l'ennemi l’encercle, caché derrière le plus petit
-muret, attendant la moindre occasion pour lui
-sauter dessus. La victime ne se déplace pas
-pendant ce tour mais tire n’importe où.
-Déterminez aléatoirement la direction du tir, si
-une figurine amie ou ennemie se trouve dans
-cette direction, elle subit les effets normaux
-d’un tir ordinaire.
-
-4
-
-Mamaaaan ! La victime est submergée par la
-terreur. Les yeux exorbités, elle se met à baver
-et à délirer. Elle est automatiquement et
-immédiatement démoralisée comme si elle avait
-échoué à un test de Commandement. Déplacez
-la figurine de 2D6 ps dans la direction opposée
-à l'ennemi, ceci constitue le seul mouvement de
-cette figurine pour ce tour.
-
-5
-
-Traîtres ! La victime est convaincue que ses
-camarades lui veulent du mal, que toute cette
-histoire est en fait un coup monté contre elle, et
-que le seul moyen de s'en sortir est de tuer tout
-le monde. Elle ne se déplace pas pendant ce
-tour, mais tire sur la figurine amie la plus
-proche.
-
-6
-
-Euuh… La victime reste bouche bée, totalement
-déconnectée de la réalité pour le reste de la
-partie. N'effectuez aucun autre jet sur ce tableau
-même si la figurine est toujours dans le nuage
-de gaz. Le combattant est indemne et se rétablit
-totalement après la fin de la partie, mais ne
-participe plus à celle-ci et peut être retiré du
-jeu. Il n'est pas considéré comme étant hors de
-combat pour un éventuel test de déroute.
-
 Un nuage de gaz peut persister pendant plusieurs
 tours ou se dissiper progressivement. A chaque
 début du tour de jeu d'un joueur, lancez 1D6.
-1
 
-Le nuage se dissipe.
+|  1  | Le nuage se dissipe. |
+| --- | -------------------- |
+| 2-3 | Le nuage persiste et reste sur place. |
+| 4-5 | Le nuage rétrécit jusqu’à faire la taille du gabarit d’explosion. |
+| 6   | Le nuage dérive de 1D6 ps dans une direction aléatoire. Toute figurine prise dans le nuage en subit les effets. |
 
-2-3
-
-Le nuage persiste et reste sur place.
-
-4-5
-
-Le nuage rétrécit jusqu’à faire la taille du
-gabarit d’explosion.
-
-6
-
-Le nuage dérive de 1D6 ps dans une direction
-aléatoire. Toute figurine prise dans le nuage en
-subit les effets.
-
-Gaz Cauchemar : Un combattant affecté par le gaz
+**Gaz Cauchemar :** Un combattant affecté par le gaz
 cauchemar doit effectuer immédiatement un test de
 Commandement. En cas d'échec, le gaz a jeté le
 combattant dans un état de panique et il est
 démoralisé, voir le chapitre Commandement.
-Asphyxiant : Un combattant affecté par ce gaz tombe
+
+**Asphyxiant :** Un combattant affecté par ce gaz tombe
 au sol et y reste tant qu'il est dans le nuage. La
 figurine peut ramper de 2 ps et tenter de sortir du
 nuage, mais elle ne peut pas tirer, combattre ou faire
@@ -1418,48 +1336,40 @@ quoi que ce soit d'autre si elle est dans le nuage au
 début de son tour de jeu. Si elle est parvenue à
 ramper hors du nuage ou si celui-ci s'est dissipé, la
 figurine retrouve tous ses moyens à la fin de son tour.
-Hallucinogène : Les combattants affectés par ce gaz
+
+**Hallucinogène :** Les combattants affectés par ce gaz
 dangereux sont sujets à des apparitions étranges et
 peuvent se comporter d'une manière bizarre. Si une
 figurine est dans un nuage en début de son tour,
 lancez 1D6 et consultez le tableau ci-dessous.
 
-46
+**Note :** Si un nuage hallucinogène se dissipe, il affecte
+quand même les figurines qu'il recouvrait au début
+du tour. S’il dérive, il affecte toute figurine touchée
+en cours de mouvement.
 
-NECROMUNDA
-tour, ses CC et CT sont réduites à 1. Autrement, le
-combattant s'en sort indemne.
+| 1D6 | Résultat |
+| --- | -------- |
+| 1 | **Résister !** Des images délirantes flottent devant les yeux de la victime qui se bat pour garder son sang-froid. lancez un autre D6. Sur un résultat de 1-3, la victime résiste et n'est pas affectée. Sur un résultat de 4+, effectuez un autre jet sur ce tableau. |
+| 2 | **Y'a des bêtes !** La victime est convaincue d'être couverte d'araignées, de rats et autres créatures déplaisantes. Elle est paralysée de peur. Elle ne peut effectuer aucun test pour éviter cela et ne pourra rien faire pendant son prochain tour. |
+| 3 | **Y sont partout !** La victime est convaincue que l'ennemi l’encercle, caché derrière le plus petit muret, attendant la moindre occasion pour lui sauter dessus. La victime ne se déplace pas pendant ce tour mais tire n’importe où. Déterminez aléatoirement la direction du tir, si une figurine amie ou ennemie se trouve dans cette direction, elle subit les effets normaux d’un tir ordinaire. |
+| 4 | **Mamaaaan !** La victime est submergée par la terreur. Les yeux exorbités, elle se met à baver et à délirer. Elle est automatiquement et immédiatement démoralisée comme si elle avait échoué à un test de Commandement. Déplacez la figurine de 2D6 ps dans la direction opposée à l'ennemi, ceci constitue le seul mouvement de cette figurine pour ce tour. |
+| 5 | **Traîtres !** La victime est convaincue que ses camarades lui veulent du mal, que toute cette histoire est en fait un coup monté contre elle, et que le seul moyen de s'en sortir est de tuer tout le monde. Elle ne se déplace pas pendant ce tour, mais tire sur la figurine amie la plus proche.|
+| 6 | **Euuh...** La victime reste bouche bée, totalement déconnectée de la réalité pour le reste de la partie. N'effectuez aucun autre jet sur ce tableau même si la figurine est toujours dans le nuage de gaz. Le combattant est indemne et se rétablit totalement après la fin de la partie, mais ne participe plus à celle-ci et peut être retiré du jeu. Il n'est pas considéré comme étant hors de combat pour un éventuel test de déroute. | 
 
-À PLASMA
-
-Si le résultat est supérieur ou égal à l'Initiative du
-combattant affecté, celui-ci est aveuglé. Il ne voit plus
-rien et est incapable de se déplacer normalement ou
-de tirer. S’il décide de se déplacer, il le fait à demivitesse et dans une direction aléatoire. En corps à
-corps, il peut combattre mais sa CC est réduite à 1.
+#### À PLASMA
 
 Le plasma est une matière dangereuse et instable
 contenant énormément d'énergie. Quand une
 grenade à plasma explose, elle génère une sphère de
 plasma semblable à un soleil miniature.
-Force
-5
 
-Dommages
-1
+| Force | Dommages | Mod. de Svg. | Spécial |
+| --- | ---- | ---- | ---- |
+| 5 | 1 | -2 | Petit gabarit d’explosion |
 
-Mod. de Svg. Spécial
--2
-Petit gabarit
-d’explosion
 
-Une figurine aveuglée le reste pendant tout son
-prochain tour, mais peut effectuer un test en début
-de chacun de ses tours suivants pour recouvrer ses
-sens. Lancez 1D6. Sur un résultat de 5+, elle
-retrouve la vue et peut agir normalement.
-
-Utilisation : Lancez la grenade normalement et, une
+**Utilisation :** Lancez la grenade normalement et, une
 fois le point de chute déterminé, placez-y le gabarit
 d’explosion. Calculez normalement les dommages
 subis par les figurines recouvertes par le gabarit. Une
@@ -1467,36 +1377,69 @@ fois les dommages résolus, n'enlevez pas le gabarit.
 La zone affectée reste en fusion et resplendit comme
 un petit soleil.
 
+Une boule de plasma peut persister pendant plusieurs
+tours, ou se disperser plus ou moins rapidement. Au
+début du tour de jeu de chacun des joueurs, lancez 1D6.
+
+| 1D6 | Résultat |
+| --- | -------- |
+| 1-3 | La boule de plasma s'éteint d'elle-même et ne provoque pas d'autres dégâts. |
+| 4-5 | La boule de plasma reste sur place. |
+| 6 | La boule dérive de 1D6 ps dans une direction aléatoire déterminée par le jet d'un dé de dispersion puis disparaît à la fin de ce tour. Toute figurine recouverte par la boule lors de son déplacement est touchée et subit les dommages normaux. |
+
+La nature aveuglante du plasma interdit de voir ou de
+tirer à travers la zone affectée.
+
+####PHOTONIQUE
+Egalement connues sous le nom de grenades flash,
+les grenades photoniques explosent en émettant un
+éclair aveuglant qui affecte les combattants alentour.
+Cette grenade peut éblouir les ennemis et
+endommager des équipements sensibles à la lumière,
+comme les viseurs.
+
+| Force | Dommages | Mod. de Svg. | Spécial |
+| --- | ---- | ---- | ---- |
+| 0 | 0 | 0 | Petit gabarit d’explosion |
+
+
+**Utilisation :** Lancez la grenade et placez le gabarit
+d’explosion. Toute figurine touchée est affectée
+comme décrit plus loin. Notez cependant que les
+combattants touchés par des flashs ne sont pas
+bloqués et qu'aucun test de Commandement n'est
+requis suite à la touche. Autrement dit, bien que
+touchée, la cible n'est pas blessée et la touche n'est
+pas considérée comme une touche d'arme ordinaire.
+Lancez 1D6 pour toute figurine touchée.
+
+Tout résultat inférieur à l'Initiative provoque un
+simple éblouissement de la figurine : pour le reste du
+tour, ses CC et CT sont réduites à 1. Autrement, le
+combattant s'en sort indemne.
+
+Si le résultat est supérieur ou égal à l'Initiative du
+combattant affecté, celui-ci est aveuglé. Il ne voit plus
+rien et est incapable de se déplacer normalement ou
+de tirer. S’il décide de se déplacer, il le fait à demivitesse et dans une direction aléatoire. En corps à
+corps, il peut combattre mais sa CC est réduite à 1.
+
+Une figurine aveuglée le reste pendant tout son
+prochain tour, mais peut effectuer un test en début
+de chacun de ses tours suivants pour recouvrer ses
+sens. Lancez 1D6. Sur un résultat de 5+, elle
+retrouve la vue et peut agir normalement.
+
 Si la figurine porte une arme équipée d'une lunette,
 d'un viseur laser ou d'une lunette infrarouge, lancez
 1D6. Sur un résultat de 6, l'objet est endommagé et
 définitivement inutilisable.
 
-Une boule de plasma peut persister pendant plusieurs
-tours, ou se disperser plus ou moins rapidement. Au
-début du tour de jeu de chacun des joueurs, lancez 1D6.
-1-3
-
-La boule de plasma s'éteint d'elle-même et ne
-provoque pas d'autres dégâts.
-
-4-5
-
-La boule de plasma reste sur place.
-
-6
-
-La boule dérive de 1D6 ps dans une direction
-aléatoire déterminée par le jet d'un dé de
-dispersion puis disparaît à la fin de ce tour.
-Toute figurine recouverte par la boule lors de
-son déplacement est touchée et subit les
-dommages normaux.
-
-FUMIGÈNES
+#### FUMIGÈNES
 Une grenade fumigène libère un nuage de fumée
 grasse et huileuse qui bloque le champ de vision à
 moins de posséder un photoviseur.
+
 Quand vous jetez une grenade fumigène, déterminez
 le point de chute visé, celui-ci est considéré comme
 une petite cible et entraîne donc un modificateur de
@@ -1505,9 +1448,6 @@ la grenade et placez dessus le gabarit de nuage de gaz
 pour symboliser l'expansion de la fumée. Vous
 pouvez utiliser à la place un morceau de coton. La
 hauteur du nuage est supposée être de 2 ps.
-
-La nature aveuglante du plasma interdit de voir ou de
-tirer à travers la zone affectée.
 
 Les figurines ne peuvent pas voir à travers le nuage à
 moins de disposer d'équipements adéquats, et ne
@@ -1519,67 +1459,24 @@ fumée le fait dans une direction déterminée
 aléatoirement (utilisez un dé de dispersion), et à
 demi-vitesse.
 
-PHOTONIQUE
-Egalement connues sous le nom de grenades flash,
-les grenades photoniques explosent en émettant un
-éclair aveuglant qui affecte les combattants alentour.
-Cette grenade peut éblouir les ennemis et
-endommager des équipements sensibles à la lumière,
-comme les viseurs.
-
 Si des combattants adverses se retrouvent engagés au
 corps à corps dans le nuage, ils peuvent continuer à
 se battre, mais leur CC est divisée par 2 (arrondir à
 l'unité supérieure).
 
-Utilisation : Lancez la grenade et placez le gabarit
-Force
-Dommages
-Mod. de Svg. Spécial
-0
-0
-0
-Petit gabarit
-d’explosion
-
 Un nuage de fumée peut persister pendant plusieurs
 tours, ou se disperser plus ou moins rapidement. Au
 début de chaque tour de jeu d'un joueur, lancez 1D6.
 
-d’explosion. Toute figurine touchée est affectée
-comme décrit plus loin. Notez cependant que les
-combattants touchés par des flashs ne sont pas
-bloqués et qu'aucun test de Commandement n'est
-requis suite à la touche. Autrement dit, bien que
-touchée, la cible n'est pas blessée et la touche n'est
-pas considérée comme une touche d'arme ordinaire.
-Lancez 1D6 pour toute figurine touchée.
-Tout résultat inférieur à l'Initiative provoque un
-simple éblouissement de la figurine : pour le reste du
+| 1D6 | Résultat |
+| --- | -------- |
+| 1-2 | Le nuage reste sur place jusqu'à la fin du tour du joueur puis se dissipe sans aucun autre effet. |
+| 3-4 | Le nuage reste sur place. |
+| 5   | Le nuage est réduit à un gabarit d’explosion |
+| 6   | Le nuage dérive de 1D6ps dans une direction aléatoire, utilisez un dé de dispersion. |
 
-47
 
-1-2
-
-Le nuage reste sur place jusqu'à la fin du tour du
-joueur puis se dissipe sans aucun autre effet.
-
-3-4
-
-Le nuage reste sur place.
-
-5
-
-Le nuage est réduit à un gabarit d’explosion
-
-6
-
-Le nuage dérive de 1D6ps dans une direction
-aléatoire, utilisez un dé de dispersion.
-
-NECROMUNDA
-
-ARMURES
+###ARMURES
 Les armées du futur sont équipées de puissantes armures et de champs protecteurs. Ces équipements
 lourds et coûteux sont nécessaires contre les armes redoutables des champs de bataille du 41ème
 millénaire. Une armure est moins nécessaire dans les profondeurs des ruches de Necromunda. Son
@@ -1587,10 +1484,7 @@ poids handicape le combattant dans ses évolutions parmi les ruines et son prix 
 des plus riches. Bien que des armures très perfectionnées soient parfois vendues, les plus répandues
 sont des protections très simples, comme les armures carapace ou les gilets pare-balles.
 
-CARAPACE
-
-ARMURE COMPOSITE
-
+####CARAPACE
 Une armure carapace est constituée de plaques
 rigides de plastacier moulées pour s'adapter à la
 morphologie du combattant. Elle couvre les parties
@@ -1599,6 +1493,16 @@ bras et les jambes. Les plaques de plastacier offrent
 une bonne protection contre les armes à faible
 énergie mais sont plutôt lourdes.
 
+#####Règles Spéciales
+**Sauvegarde :** Un combattant équipé d'une armure
+carapace bénéficie d'une sauvegarde de 4+ sur 1D6.
+
+**Initiative :** Le poids de l'armure réduit de moitié
+l'Initiative du combattant, arrondir à l’entier
+supérieure. Par exemple, un combattant ayant une
+Initiative de 5 la voit réduite à 3.
+
+####ARMURE COMPOSITE
 L'armure composite est formée de milliers de
 minuscules écailles de thermoplast. Le résultat
 ressemble à une cotte de mailles très légère mais très
@@ -1610,20 +1514,11 @@ qui lui permet d'être efficace. Des impacts répétés
 portés sur un même endroit auront tendance à
 bloquer cet effet et réduiront l'efficacité de l'armure.
 
-Règles Spéciales
-Sauvegarde : Un combattant équipé d'une armure
-carapace bénéficie d'une sauvegarde de 4+ sur 1D6.
-
-Règle Spéciale
-Sauvegarde : Un combattant portant une armure
+##### Règle Spéciale
+**Sauvegarde :** Un combattant portant une armure
 composite possède une sauvegarde de 5+ sur 1D6.
 
-Initiative : Le poids de l'armure réduit de moitié
-l'Initiative du combattant, arrondir à l’entier
-supérieure. Par exemple, un combattant ayant une
-Initiative de 5 la voit réduite à 3.
-
-GILET PARE-BALLES
+####GILET PARE-BALLES
 Les gilets pare-balles sont constitués de plaques
 extrêmement flexibles, ils ont généralement la forme
 d'une veste sans manches qui recouvre le torse. Le
@@ -1633,8 +1528,9 @@ protection minimale contre les armes à faible
 énergie, une protection un peu plus efficace contre
 les éclats provoqués par les explosions se produisant
 à proximité.
-Règle Spéciale
-Sauvegarde : Un combattant équipé d'un gilet pareballes bénéficie d'une sauvegarde de 6+ sur 1D6.
+
+#####Règle Spéciale
+**Sauvegarde :** Un combattant équipé d'un gilet pareballes bénéficie d'une sauvegarde de 6+ sur 1D6.
 Cette sauvegarde est portée à 5+ contre les armes à
 gabarits. Il est plus efficace contre les armes
 produisant de faibles impacts, les lance-flammes, les
@@ -1643,19 +1539,12 @@ exemple. Cependant, le modificateur de sauvegarde
 de ces armes peut, dans de nombreux cas, réduire ou
 même annuler toute possibilité de sauvegarde.
 
-48
-
-NECROMUNDA
-
-MUNITIONS & VISEURS
+###MUNITIONS & VISEURS
 Ce chapitre concerne les munitions et les accumulateurs d'énergie spéciaux parfois disponibles auprès des
-marchands. Il décrit aussi plusieurs viseurs perfectionnés qui sont rares et très recherchés dans les
-profondeurs du Sous-Monde.
-Pour cette raison, le viseur est le plus souvent portée
-par les balaises équipés d'armes lourdes, bien qu’il
-puisse aussi être raccordé à une arme de base.
+marchands. Il décrit aussi plusieurs viseurs perfectionnés qui sont rares et très recherchés dans les profondeurs du Sous-Monde.
 
-SURGÉNÉRATEUR D’ARME LASER
+
+####SURGÉNÉRATEUR D’ARME LASER
 Le surgénérateur est une version améliorée de
 l'accumulateur standard. Il utilise une matrice
 énergétique plus chère et moins robuste, mais dont
@@ -1664,30 +1553,13 @@ laser ordinaire à laquelle il est adapté. Cependant, il
 est fragile et risque plus facilement d'endommager
 l'arme ou d'exploser qu'un accumulateur ordinaire.
 
-Règles Spéciales
-+1 pour Toucher : Un combattant immobile
-utilisant une arme de base ou lourde équipée d'un
-viseur ajoute +1 au résultat de son jet pour toucher.
-État d’Alerte : Le viseur n'est pas efficace sur une cible
-furtive. Le bonus ne s'applique donc pas lors d'un tir
-sur une cible apparaissant ou disparaissant derrière un
-couvert, ou en charge vers un combattant en alerte.
-
-Règle Spéciale
+#####Règle Spéciale
 Tout pistolet ou fusil laser peut être équipé d'un
 surgénérateur ajoutant +1 à la Force de l'arme.
 Malheureusement, le résultat à obtenir lors d'un jet
 de munitions devient 6+.
 
-VISEUR LASER
-Le viseur laser projette en permanence un rayon laser
-de faible puissance, faisant apparaître un petit point
-rouge à l'endroit visé. Il peut être fixé sur n'importe
-quel pistolet ou arme de base. Les combattant
-prudents font attention à ces points rouges et se
-jettent à couvert s'ils en repèrent un trop près.
-
-VISEUR INFRAROUGE
+#### VISEUR INFRAROUGE
 Un viseur infrarouge ressemble à un viseur simple,
 mais il est réglé et calibré pour capter la chaleur
 plutôt que la lumière. L'image donnée par le viseur
@@ -1697,20 +1569,62 @@ que si le tireur est immobile et n'offre aucun avantage
 à un combattant en mouvement. Il est conçu pour les
 armes lourdes et les armes de base.
 
-Règles Spéciales
-+1 pour Toucher : Un combattant utilisant un
-pistolet ou une arme de base équipé d'un viseur laser
-ajoute +1 au résultat de ses jets pour toucher.
-
-Règles Spéciales
-Annule les Couverts : Un combattant immobile
+#####Règles Spéciales
+**Annule les Couverts :** Un combattant immobile
 utilisant une arme de base ou lourde équipé d'un
 viseur infrarouge réduit de 1 la pénalité pour toucher
 lors d'un tir sur une cible à couvert : un couvert partiel
 est totalement ignoré et un couvert total n'apporte
 qu'une pénalité de -1 pour toucher, au lieu de -2.
 
-Repérage du Point Rouge : Un combattant touché par
+**Tir Unique :** Le bonus pour toucher s'applique tant
+que l'arme est utilisée en tir unique. Si le joueur
+souhaite effectuer un tir soutenu, le bonus ne
+s'applique plus, la fumée générée par les rafales
+successives fait écran au viseur.
+
+**État d’Alerte :** Cet équipement n'est pas efficace sur
+une cible furtive. Le bonus ne s'applique pas lors d'un
+tir sur une cible apparaissant ou disparaissant derrière
+un couvert, ou en charge vers un combattant en alerte.
+
+####VISEUR
+
+Ce senseur optique est porté devant l’œil et relié à
+l'arme. Le tireur voit une image grossie de sa cible. La
+haute résolution de l'image rend le viseur utilisable
+uniquement par un tireur immobile, il ne donne
+aucun avantage à un combattant en mouvement.
+
+Pour cette raison, le viseur est le plus souvent portée
+par les balaises équipés d'armes lourdes, bien qu’il
+puisse aussi être raccordé à une arme de base.
+
+#####Règles Spéciales
+**+1 pour Toucher :** Un combattant immobile
+utilisant une arme de base ou lourde équipée d'un
+viseur ajoute +1 au résultat de son jet pour toucher.
+
+**État d’Alerte :** Le viseur n'est pas efficace sur une cible
+furtive. Le bonus ne s'applique donc pas lors d'un tir
+sur une cible apparaissant ou disparaissant derrière un
+couvert, ou en charge vers un combattant en alerte.
+
+#### VISEUR LASER
+Le viseur laser projette en permanence un rayon laser
+de faible puissance, faisant apparaître un petit point
+rouge à l'endroit visé. Il peut être fixé sur n'importe
+quel pistolet ou arme de base. Les combattant
+prudents font attention à ces points rouges et se
+jettent à couvert s'ils en repèrent un trop près.
+
+
+#####Règles Spéciales
+**+1 pour Toucher :** Un combattant utilisant un
+pistolet ou une arme de base équipé d'un viseur laser
+ajoute +1 au résultat de ses jets pour toucher.
+
+**Repérage du Point Rouge :** Un combattant touché par
 une arme équipée d'un viseur laser peut tenter d'éviter
 le tir. Cette règle simule le réflexe qui permet à un
 guerrier de sauter de côté quand il voit le point rouge
@@ -1719,13 +1633,8 @@ touche a été réussie. Le combattant touché doit obtenir
 6 sur 1D6 pour éviter le tir. Ce n'est pas une sauvegarde
 d'armure, aucun modificateur n’est donc applicable.
 
-Tir Unique : Le bonus pour toucher s'applique tant
-que l'arme est utilisée en tir unique. Si le joueur
-souhaite effectuer un tir soutenu, le bonus ne
-s'applique plus, la fumée générée par les rafales
-successives fait écran au viseur.
 
-LUNETTE TÉLÉSCOPIQUE
+#### LUNETTE TÉLÉSCOPIQUE
 Une lunette télescopique est une aide simple mais
 efficace pour viser. Elle peut être montée sur toute
 arme de base pour augmenter les chances du tireur
@@ -1734,31 +1643,17 @@ nécessite beaucoup de concentration de la part de
 l'utilisateur et n'améliore le tir que si le tireur est
 immobile et vise soigneusement.
 
-État d’Alerte : Cet équipement n'est pas efficace sur
-une cible furtive. Le bonus ne s'applique pas lors d'un
-tir sur une cible apparaissant ou disparaissant derrière
-un couvert, ou en charge vers un combattant en alerte.
-
-VISEUR
-
-Règles Spéciales
-Courte Portée Doublée : Une figurine immobile
+#####Règles Spéciales
+**Courte Portée Doublée :** Une figurine immobile
 utilisant une arme de base équipée d'une lunette
 télescopique double la courte portée de son arme.
 
-Ce senseur optique est porté devant l’œil et relié à
-l'arme. Le tireur voit une image grossie de sa cible. La
-haute résolution de l'image rend le viseur utilisable
-uniquement par un tireur immobile, il ne donne
-aucun avantage à un combattant en mouvement.
+**État d’Alerte :** Le bonus ne s'applique pas lors d'un
+tir sur une cible apparaissant ou disparaissant derrière
+un couvert, ou en charge vers un combattant en alerte.
 
-État d’Alerte : Le bonus ne s'applique pas lors d'un tir
-sur une cible apparaissant ou disparaissant derrière un
-couvert, ou en charge vers un combattant en alerte.
+------- Fin mise en page Arsenal P49 ------
 
-49
-
-NECROMUNDA
 
 BIONIQUES
 Le Sous-monde présente un étrange mélange de technologie avancée et d'improvisation artisanale
