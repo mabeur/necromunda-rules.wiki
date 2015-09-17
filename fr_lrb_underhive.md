@@ -1,10 +1,18 @@
 # NECROMUNDA, *LE JEU DE BATAILLES DANS LE SOUS-MONDE*
 
-[Introduction](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_intro)
-[Les règles](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_rules)
-[Règles Avancées](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_advanced_rules)
-[Arsenal](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_arsenal)
+####[Introduction](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_intro)
+>Necromunda est un jeu qui met en scène les combats féroces opposant des gangs rivaux dans le dangereux Sous-Monde des Ruches de Necromunda.
 
+####[Les règles](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_rules)
+>Les combattants de Necromunda possèdent des capacités physiques et de combat variées. 
+
+####[Règles Avancées](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_advanced_rules)
+>Ce chapitre comprend plusieurs nouvelles règles qui ajoutent plus de détails et de complexité au jeu. Elles ne sont pas indispensables pour jouer, c'est pour cette raison qu'elles ont été rassemblées ici pour éviter toute confusion.
+
+####[Arsenal](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_arsenal)
+>Ce chapitre du livre de règles de Necromunda décrit les différentes armes utilisées par les gangers ainsi que leur équipement, comme les armures et les viseurs. En plus du matériel classique et facile à trouver, il existe des armes inhabituelles ou exotiques et des appareils rares de divers types. Ces objets chers et très recherchés ne sont utilisés que par les gangs les plus riches, mais ils sont tous décrits dans ce chapitre pour plus de commodité.
+
+--
 CONCEPTION
 Rick Priestley, Jervis Johnson, Andy Chambers, Chris Colston
 MISE À JOUR des règles
