@@ -1652,13 +1652,11 @@ télescopique double la courte portée de son arme.
 tir sur une cible apparaissant ou disparaissant derrière
 un couvert, ou en charge vers un combattant en alerte.
 
-------- Fin mise en page Arsenal P49 ------
-
-
-BIONIQUES
+### BIONIQUES
 Le Sous-monde présente un étrange mélange de technologie avancée et d'improvisation artisanale
 primitive. Les conditions de vie dans les colonies sont dures, et ceux qui y résident sont habitués à
 vivre dans le compromis.
+
 Seuls les riches habitants de la Pointe peuvent payer le prix d'implants bioniques et de transplantations
 de tissus vivants pour réparer leurs blessures. En dessous du Mur, ce genre de services est réservé aux
 patriarches des familles les plus puissantes. Dans le Sous-Monde, les gens se débrouillent comme ils
@@ -1666,15 +1664,35 @@ peuvent, avec des prothèses toutes simples pour remplacer leurs membres perdus.
 dans les endroits reculés, on peut rencontrer quelques rares chirurgiens suffisamment compétents en
 biotechnologie pour réaliser ces transplantations sur ceux qui peuvent en payer le prix.
 
-ŒIL BIONIQUE
-
-JAMBE BIONIQUE
+####ŒIL BIONIQUE
 
 Un œil bionique est un appareil qui remplace un œil
 perdu ou endommagé. Ses cellules photosensibles
 offrent une protection contre les effets aveuglants de
 certaines grenades et permettent au combattant de
 voir à travers la fumée.
+
+Si un combattant équipé d'un œil bionique subit une
+autre blessure aux yeux, déterminez aléatoirement
+quel œil est touché : son œil naturel ou le bionique.
+Tout dommage causé à l'œil bionique le détruit.
+
+
+#####Règles Spéciales
+**Transplantation :** Un œil bionique annule les effets
+d'une blessure grave aux yeux subie par le
+combattant, sa CT n'est plus réduite de 1 point.
+
+**Photosensibilité :** Le combattant peut relancer une
+sauvegarde manquée contre les effets d'une grenade
+photonique (1D6 par rapport à l'Initiative). Il peut
+aussi voir et tirer à travers la fumée avec une pénalité
+de -1 pour toucher.
+
+
+
+
+####JAMBE BIONIQUE
 
 Une jambe bionique est beaucoup plus forte qu'une
 jambe ordinaire et permet au combattant de donner
@@ -1684,22 +1702,12 @@ autre blessure aux jambes, déterminez aléatoirement la
 jambe touchée : la bionique ou la naturelle. Si la jambe
 bionique subit des dommages, elle est détruite.
 
-Si un combattant équipé d'un œil bionique subit une
-autre blessure aux yeux, déterminez aléatoirement
-quel œil est touché : son œil naturel ou le bionique.
-Tout dommage causé à l'œil bionique le détruit.
-
-Règles Spéciales
-Transplantation : Une jambe bionique annule les
+#####Règles Spéciales
+**Transplantation :** Une jambe bionique annule les
 effets d'une blessure grave aux jambes, le Mouvement
 du guerrier n'est plus réduit de 1 ps.
 
-Règles Spéciales
-Transplantation : Un œil bionique annule les effets
-d'une blessure grave aux yeux subie par le
-combattant, sa CT n'est plus réduite de 1 point.
-
-Coup de Pied : Le guerrier gagne +1 Attaque. S'il
+**Coup de Pied :** Le guerrier gagne +1 Attaque. S'il
 gagne un corps à corps, il peut donner un coup de pied
 spécial au lieu de résoudre normalement ses touches.
 Notez qu'il ne peut donner qu'un seul coup de pied et
@@ -1707,37 +1715,29 @@ doit abandonner les autres touches qu'il aurait
 normalement infligées. Un coup de pied se résout en
 ajoutant +2 à la Force, il inflige 1D3 dommages.
 
-Photosensibilité : Le combattant peut relancer une
-sauvegarde manquée contre les effets d'une grenade
-photonique (1D6 par rapport à l'Initiative). Il peut
-aussi voir et tirer à travers la fumée avec une pénalité
-de -1 pour toucher.
-
-BRAS BIONIQUE
+####BRAS BIONIQUE
 Un bras bionique est un objet particulièrement cher
 dont la force et la précision sont nettement
 supérieures à celles d'un bras naturel.
+
 Si un combattant muni d'un bras bionique subit une
 autre blessure aux bras, déterminez aléatoirement
 quel bras est touché : le bionique ou le naturel. Si le
 bras bionique subit des dommages, il est détruit.
-Règles Spéciales
-Transplantation : Un bras bionique annule les effets
+
+#####Règles Spéciales
+**Transplantation :** Un bras bionique annule les effets
 d'une blessure grave aux bras.
-Bonus de Caractéristique : Le combattant reçoit un
+
+**Bonus de Caractéristique :** Le combattant reçoit un
 bonus de +1 en Force quand il se bat au corps à
 corps ou quand il jette une grenade. Il reçoit aussi un
 bonus de +1 à son Initiative quand il se bat au corps
 à corps.
 
-50
+###ÉQUIPEMENTS DIVERS
 
-NECROMUNDA
-
-ÉQUIPEMENTS DIVERS
-AUTORÉPARATEUR
-
-BIO-SCANNER
+####AUTORÉPARATEUR
 
 Un autoréparateur est un appareil volumineux
 conservé dans le repaire ou les ateliers du gang. Il est
@@ -1746,18 +1746,7 @@ vérifier leur équipement, localiser les faiblesses de
 structure et tester les accumulateurs, les cellules
 énergétiques et les générateurs internes.
 
-Un bio-scanner détecte les signes de vie à proximité
-de l'utilisateur. L'appareil est petit, de la taille d'un
-pistolet, et peut être porté à une ceinture ou autour
-du cou. Un guerrier avec un tel appareil augmente
-ses chances de repérer un intrus.
-Règles Spéciales
-Ennemi Caché : Une figurine portant un bio-scanner
-triple la portée à laquelle un ennemi caché sera
-repéré. Par exemple, un guerrier avec une Initiative
-de 4 repère un ennemi caché à 12 ps au lieu de 4 ps.
-
-Règles Spéciales
+#####Règles Spéciales
 Si un gang dispose d'un autoréparateur, il peut
 l'utiliser entre les batailles pour vérifier ses armes. Le
 gang doit donc compter un balaise et vous devez lui
@@ -1765,18 +1754,11 @@ assigner un ganger confirmé comme assistant. Le
 ganger ne peut pas collecter les revenus de territoires
 ou chercher des objets rares s'il aide le balaise.
 
-Intrus : Dans les scénarios qui impliquent des
-sentinelles (par exemple Raid ou Sauvetage), le bioscanner triple la distance à laquelle les sentinelles
-peuvent repérer les intrus et ajoute +1 à leur chance
-de repérer tous les intrus.
-
 Pour la prochaine partie, tout jet de munitions raté
 peut être relancé et réussi automatiquement sur un
 résultat de 4+ sur 1D6 quelle que soit l'arme. Les
 armes qui ratent automatiquement leur test de
 munitions le réussiront sur 4+.
-
-FIOLE D’ESPRIT DE SERPENT
 
 Même si l'autoréparateur est conservé dans le repaire
 du gang il n'est pas affecté à un balaise particulier.
@@ -1784,6 +1766,49 @@ Comme il n'appartient pas à un guerrier précis, son
 prix n'est pas compris dans la Valeur du gang. Si le gang
 est attaqué dans le scénario Raid, l'autoréparateur est
 automatiquement détruit en cas de défaite.
+
+
+####BIO-SCANNER
+
+Un bio-scanner détecte les signes de vie à proximité
+de l'utilisateur. L'appareil est petit, de la taille d'un
+pistolet, et peut être porté à une ceinture ou autour
+du cou. Un guerrier avec un tel appareil augmente
+ses chances de repérer un intrus.
+
+#####Règles Spéciales
+**Ennemi Caché :** Une figurine portant un bio-scanner
+triple la portée à laquelle un ennemi caché sera
+repéré. Par exemple, un guerrier avec une Initiative
+de 4 repère un ennemi caché à 12 ps au lieu de 4 ps.
+
+**Intrus :** Dans les scénarios qui impliquent des
+sentinelles (par exemple Raid ou Sauvetage), le bioscanner triple la distance à laquelle les sentinelles
+peuvent repérer les intrus et ajoute +1 à leur chance
+de repérer tous les intrus.
+
+####BIO-BOOSTER
+Un bio-booster est une petite charge chimique logée
+dans un bracelet. Le bio-senseur du booster est activé
+lorsque le porteur est blessé et administre au patient
+une dose de fortifiant au moyen d'un diffuseur à
+pression. Le bio-booster fonctionne seul et est
+complètement automatique.
+
+#####Règles Spéciales
+Si un guerrier porte un bio-booster, faites un jet pour
+sa première blessure : 1-3 blessure légère, 4-5 au
+tapis, 6 hors de combat. Cela ne s'applique qu'au
+premier jet de Dommage du guerrier (c'est à dire
+qu'il vient de perdre son dernier point de vie), pas
+aux jets de Dommage durant la phase de ralliement.
+
+Le bio-booster ne fonctionne qu'une seule fois par
+partie. Si un guerrier reprend le combat et est blessé
+une seconde fois, le bio-booster n'aura pas d'autre
+effet, sa charge étant épuisée.
+
+####FIOLE D’ESPRIT DE SERPENT
 
 Les Ratskins récupèrent le venin du serpent aveugle,
 mélangent la toxine avec un champignon secret et
@@ -1794,7 +1819,8 @@ guider le porteur dans l'obscurité. La mixture dans la
 fiole de cuir est absorbée par la peau du porteur et
 améliore sa sensibilité psychique naturelle, dotant le
 guerrier d'une espèce de sixième sens.
-Règles Spéciales
+
+#####Règles Spéciales
 Un guerrier qui porte une fiole d'esprit de serpent peut
 sentir un ennemi sur le point de lui tirer dessus. Si un
 guerrier se fait tirer dessus et est touché par une
@@ -1805,32 +1831,7 @@ guerrier est touché. Il ne s'agit pas d'une sauvegarde
 effectuée quand un guerrier est blessé et aucun
 modificateur de sauvegarde d'armure ne s'applique.
 
-BIO-BOOSTER
-Un bio-booster est une petite charge chimique logée
-dans un bracelet. Le bio-senseur du booster est activé
-lorsque le porteur est blessé et administre au patient
-une dose de fortifiant au moyen d'un diffuseur à
-pression. Le bio-booster fonctionne seul et est
-complètement automatique.
-Règles Spéciales
-Si un guerrier porte un bio-booster, faites un jet pour
-sa première blessure : 1-3 blessure légère, 4-5 au
-tapis, 6 hors de combat. Cela ne s'applique qu'au
-premier jet de Dommage du guerrier (c'est à dire
-qu'il vient de perdre son dernier point de vie), pas
-aux jets de Dommage durant la phase de ralliement.
-Le bio-booster ne fonctionne qu'une seule fois par
-partie. Si un guerrier reprend le combat et est blessé
-une seconde fois, le bio-booster n'aura pas d'autre
-effet, sa charge étant épuisée.
-
-51
-
-NECROMUNDA
-HARNAIS
-
-FILTRE RESPIRATOIRE
-
+#### HARNAIS
 Les guerriers qui doivent constamment escalader les
 ruines et les structures branlantes du Sous-Monde
 utilisent souvent un harnais pour prévenir les chutes.
@@ -1840,6 +1841,26 @@ magnétique que l'on peut fixer sur un objet proche.
 Si le porteur vient à tomber, le harnais le sauve et lui
 permet de se hisser et de revenir en sécurité.
 
+#####Règle Spéciale
+**Chute :** L'extrémité du filin de sécurité doit être fixée.
+Une figurine peut fixer un harnais si elle ne bouge pas
+durant sa phase de mouvement. Le harnais se détache
+automatiquement quand la figurine se déplace.
+
+Si une figurine chute alors que le harnais est
+accroché, le guerrier est indemne mais se balance au
+bout du filin jusqu'à ce qu'il soit capable de
+remonter. Pour cela, la figurine lance 1D6 au début
+de son tour et doit obtenir un résultat inférieur ou
+égal à son Initiative.
+
+Une figurine ennemie en position de le faire peut
+couper le filin pour envoyer le guerrier tomber au
+sol. Cela compte comme une attaque au corps à
+corps, aussi la figurine ennemie ne pourra-t-elle pas
+tirer dans le même tour.
+
+####FILTRE RESPIRATOIRE
 Les filtres respiratoires sont de simples tampons que
 les nécromundiens placent dans leurs narines pour
 filtrer l'air qu'ils respirent. Bon marché et jetables, ils
@@ -1849,44 +1870,24 @@ nuages pollués et les gaz toxiques sont des dangers
 quotidiens. Ces filtres permettent de tamiser les
 substances dangereuses.
 
-Règle Spéciale
-Chute : L'extrémité du filin de sécurité doit être fixée.
-Une figurine peut fixer un harnais si elle ne bouge pas
-durant sa phase de mouvement. Le harnais se détache
-automatiquement quand la figurine se déplace.
-
-Règle Spéciale
-Test de Gaz: Un guerrier équipé d’un respirateur peut
+#####Règle Spéciale
+**Test de Gaz:** Un guerrier équipé d’un respirateur peut
 relancer un test raté contre les gaz dangereux, y compris
 les gaz asphyxiants, hallucinogènes et cauchemar.
 
-Si une figurine chute alors que le harnais est
-accroché, le guerrier est indemne mais se balance au
-bout du filin jusqu'à ce qu'il soit capable de
-remonter. Pour cela, la figurine lance 1D6 au début
-de son tour et doit obtenir un résultat inférieur ou
-égal à son Initiative.
-
-HARNAIS ANTIGRAV
+####HARNAIS ANTIGRAV
 L'antigrav est un appareil qui réduit la force de la
 gravité à une fraction de ce qu'elle est normalement.
 Il permet au porteur de flotter dans l'air et d'atterrir
 doucement, même en cas d'une chute de plusieurs
 dizaines de mètres.
 
-Une figurine ennemie en position de le faire peut
-couper le filin pour envoyer le guerrier tomber au
-sol. Cela compte comme une attaque au corps à
-corps, aussi la figurine ennemie ne pourra-t-elle pas
-tirer dans le même tour.
-
-Règle Spéciale
-Chute : Un guerrier avec un antigrav ne subit pas de
+#####Règle Spéciale
+**Chute :** Un guerrier avec un antigrav ne subit pas de
 dommages s'il tombe ou saute, quelle que soit la
 hauteur de la chute.
 
-LAME RÉTRACTABLE
-GRAPPIN MAGNÉTIQUE
+####LAME RÉTRACTABLE
 Bien qu'il soit possible de dissimuler sur soi un petit
 couteau, la lame rétractable est un peu différente.
 Cette lame minuscule est dissimulée dans le talon
@@ -1895,6 +1896,21 @@ peau du guerrier. La lame n'est pas utilisée à moins
 que le combattant ne soit capturé, auquel cas il peut
 s'en servir pour essayer de s'enfuir.
 
+
+Un guerrier capturé peut essayer de s'enfuir s'il
+possède une lame rétractable. Lancez 1D6.
+
+| 1D6 | Résultat |
+| --- | -------- |
+|  1  | Le guerrier est tué alors qu'il tente de fuir. |
+|  2  | Le guerrier est immédiatement recapturé. |
+|  3  | Le guerrier s'enfuit mais laisse toutes ses armes et son équipement aux mains du gang ennemi.|
+| 4-6 | Le guerrier s'échappe avec armes et équipement. |
+
+Ne peut servir qu'à une seule tentative d'évasion.
+
+
+####GRAPPIN MAGNÉTIQUE
 Le grappin magnétique est relié à un long filin et
 projeté par un petit lanceur. Un combattant peut
 propulser un grappin durant la phase de tir au lieu
@@ -1909,64 +1925,98 @@ suivante, la figurine peut se hisser jusqu'à la position
 du pion, ceci est considéré comme le mouvement de
 la figurine pour ce tour.
 
-Un guerrier capturé peut essayer de s'enfuir s'il
-possède une lame rétractable. Lancez 1D6.
-1
-
-Le guerrier est tué alors qu'il tente de fuir.
-
-2
-
-Le guerrier est immédiatement recapturé.
-
-3
-
-Le guerrier s'enfuit mais laisse toutes ses
-armes et son équipement aux mains du gang
-ennemi.
-
-4-6
-
 Le grappin magnétique n'est pas véritablement une
 arme, mais il est possible que quelqu'un veuille
 l'utiliser comme tel, il a donc un profil. Il faut
 également effectuer un jet de munitions dans les
 mêmes cas de figure que pour une arme.
 
-Le guerrier s'échappe avec armes et
-équipement.
 
-Ne peut servir qu'à une seule tentative d'évasion.
+| Portée Courte | Portée Longue | Pour Toucher Courte | Pour Toucher Longue | F | D | Mod. de Svg. | Jet de Mun. |
+| ---- | ----- | --- | --- | --- | --- | --- | --- |
+| 0-8 | 8-16 | +2 | +1 | 2 | 1 | - | 6+ |
 
-Portée
-Courte Longue
 
-0-8
+####LUNETTES INFRAROUGES
+Elles ressemblent à des lunettes ou à un viseur et
+permettent de voir les images thermiques des
+combattants ennemis. Cela permet au guerrier de
+voir des adversaires qui se cachent ou qui sont
+partiellement dissimulés derrière un couvert.
 
-52
+#####Règles Spéciales
+Un guerrier portant des lunettes infrarouges peut
+repérer des ennemis cachés au double de la distance
+normale, c'est à dire égale à son Initiative x 2. Dans les
+scénarios qui impliquent des sentinelles et des intrus
+(comme Raid et Sauvetage), ces lunettes doublent la
+distance à laquelle les sentinelles peuvent repérer les
+intrus et ajoutent +1 à leurs chances de repérer des
+intrus complètement ou partiellement à couvert.
 
-8-16
+####BARRE À ÉNERGIE ISOTROPIQUE
 
-Pour toucher
-Courte Longue F
+Ces barres sont la source de pratiquement toute
+l'énergie du Sous-monde. Les barres isotropes
+peuvent être des découvertes d'archéotechnologie ou
+provenir de la Cité-ruche où elle sont fabriquées.
 
-+2
+#####Règles Spéciales
+Si un gang possède une barre isotropique, il peut
+convertir un territoire en Colonie. Le gang fonde une
+petite localité dans les désolations, utilisant l’énergie
+de la barre pour faire fonctionner les pompes (air, eau)
+et le générateur. La barre ne peut servir qu'une fois.
 
-+1
+####MICROPROCESSEUR ANESTHÉSIANT
+Ce microprocesseur a un aspect et un
+fonctionnement similaires à un microprocesseur
+cérébral. Son rôle consiste à anesthésier une partie
+du cerveau, réduisant la sensibilité du porteur et
+régulant les comportements excessifs et violents.
 
-2
+#####Règles Spéciales
+Un microprocesseur anesthésiant guérira un guerrier
+d’un comportement imprévisible dû aux blessures
+persistantes à la tête, celui-ci n'aura donc plus à tester
+pour la stupidité ou la frénésie avant la bataille.
+Cependant, son Initiative sera réduite à 1. Chaque
+puce anesthésiante est réglée sur les ondes
+cérébrales du porteur. Une fois implantée, elle ne
+peut être retirée et transplantée sur un autre guerrier
 
-Mod. Jet de
-Dom. de Svg. Mun.
+####MÉDIPAC
 
-1
+Le médipac est un ordinateur médical qui soulage
+des blessures par impulsions électrochimiques.
 
--
+#####Règles Spéciales
+Un guerrier avec un médipac peut l'utiliser au
+bénéfice d'un ami au tapis et en contact socle à socle
+avec lui. Le guerrier doit arriver en contact socle à
+socle et passer le reste du tour à s'occuper de son
+camarade. Il ne peut pas tirer, combattre en corps à
+corps ni rien faire d'autre. A la fin du tour, durant la
+phase de ralliement, lancez normalement un dé pour
+la figurine au tapis; 1-4 ramène le guerrier blessé à
+une blessure légère, 5 le laisse au tapis et 6 le met
+hors de combat.
 
-6+
+Notez qu'un guerrier ne peut pas utiliser un médipac
+pour lui-même, et un autre personnage ne peut pas
+utiliser le médipac si le propriétaire est blessé ou
+incapable de s'en servir lui-même.
 
-NECROMUNDA
-Règles Spéciales
+####VASE MUNG
+Le vase Mung est un objet rare d'archéotechnologie.
+Ils sont très appréciés par les collectionneurs des
+maisons nobles de Necromunda et l'on prétend que
+des originaux en parfait état se sont vendus plusieurs
+millions de crédits. Pour chaque original découvert
+dans les désolations, un millier de répliques sont
+fabriquées dans les bidonvilles du Sous-Monde.
+
+#####Règles Spéciales
 Si l'on vous propose un vase Mung, il y a de fortes
 chances qu'il s'agisse d'une copie sans valeur, ou d'un
 original rafistolé ne représentant plus une très grosse
@@ -1982,127 +2032,24 @@ acheter le vase avant d'en établir le coût (ceci
 représente les marchandages de la transaction). Le vase
 coûte 1D6x10 crédits.
 
-LUNETTES INFRAROUGES
-Elles ressemblent à des lunettes ou à un viseur et
-permettent de voir les images thermiques des
-combattants ennemis. Cela permet au guerrier de
-voir des adversaires qui se cachent ou qui sont
-partiellement dissimulés derrière un couvert.
-Règles Spéciales
-Un guerrier portant des lunettes infrarouges peut
-repérer des ennemis cachés au double de la distance
-normale, c'est à dire égale à son Initiative x 2. Dans les
-scénarios qui impliquent des sentinelles et des intrus
-(comme Raid et Sauvetage), ces lunettes doublent la
-distance à laquelle les sentinelles peuvent repérer les
-intrus et ajoutent +1 à leurs chances de repérer des
-intrus complètement ou partiellement à couvert.
-
 Vous pourrez vendre le vase ultérieurement. Entretemps, il est conservé dans un lieu secret connu du seul
 chef de gang. S’il est tué, le vase est perdu à jamais. Le
 coût du vase n'est pas compris dans la Valeur du gang.
 
-BARRE À ÉNERGIE ISOTROPIQUE
-
 Lorsque vous décidez de vendre le vase, lancez 1D6
 pour déterminer le résultat.
 
-Ces barres sont la source de pratiquement toute
-l'énergie du Sous-monde. Les barres isotropes
-peuvent être des découvertes d'archéotechnologie ou
-provenir de la Cité-ruche où elle sont fabriquées.
-Règles Spéciales
-Si un gang possède une barre isotropique, il peut
-convertir un territoire en Colonie. Le gang fonde une
-petite localité dans les désolations, utilisant l’énergie
-de la barre pour faire fonctionner les pompes (air, eau)
-et le générateur. La barre ne peut servir qu'une fois.
+| 1D6 | Résultat |
+| --- | -------- |
+|  1  | Faux. Le vase est un faux grossier sans aucune valeur. Celui à qui vous tentez de le vendre vous jette dehors comme un malpropre, vous et le vase. Le vase se casse, votre argent est perdu. |
+|  2  | C'est un faux mais de bonne facture et le commerçant est prêt à vous en donner 1D6 crédits. Vous acceptez l'argent et remerciez le commerçant pour sa générosité. Le lendemain, vous apprenez qu'il a quitté la ville en toute hâte. Il a disparu à jamais ...|
+| 3 | Vous le vendez pour 30 + 4D6 crédits. |
+| 4 | Vous le vendez pour 30 + 6D6 crédits. |
+| 5 | Vous le vendez pour 5 x 2D6 crédits. |
+| 6 | Vous le vendez pour 10 x 2D6 crédits. |
 
-MICROPROCESSEUR ANESTHÉSIANT
-Ce microprocesseur a un aspect et un
-fonctionnement similaires à un microprocesseur
-cérébral. Son rôle consiste à anesthésier une partie
-du cerveau, réduisant la sensibilité du porteur et
-régulant les comportements excessifs et violents.
 
-1.
-
-Faux. Le vase est un faux grossier sans aucune
-valeur. Celui à qui vous tentez de le vendre
-vous jette dehors comme un malpropre, vous et
-le vase. Le vase se casse, votre argent est perdu.
-
-2.
-
-C'est un faux mais de bonne facture et le
-commerçant est prêt à vous en donner 1D6
-crédits. Vous acceptez l'argent et remerciez le
-commerçant pour sa générosité. Le lendemain,
-vous apprenez qu'il a quitté la ville en toute
-hâte. Il a disparu à jamais ...
-
-3.
-
-Vous le vendez pour 30 + 4D6 crédits.
-
-4.
-
-Vous le vendez pour 30 + 6D6 crédits.
-
-5.
-
-Vous le vendez pour 5 x 2D6 crédits.
-
-6.
-
-Vous le vendez pour 10 x 2D6 crédits.
-
-MÉDIPAC
-
-Règles Spéciales
-Un microprocesseur anesthésiant guérira un guerrier
-d’un comportement imprévisible dû aux blessures
-persistantes à la tête, celui-ci n'aura donc plus à tester
-pour la stupidité ou la frénésie avant la bataille.
-Cependant, son Initiative sera réduite à 1. Chaque
-puce anesthésiante est réglée sur les ondes
-cérébrales du porteur. Une fois implantée, elle ne
-peut être retirée et transplantée sur un autre guerrier
-
-Le médipac est un ordinateur médical qui soulage
-des blessures par impulsions électrochimiques.
-Règles Spéciales
-Un guerrier avec un médipac peut l'utiliser au
-bénéfice d'un ami au tapis et en contact socle à socle
-avec lui. Le guerrier doit arriver en contact socle à
-socle et passer le reste du tour à s'occuper de son
-camarade. Il ne peut pas tirer, combattre en corps à
-corps ni rien faire d'autre. A la fin du tour, durant la
-phase de ralliement, lancez normalement un dé pour
-la figurine au tapis; 1-4 ramène le guerrier blessé à
-une blessure légère, 5 le laisse au tapis et 6 le met
-hors de combat.
-
-VASE MUNG
-Le vase Mung est un objet rare d'archéotechnologie.
-Ils sont très appréciés par les collectionneurs des
-maisons nobles de Necromunda et l'on prétend que
-des originaux en parfait état se sont vendus plusieurs
-millions de crédits. Pour chaque original découvert
-dans les désolations, un millier de répliques sont
-fabriquées dans les bidonvilles du Sous-Monde.
-
-Notez qu'un guerrier ne peut pas utiliser un médipac
-pour lui-même, et un autre personnage ne peut pas
-utiliser le médipac si le propriétaire est blessé ou
-incapable de s'en servir lui-même.
-
-53
-
-NECROMUNDA
-ARME DE MAÎTRE
-
-MICROPROCESSEUR CÉRÉBRAL
+####ARME DE MAÎTRE
 
 L'arme de maître est un exemple rare de l'art
 d'armurier, faite à partir des meilleurs matériaux et
@@ -2110,13 +2057,7 @@ selon les normes les plus strictes. Ces armes sont
 bien plus recherchées que les crédits. Des hommes se
 battent et meurent pour en posséder une.
 
-Il s'agit d'une petite bio-puce, ressemblant à un clou
-ou à une minuscule plaque de métal, fixée dans le
-crâne et reliée directement au cerveau. La puce se
-joint à l'esprit du porteur et améliore sa vitesse de
-réaction et sa mémoire.
-
-Règles Spéciales
+#####Règles Spéciales
 L'arme est normale mais réussit tout test de
 munitions qu'elle est appelée à faire. S'il s'agit d'une
 arme qui rate automatiquement son test de
@@ -2126,15 +2067,39 @@ disposez : 1-2 pistolet, 3-4 de base, 5 spéciale, 6
 lourde. Vous pouvez choisir n'importe quelle arme
 dans la catégorie obtenue.
 
-Règles Spéciales
+####MICROPROCESSEUR CÉRÉBRAL
+Il s'agit d'une petite bio-puce, ressemblant à un clou
+ou à une minuscule plaque de métal, fixée dans le
+crâne et reliée directement au cerveau. La puce se
+joint à l'esprit du porteur et améliore sa vitesse de
+réaction et sa mémoire.
+
+#####Règles Spéciales
 Un guerrier avec cette puce peut relancer tout test
 basé sur l'Initiative raté. Par exemple, il peut refaire
 un test raté pour éviter d'être bloqué par les tirs
 ennemis. Une fois implantée, la puce ne peut plus
 être retirée et transférée à un autre guerrier.
 
-LENTILLES DE CONTACT
+####LENTILLES DE CONTACT
 
+Ces lentilles de plastique à couches multiples
+portées sur les yeux améliorent la vision lorsque la
+luminosité est faible. Elles ont aussi une fonction
+photochromatique qui protège la vue du porteur
+contre les éclairs lumineux.
+
+#####Règles Spéciales
+**Aveuglement :** Un guerrier avec des lentilles de
+contact peut relancer un test d'Initiative raté pour
+éviter les effets d'une grenade photonique.
+
+**Fumée :** Un guerrier avec des lentilles de contact
+peut voir et se déplacer à travers la fumée sans
+pénalité. Il peut tirer à travers la fumée mais avec une
+pénalité de -1 pour toucher.
+
+####PLAN DE RATSKIN
 On suppose que le Sous-Monde contient de nombreux
 dômes perdus pleins de trésors, des tunnels effondrés
 menant vers des mines intactes et des cavernes où
@@ -2149,23 +2114,7 @@ rouler. D'un autre côté, ce plan semble authentique, on
 voit qu’il est très ancien et le commerçant semble
 honnête. Prenez-vous le risque ?
 
-PLAN DE RATSKIN
-
-Ces lentilles de plastique à couches multiples
-portées sur les yeux améliorent la vision lorsque la
-luminosité est faible. Elles ont aussi une fonction
-photochromatique qui protège la vue du porteur
-contre les éclairs lumineux.
-Règles Spéciales
-Aveuglement : Un guerrier avec des lentilles de
-contact peut relancer un test d'Initiative raté pour
-éviter les effets d'une grenade photonique.
-Fumée : Un guerrier avec des lentilles de contact
-peut voir et se déplacer à travers la fumée sans
-pénalité. Il peut tirer à travers la fumée mais avec une
-pénalité de -1 pour toucher.
-
-Règles Spéciales
+#####Règles Spéciales
 Si vous décidez d'acheter le plan, lancez un dé pour
 déterminer son exactitude avant votre prochaine
 partie. Si le plan est précis, il vous donnera un avantage
@@ -2173,96 +2122,43 @@ au moment de décider du scénario à jouer. Si c’est un
 vrai plan, vous pourrez continuer à l'utiliser ensuite.
 Lancez 1D6 :
 
-PHOTOVISEUR
-Un photoviseur est un viseur spécial qui améliore la
-vision à faible luminosité. Il a aussi une fonction
-photochromatique qui protège le porteur contre les
-éclairs lumineux soudains
-Règles Spéciales
-Aveuglement : Un guerrier portant un photoviseur
-peut relancer un test d'Initiative raté pour éviter les
-effets d'une grenade photonique.
-Fumée : Un guerrier portant un photoviseur peut
-voir et se déplacer à travers la fumée sans pénalité. Il
-peut tirer à travers la fumée mais avec une pénalité
-de -1 pour toucher.
+| 1D6 | Résultat |
+| --- | -------- |
+|  1  | **Faux :** C’est votre adversaire qui choisit automatiquement le prochain scénario, sans avoir à lancer les dés. |
+|  2  | **Trésor :** Le plan montre un gisement d'archéotechnologie. Lancez un autre D6 pour déterminez si l'information est vraie ou fausse. De 1-5 elle est fausse. Sur un 6, le plan est vrai et vous pouvez ajouter gratuitement un Gisement d'Archéotechnologie à vos territoires. Le plan n'a pas d'autre utilisation. |
+|  3  | **Vague et Imprécis :** Le plan est une copie vague et imprécise mais il révèle quelques informations intéressantes. Quand vous livrez une bataille, vous pouvez ajouter ou soustraire 1 au tableau des scénarios pour déterminer le scénario joué. |
+|  4  | **Déchiré et Incomplet :** Le plan est assez précis. Quand vous livrez une bataille, vous pouvez ajouter ou soustraire jusqu'à 2 au tableau des scénarios pour déterminer le scénario joué. |
+|  5  | **Antique et Effacé :** Le plan est une authentique relique. Quand vous livrez une bataille, vous pouvez ajouter ou soustraire jusqu'à 2 au tableau des scénarios pour déterminer celui joué. De plus, le plan révèle la localisation d'anciens tunnels. Vous pouvez échanger un de vos territoires actuels contre un territoire Tunnels. Vous devez le faire maintenant ou jamais. |
+|  6  | **Récent et Précis :** Quand vous livrez une bataille, vous pouvez ajouter ou soustraire jusqu'à 3 au tableau des scénarios pour déterminer quel scénario est joué. |
 
-1
-
-Faux : C’est votre adversaire qui choisit
-automatiquement le prochain scénario, sans
-avoir à lancer les dés.
-
-2
-
-Trésor : Le plan montre un gisement
-d'archéotechnologie. Lancez un autre D6 pour
-déterminez si l'information est vraie ou fausse.
-De 1-5 elle est fausse. Sur un 6, le plan est vrai
-et vous pouvez ajouter gratuitement un
-Gisement d'Archéotechnologie à vos territoires.
-Le plan n'a pas d'autre utilisation.
-
-3
-
-Vague et Imprécis : Le plan est une copie vague
-et imprécise mais il révèle quelques informations
-intéressantes. Quand vous livrez une bataille,
-vous pouvez ajouter ou soustraire 1 au tableau
-des scénarios pour déterminer le scénario joué.
-
-4
-
-Déchiré et Incomplet : Le plan est assez précis.
-Quand vous livrez une bataille, vous pouvez
-ajouter ou soustraire jusqu'à 2 au tableau des
-scénarios pour déterminer le scénario joué.
-
-SILENCIEUX
-Un silencieux assourdit le bruit d'un pistolet mitrailleur
-ou automatique. Lorsqu'elles sont équipées d'un
-silencieux, ces armes sont effectivement silencieuses,
-ce qui peut être utile dans certains scénarios.
-
-54
-
-NECROMUNDA
-5
-
-6
-
-Antique et Effacé : Le plan est une authentique
-relique. Quand vous livrez une bataille, vous
-pouvez ajouter ou soustraire jusqu'à 2 au tableau
-des scénarios pour déterminer celui joué. De
-plus, le plan révèle la localisation d'anciens
-tunnels. Vous pouvez échanger un de vos
-territoires actuels contre un territoire Tunnels.
-Vous devez le faire maintenant ou jamais.
-
-Étouffeurs : Les étouffeurs ne peuvent être utilisés que
-pour une partie. Le coût indiqué permet d'avoir assez
-d'étouffeurs pour une partie.
-Si un gang possède des étouffeurs, ils peuvent être
-déployés dans les scénario Raid et Sauvetage, où les
-défenseurs ne sont pas conscients au début du jeu de
-l'arrivée d'intrus. Si les attaquants disposent
-d'étouffeurs, les chances de déclencher l'alarme sont
-réduites de -1. Les étouffeurs annulent les hurleurs.
-
-Récent et Précis : Quand vous livrez une
-bataille, vous pouvez ajouter ou soustraire
-jusqu'à 3 au tableau des scénarios pour
-déterminer quel scénario est joué.
-
-Les étouffeurs ne sont pas portés par une figurine et
-leur valeur n'est pas comprise dans celle du gang.
 
 Le plan est porté par le chef de gang et il est perdu si
 ce dernier est tué. Son prix est donc compris dans le
 prix du chef et dans la valeur du gang.
 
-RECHARGES D’ARMES
+####PHOTOVISEUR
+Un photoviseur est un viseur spécial qui améliore la
+vision à faible luminosité. Il a aussi une fonction
+photochromatique qui protège le porteur contre les
+éclairs lumineux soudains
+
+#####Règles Spéciales
+**Aveuglement :** Un guerrier portant un photoviseur
+peut relancer un test d'Initiative raté pour éviter les
+effets d'une grenade photonique.
+
+**Fumée :** Un guerrier portant un photoviseur peut
+voir et se déplacer à travers la fumée sans pénalité. Il
+peut tirer à travers la fumée mais avec une pénalité
+de -1 pour toucher.
+
+####SILENCIEUX
+Un silencieux assourdit le bruit d'un pistolet mitrailleur
+ou automatique. Lorsqu'elles sont équipées d'un
+silencieux, ces armes sont effectivement silencieuses,
+ce qui peut être utile dans certains scénarios.
+
+####RECHARGES D’ARMES
 Quand un guerrier porte des armes automatiques
 comme un fusil d'assaut ou un bolter, on suppose qu'il
 porte des chargeurs de munitions. On considère que
@@ -2275,17 +2171,6 @@ munitions supplémentaires sont appelées recharges.
 Porter des recharges est cher et dangereux, mais donne
 une puissance de feu efficace au moment critique.
 
-RESPIRATEUR
-Les respirateurs sont des objets essentiels dans les
-régions basses de la Cité-Ruche et du Sous-Monde où
-les fumées, les nuages pollués et les gaz toxiques sont
-des dangers quotidiens. Les respirateurs permettent
-de filtrer les substances dangereuses.
-Règle Spéciale
-Test de Gaz : Un guerrier qui porte un respirateur
-peut relancer un test raté contre les gaz dangereux, y
-compris asphyxiants, hallucinogènes et cauchemar.
-
 Malgré son utilité, une recharge n’est pas une
 garantie qu'un guerrier réussira tous les tests de
 munitions. Ce test ne représente pas simplement la
@@ -2293,10 +2178,8 @@ possibilité de manquer de munitions ou d'avoir un
 magasin défectueux, mais également la possibilité
 d’une surchauffe, d’un défaut ou d'un enrayement.
 
-ÉTOUFFEURS & HURLEURS
-
-Règles Spéciales
-Jets de Munitions : Si un guerrier porte une recharge
+#####Règles Spéciales
+**Jets de Munitions :** Si un guerrier porte une recharge
 pour son arme, il peut ajouter 1 à ses jets de munitions
 lors de toutes les parties (on considère que le guerrier
 complète régulièrement ses recharges). Dans le cas
@@ -2304,19 +2187,7 @@ d'une arme avec un test de munitions de 2+, comme
 un fusil laser, le premier test est automatiquement
 réussi, mais les suivants sont effectués normalement.
 
-Les hurleurs sont de petites alarmes utilisées pour
-protéger le repaire du gang. Ils sont minuscules mais le
-bruit qu'ils produisent est horrible. Un gang en répartit
-des douzaines autour du périmètre de son repaire
-pour être averti si des intrus approchent.
-Les étouffeurs ressemblent à des hurleurs. Ils sont
-lâchés par des intrus en mouvement. Alors que les
-hurleurs produisent un bruit fort, les étouffeurs
-arrêtent les sons. Lorsqu'un étouffeur est activé, les
-bruits dans un rayon de quelques mètres sont assourdis
-et même les sons les plus forts sont à peine audibles.
-
-Risques de Blessures : Si un guerrier porte des
+**Risques de Blessures :** Si un guerrier porte des
 munitions, il y a une chance que celles-ci explosent s'il
 est touché : quand un guerrier portant une recharge
 d'arme est touché et blessé, un résultat de 5 ou 6 sur le
@@ -2324,13 +2195,7 @@ tableau de Dommages le met hors de combat. Cela ne
 s'applique que lorsque le guerrier est touché, pas pour
 les jets de blessures suivants de la phase de ralliement.
 
-Règles Spéciales
-Hurleurs : Les hurleurs ne peuvent être utilisés que
-pour une partie après quoi ils sont épuisés. Le coût
-indiqué permet d'avoir suffisamment de hurleurs
-pour une partie.
-
-Disponibilité : Les recharges sont disponibles pour
+**Disponibilité :** Les recharges sont disponibles pour
 toutes les armes qui ont un jet de munitions de 6+ ou
 mieux. Les armes qui ratent automatiquement les jets
 de munitions qu'elles doivent effectuer comme les
@@ -2338,6 +2203,43 @@ grenades, lance-grenades et lance-missiles ne peuvent
 pas avoir de recharges : elles sont spécifiques aux armes
 individuelles. Quand une recharge est achetée, le
 joueur doit noter à quelle arme elle est destinée.
+
+Les recharges utilisées durant une partie seront
+remplacées avant la partie suivante lors des dépenses
+d'entretien du gang.
+
+####RESPIRATEUR
+Les respirateurs sont des objets essentiels dans les
+régions basses de la Cité-Ruche et du Sous-Monde où
+les fumées, les nuages pollués et les gaz toxiques sont
+des dangers quotidiens. Les respirateurs permettent
+de filtrer les substances dangereuses.
+
+#####Règle Spéciale
+**Test de Gaz :** Un guerrier qui porte un respirateur
+peut relancer un test raté contre les gaz dangereux, y
+compris asphyxiants, hallucinogènes et cauchemar.
+
+####ÉTOUFFEURS & HURLEURS
+
+Les hurleurs sont de petites alarmes utilisées pour
+protéger le repaire du gang. Ils sont minuscules mais le
+bruit qu'ils produisent est horrible. Un gang en répartit
+des douzaines autour du périmètre de son repaire
+pour être averti si des intrus approchent.
+
+Les étouffeurs ressemblent à des hurleurs. Ils sont
+lâchés par des intrus en mouvement. Alors que les
+hurleurs produisent un bruit fort, les étouffeurs
+arrêtent les sons. Lorsqu'un étouffeur est activé, les
+bruits dans un rayon de quelques mètres sont assourdis
+et même les sons les plus forts sont à peine audibles.
+
+#####Règles Spéciales
+**Hurleurs :** Les hurleurs ne peuvent être utilisés que
+pour une partie après quoi ils sont épuisés. Le coût
+indiqué permet d'avoir suffisamment de hurleurs
+pour une partie.
 
 Si un gang possède des hurleurs, ils peuvent être
 déployés dans les scénarios Raid et Sauvetage, où les
@@ -2348,11 +2250,19 @@ déplace durant sa phase de mouvement, lancez 1D6
 figurines qui bougent). Sur un résultat de 6, un des
 intrus marche sur un hurleur et déclenche l'alarme.
 
-Les recharges utilisées durant une partie seront
-remplacées avant la partie suivante lors des dépenses
-d'entretien du gang.
-
 Les hurleurs ne sont pas portés par une figurine. Leur
 valeur n’est pas comprise dans celle du gang.
 
-55
+**Étouffeurs :** Les étouffeurs ne peuvent être utilisés que
+pour une partie. Le coût indiqué permet d'avoir assez
+d'étouffeurs pour une partie.
+
+Si un gang possède des étouffeurs, ils peuvent être
+déployés dans les scénario Raid et Sauvetage, où les
+défenseurs ne sont pas conscients au début du jeu de
+l'arrivée d'intrus. Si les attaquants disposent
+d'étouffeurs, les chances de déclencher l'alarme sont
+réduites de -1. Les étouffeurs annulent les hurleurs.
+
+Les étouffeurs ne sont pas portés par une figurine et
+leur valeur n'est pas comprise dans celle du gang.
