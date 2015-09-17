@@ -13,6 +13,7 @@
 >Ce chapitre du livre de règles de Necromunda décrit les différentes armes utilisées par les gangers ainsi que leur équipement, comme les armures et les viseurs. En plus du matériel classique et facile à trouver, il existe des armes inhabituelles ou exotiques et des appareils rares de divers types. Ces objets chers et très recherchés ne sont utilisés que par les gangs les plus riches, mais ils sont tous décrits dans ce chapitre pour plus de commodité.
 
 --
+
 CONCEPTION
 Rick Priestley, Jervis Johnson, Andy Chambers, Chris Colston
 MISE À JOUR des règles
