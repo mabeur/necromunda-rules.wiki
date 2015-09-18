@@ -13,7 +13,7 @@ Les chutes sont fréquentes depuis les multiples
 niveaux et passerelles du Sous-Monde.
 
 #### TEST DE CHUTE
-Si un combattant est bloqué ou mis au tapis à 1 ps ou
+Si un combattant devient bloqué ou est mis au tapis à 1 ps ou
 moins du vide, il risque de basculer et de tomber.
 Lancez 1D6. Si le résultat est supérieur à l'Initiative
 du combattant, il tombe.
@@ -23,6 +23,8 @@ moins du vide, il risque la chute s'il perd le combat.
 Lancez 1D6. Si le résultat est supérieur à l'Initiative du
 combattant ou si le résultat est 6, il bascule dans le vide.
 
+Si un combattant doit se déplacer dans une direction aléatoire, comme à travers un nuage de fumée, cela augmente le risque de se rapprocher du vide et de tomber. Le combattant doit passer un test d'Initiative. Si le test échoue alors il tombe. Si le test est réussi alors le combattant termine son déplacement au bord.
+
 #### DOMMAGES
 Une chute provoque une touche automatique dont la
 Force est égale à la hauteur en pas standard de la
@@ -30,7 +32,7 @@ chute. Une seule blessure est subie sur une chute
 n'excédant pas 3 ps de hauteur. Au delà, la chute inflige
 1D6 blessures. Bien que les scénarios fournis avec la
 boîte de jeu ne se jouent pas sur de telles hauteurs,
-une chute de plus de 12 ps met automatiquement le
+une chute de plus de 10 ps met automatiquement le
 combattant hors de combat, aucun jet n'est nécessaire.
 
 Les éventuelles sauvegardes d'armures s'appliquent
@@ -62,25 +64,22 @@ comme si elle était sous le tir ennemi.
 Si les combattants survivent, éloignez-les de 1 ps pour
 indiquer qu'ils ne sont pas engagés au corps à corps.
 
-#### SAUTER
+#### SAUTER VERS LE BAS
 Une figurine peut sauter d'un niveau à l’autre mais
 risque de se blesser, surtout si elle saute d'une grande
-hauteur. Les dommages sont résolus comme pour
-une chute et les résultats sont les mêmes. Un saut
-vertical est en fait une chute volontaire.
+hauteur. 
 
+Une figurine peut sauter d'un niveau supérieur à celui du dessous. Si le combattant choisit de le faire et que la hauteur est inférieur ou égal à 3 " il doit réaliser un test d'Initiative.
+
+Si le test échoue, le combattant a commis une maladresse et est considéré comme ayant chuté. Si le test réussi alors le combattant atterrit en toute sécurité et peut continuer son mouvement.
+
+Chaque 1" de descente/chute est considérée comme 1/2" de mouvement. Ainsi, par exemple, si un ganger s'est déplacé de 2 " sur une corniche et saute avec succès de 2" alors il a alors fait un déplacement total de 3". Si le combattant ne possède pas assez de mouvement pour couvrir la chute ou si la hauteur est supérieure à 3", il suit les règles habituelles de chute.
+
+#### SAUTER A TRAVERS
 Une figurine peut aussi tenter de sauter
-horizontalement par-dessus le vide. Ceci s’effectue à
-la place d'un Mouvement normal et sur une distance
-de 1D6 ps. Si la longueur du saut ne suffit pas à
-franchir le vide, le combattant chute.
+horizontalement par-dessus le vide. 
 
-Une figurine peut utiliser un saut en tant que charge
-pour engager un corps à corps, mais la longueur du
-saut est toujours de 1D6 ps.
-
-Un saut compte comme un déplacement normal et la
-figurine peut se battre normalement.
+Déplacez le modèle jusqu'au vide et lancer un D6. Si le résultat obtenu est égal ou supérieur au nombre de pouces nécessaires pour passer d'un point à l'autre, le saut est réussi et la figurine est placée de l'autre côté. Le combattant peut continuer son mouvement s'il lui en reste. Chaque 1" de saut horizontal vaut 1" de mouvement. S'il ne parvient pas à combler la distance à parcourir, soit parce que le résultat est inférieur à la distance ou parce qu'il n'a pas assez de mouvement total, le combattant tombe comme pour une chute.
 
 ### BALLES PERDUES
 Il arrive parfois que lors d'un tir, les projectiles
