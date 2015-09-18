@@ -122,9 +122,9 @@ Les marchands portent un insigne distinctif suspendu à une énorme chaîne. Plu
 
 ### LE SOUS-MONDE
 
-*Le Sous-Monde s'étend sous la Cité-Ruche et son organisation est au-delà des lois dictées par les Maisons et la ruche. Sa profondeur varie de quelques centaines de mètres à plus d'un kilomètre et sa surface n'est ni constante ni strictement définie. C'est un no man's land, un endroit mal famé: la zone... Un homme peut y recommencer une nouvelle vie ou y connaître une fin soudaine. Tout le monde sait que celui qui ose y tenter sa chance peut gagner une véritable fortune ou trouver la mort.
+*Le Sous-Monde s'étend sous la Cité-Ruche et son organisation est au-delà des lois dictées par les Maisons et la ruche. Sa profondeur varie de quelques centaines de mètres à plus d'un kilomètre et sa surface n'est ni constante ni strictement définie. C'est un no man's land, un endroit mal famé: la zone... Un homme peut y recommencer une nouvelle vie ou y connaître une fin soudaine. Tout le monde sait que celui qui ose y tenter sa chance peut gagner une véritable fortune ou trouver la mort.*
 
-Le Sous-Monde est un lieu de luttes entre clans guerriers. Cette zone de combat est l'endroit de la ruche qui nous intéresse le plus.*
+*Le Sous-Monde est un lieu de luttes entre clans guerriers. Cette zone de combat est l'endroit de la ruche qui nous intéresse le plus.*
 
 #### STRUCTURE
 
