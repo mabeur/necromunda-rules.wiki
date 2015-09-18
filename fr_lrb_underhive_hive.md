@@ -2,7 +2,7 @@
 
 ### Les ruches de Necromunda
 
-_Les_ruches de Necromunda émergent des désolations de cendres telles d'immenses montagnes. Spire après spire, tour après tour, les ruches montent tellement au-dessus des nuages empoisonnés qu'elles percent l'atmosphère de la planète. Pour ses millions d'habitants, chaque ruche est un monde à part entière, aussi isolé des déserts de cendres et des ruches voisines que de l'espace et de ses étoiles lointaines.
+*Les_ruches* de Necromunda émergent des désolations de cendres telles d'immenses montagnes. Spire après spire, tour après tour, les ruches montent tellement au-dessus des nuages empoisonnés qu'elles percent l'atmosphère de la planète. Pour ses millions d'habitants, chaque ruche est un monde à part entière, aussi isolé des déserts de cendres et des ruches voisines que de l'espace et de ses étoiles lointaines.
 
 Personne ne connaît l'âge des ruches de Necromunda. Leur taille témoigne de plusieurs milliers d'années de croissance. Chaque couche, bâtie sur la précédente, monte toujours plus loin de la surface polluée de la planète. Les couches les plus basses et les plus vieilles se trouvent désormais loin sous la surface, enterrées sous les cendres corrosives empilées à la base de la
 ruche. Ce sont aujourd'hui des endroits lugubres et dangereux, habités seulement par des mutants engendrés par les polluants chimiques, en proie aux
