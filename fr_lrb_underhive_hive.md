@@ -1,6 +1,6 @@
-## Ruche Primus
+## RUCHE PRIMUS
 
-### Les ruches de Necromunda
+### LES RUCHES DE NECROMUNDA
 
 *Les ruches de Necromunda émergent des désolations de cendres telles d'immenses montagnes. Spire après spire, tour après tour, les ruches montent tellement au-dessus des nuages empoisonnés qu'elles percent l'atmosphère de la planète. Pour ses millions d'habitants, chaque ruche est un monde à part entière, aussi isolé des déserts de cendres et des ruches voisines que de l'espace et de ses étoiles lointaines.*
 
