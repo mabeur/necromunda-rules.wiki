@@ -372,11 +372,6 @@ La feuille de gang comprend un espace dans lequel vous inscrirez les territoires
 
 Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus intelligent de la bande. Il maintient la discipline et décide où il faut se battre, quand il faut recruter de nouveaux membres et comment dépenser le butin du gang.
 
-| Bonjour | Bonjour |
-| ------- | ------- |
-| c'est cool | C'est cool |
-
-
-
-| M | CC |
-| ---- | ----- |
+| M | CC | CT | F | E | PV | I | A | Cd |
+| ---- | ---- | ---- | ---- | ---- | ---- |---- | ---- | ---- |
+| 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
