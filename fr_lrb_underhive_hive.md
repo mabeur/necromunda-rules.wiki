@@ -456,3 +456,13 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Tueuses pour fusils | 5 |
 | Incendaires pour fusils | 5 |
 | Bolts pour fusils | 15 |
+
+#### ARMEMENT DE LA MAISON GOLIATH
+
+
+
+#### ARMEMENT DE LA MAISON ORLOCK
+#### ARMEMENT DE LA MAISON VAN SAAR
+#### ARMEMENT DE LA MAISON DELAQUE
+#### ARMEMENT DE LA MAISON CAWDOR
+#### ARMEMENT DE LA MAISON ESCHER
