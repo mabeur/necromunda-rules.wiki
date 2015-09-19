@@ -212,7 +212,7 @@ Parfois elles rampent hors de leurs trous, émergeant de l'obscurité, poussées
 
 Parfois, un chasseur ou un prospecteur de minerai rapporte la peau d'une chose vaguement animale. Certaines sont humaines, ou l'ont été, avec une peau rugueuse et pourrie, des ongles ressemblant à des griffes, des vestiges d'yeux recouverts d'une membrane blanche, ou complètement noirs et sans pupilles visibles. D'autres n'ont qu'un vague reste de forme humaine, des choses recouvertes d'écailles avec d'énormes mâchoires hérissées de dents et une longue langue rouge.
 
-Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.|
+|Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.|
 
 #### LES AUTRES PARIAS
 
