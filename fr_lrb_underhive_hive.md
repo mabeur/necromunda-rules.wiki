@@ -206,13 +206,13 @@ Pour ceux qui sont trop déformés pour vivre dans les grandes colonies, la Zone
 Les mutants n'ont pas tous une apparence grotesque. Certains paraissent normaux, mais possèdent des pouvoirs psychiques. Ils sont plus facilement acceptés dans le Sous-Monde. Certains, les guérisseurs psychiques ou les voyants, par exemple, sont même recherchés et protégés car leurs facultés sont très utiles.
 
 
-(Des profondeurs du Sous-Monde il est possible d'accéder aux ruines des Bas-Fonds, anciennes fondations de la ruche, niveaux abandonnés depuis longtemps et oubliés par les habitants. C'est le domaine de la nuit perpétuelle, où des fumées toxiques s'échappent du cloaque de vase putride qui se trouve au fond de la ruche et remplissent les trous et les cavernes en ruines. Là, dans l'obscurité rampent des choses engendrées par des millénaires passés dans un univers hostile, des créatures qui fuient même la pâle lumière du Sous-monde.
+|Des profondeurs du Sous-Monde il est possible d'accéder aux ruines des Bas-Fonds, anciennes fondations de la ruche, niveaux abandonnés depuis longtemps et oubliés par les habitants. C'est le domaine de la nuit perpétuelle, où des fumées toxiques s'échappent du cloaque de vase putride qui se trouve au fond de la ruche et remplissent les trous et les cavernes en ruines. Là, dans l'obscurité rampent des choses engendrées par des millénaires passés dans un univers hostile, des créatures qui fuient même la pâle lumière du Sous-monde.
 
 Parfois elles rampent hors de leurs trous, émergeant de l'obscurité, poussées par la faim, à la recherche de chair et de sang humain. On peut les apercevoir des tours de guet de Basseville, se déplaçant dans la vase où elles chassent les rats mutants qui infestent les dépôts d'ordures. On peut voir leurs yeux briller parmi les ruines, surveillant les caravanes d'esclaves, attendant les égarés ou les malades. Partout dans le Sous-Monde, on peut les entendre hurler et gronder pendant les heures de la nuit artificielle, toujours proches et pourtant invisibles, un son à hanter les cauchemars des hommes.
 
 Parfois, un chasseur ou un prospecteur de minerai rapporte la peau d'une chose vaguement animale. Certaines sont humaines, ou l'ont été, avec une peau rugueuse et pourrie, des ongles ressemblant à des griffes, des vestiges d'yeux recouverts d'une membrane blanche, ou complètement noirs et sans pupilles visibles. D'autres n'ont qu'un vague reste de forme humaine, des choses recouvertes d'écailles avec d'énormes mâchoires hérissées de dents et une longue langue rouge.
 
-Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.)
+Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.|
 
 #### LES AUTRES PARIAS
 
@@ -373,5 +373,5 @@ La feuille de gang comprend un espace dans lequel vous inscrirez les territoires
 Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus intelligent de la bande. Il maintient la discipline et décide où il faut se battre, quand il faut recruter de nouveaux membres et comment dépenser le butin du gang.
 
 | M | CC | CT | F | E | PV | I | A | Cd |
-| ------ | ------ | ------ | ------ | ------ | ------ |------ | ------ | ------ |
+| --- | --- | --- | --- | --- | --- |--- | --- | --- |
 | 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
