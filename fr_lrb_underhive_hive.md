@@ -443,3 +443,15 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | ---------------- | ------- |
 | à Fragmentation | 30 |
 | Antichar | 50 |
+
+| Missiles | Coût |
+| --------------- | --- |
+| à Fragmentation | 35 |
+| Antichar | 115 |
+
+| Balles | Coût |
+| ---------- | ----- |
+| Dum-dum pour pistolets automatiques | 5 |
+| Tueuses pour fusils | 5 |
+| Incendaires pour fusils | 5 |
+| Bolts pour fusils | 15 |
