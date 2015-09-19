@@ -140,11 +140,11 @@ La géographie du Sous-Monde est particulière. Au milieu des tas de ruines, on 
 
 Des tunnels et des puits relient les salles voûtées entre elles. Les tunnels sont moins résistants que les dômes, ils sont donc souvent détruits ou partiellement bloqués, même si le dôme lui-même est intact. Parfois une petite ouverture dans les débris permet à un homme de s'y glisser, mais les tunnels étroits sont dangereux et ne mènent souvent nulle part ou se terminent par un cloaque bourbeux ou un puits abrupt. La totalité du Sous-Monde est un immense labyrinthe où il est très facile de se perdre à jamais.
 
-(Les habitants du Sous-Monde ne sont pas tous nés dans les profondeurs sombres qui s'étendent sous la Ruche. Nombreux sont ceux originaires de la Cité-Ruche elle-même, ruchiers désireux de prendre un nouveau départ, de commencer une nouvelle vie loin de la dictature des patriarches des familles. Le Sous-Monde grouillant les accueille en son sein. Les dépossédés, ceux pleins d'espoirs et les désespérés sont les bienvenus sans distinction dans l'immensité de la douce pénombre.
-Il paraît impensable que ceux qui vivent dans la richesse et le pouvoir puissent envier cette vie d'égalité. Ce rêve plein d'espoirs qui balaye le passé et libère des devoirs et des responsabilités de la charge. Il s'en trouve parfois, ruchiers venant de la Pointe partant "vers le mur" comme ils disent, tournant le dos à leurs semblables et choisissant de vivre d'une manière anonyme dans le Sous-Monde.
+***Les habitants du Sous-Monde ne sont pas tous nés dans les profondeurs sombres qui s'étendent sous la Ruche. Nombreux sont ceux originaires de la Cité-Ruche elle-même, ruchiers désireux de prendre un nouveau départ, de commencer une nouvelle vie loin de la dictature des patriarches des familles. Le Sous-Monde grouillant les accueille en son sein. Les dépossédés, ceux pleins d'espoirs et les désespérés sont les bienvenus sans distinction dans l'immensité de la douce pénombre.***
 
-Helmawr, Catali, Ty, Ulanti, Greim, Ran lo et Ko'iron, issus de la plus haute noblesse de la ruche Primus, ont tous des raisons particulières de s'aventurer dans le Sous-monde. Des hommes aux accents étranges et aux noms imprononçables, ou sans nom du tout, occupant mystérieusement leurs journées, se cachant, cherchant, questionnant, goûtant à la douce saveur du danger, inconnue à ceux
-qui vivent dans la chaude splendeur d'au-delà du Mur. Qui peut dire les raisons qui amènent un homme à cuver tranquillement son Whyskar dans un recoin sombre, loin de l'agitation et des préoccupations du monde?)
+***Il paraît impensable que ceux qui vivent dans la richesse et le pouvoir puissent envier cette vie d'égalité. Ce rêve plein d'espoirs qui balaye le passé et libère des devoirs et des responsabilités de la charge. Il s'en trouve parfois, ruchiers venant de la Pointe partant "vers le mur" comme ils disent, tournant le dos à leurs semblables et choisissant de vivre d'une manière anonyme dans le Sous-Monde.***
+
+***Helmawr, Catali, Ty, Ulanti, Greim, Ran lo et Ko'iron, issus de la plus haute noblesse de la ruche Primus, ont tous des raisons particulières de s'aventurer dans le Sous-monde. Des hommes aux accents étranges et aux noms imprononçables, ou sans nom du tout, occupant mystérieusement leurs journées, se cachant, cherchant, questionnant, goûtant à la douce saveur du danger, inconnue à ceux qui vivent dans la chaude splendeur d'au-delà du Mur. Qui peut dire les raisons qui amènent un homme à cuver tranquillement son Whyskar dans un recoin sombre, loin de l'agitation et des préoccupations du monde?***
 
 #### LES COLONS
 
@@ -172,9 +172,9 @@ Les filons de minerais sont plus communs. Ils proviennent souvent d'écoulements
 
 Les prospecteurs travaillent seuls ou en groupes. Ils construisent souvent des terriers temporaires et des clôtures pour leurs gisements, et doivent souvent défendre le fruit de leur labeur contre les gangs de hors-la-loi en maraude.
 
-(Basseville est la plus profonde colonie permanente au-delà du Mur. Elle est située dans le niveau le plus bas du Sous-Monde, au pied d'une ancienne voie d'écoulement appelée l'Abysse. En réalité, elle est située au-delà des dômes et des tunnels qui composent le Sous-Monde lui-même, juste au-dessus du Cloaque, la mer de vase empoisonnée qui s'étend dans les entrailles de la Ruche.
+***Basseville est la plus profonde colonie permanente au-delà du Mur. Elle est située dans le niveau le plus bas du Sous-Monde, au pied d'une ancienne voie d'écoulement appelée l'Abysse. En réalité, elle est située au-delà des dômes et des tunnels qui composent le Sous-Monde lui-même, juste au-dessus du Cloaque, la mer de vase empoisonnée qui s'étend dans les entrailles de la Ruche.***
 
-Rares sont ceux qui descendent jusqu'à Basseville car les dômes des alentours, brisés et écrasés en une masse compacte, sont parcourus de fissures étroites infestées de choses démoniaques qui attaquent les imprudents. Mais certains y viennent, attirés par la mer de vase, pour chasser les araignées monstrueuses dont les yeux à facettes, aussi durs que du diamant, sont très prisés par les joailliers de toute la galaxie. D'autres viennent exploiter les restes de ces chasses, pour ramasser la carapace chitineuse, pour récolter et faire bouillir la graisse nourrissante des créatures ou extraire leur terrible venin. Une centaine de petites industries vivent des araignées et des autres créatures du Cloaque, comme les cataplanes, les rampe-vase et autres bêtes monstrueuses.)
+***Rares sont ceux qui descendent jusqu'à Basseville car les dômes des alentours, brisés et écrasés en une masse compacte, sont parcourus de fissures étroites infestées de choses démoniaques qui attaquent les imprudents. Mais certains y viennent, attirés par la mer de vase, pour chasser les araignées monstrueuses dont les yeux à facettes, aussi durs que du diamant, sont très prisés par les joailliers de toute la galaxie. D'autres viennent exploiter les restes de ces chasses, pour ramasser la carapace chitineuse, pour récolter et faire bouillir la graisse nourrissante des créatures ou extraire leur terrible venin. Une centaine de petites industries vivent des araignées et des autres créatures du Cloaque, comme les cataplanes, les rampe-vase et autres bêtes monstrueuses.***
 
 #### LES CHAMPIGNONS
 
@@ -206,13 +206,13 @@ Pour ceux qui sont trop déformés pour vivre dans les grandes colonies, la Zone
 Les mutants n'ont pas tous une apparence grotesque. Certains paraissent normaux, mais possèdent des pouvoirs psychiques. Ils sont plus facilement acceptés dans le Sous-Monde. Certains, les guérisseurs psychiques ou les voyants, par exemple, sont même recherchés et protégés car leurs facultés sont très utiles.
 
 
-|Des profondeurs du Sous-Monde il est possible d'accéder aux ruines des Bas-Fonds, anciennes fondations de la ruche, niveaux abandonnés depuis longtemps et oubliés par les habitants. C'est le domaine de la nuit perpétuelle, où des fumées toxiques s'échappent du cloaque de vase putride qui se trouve au fond de la ruche et remplissent les trous et les cavernes en ruines. Là, dans l'obscurité rampent des choses engendrées par des millénaires passés dans un univers hostile, des créatures qui fuient même la pâle lumière du Sous-monde.
+***Des profondeurs du Sous-Monde il est possible d'accéder aux ruines des Bas-Fonds, anciennes fondations de la ruche, niveaux abandonnés depuis longtemps et oubliés par les habitants. C'est le domaine de la nuit perpétuelle, où des fumées toxiques s'échappent du cloaque de vase putride qui se trouve au fond de la ruche et remplissent les trous et les cavernes en ruines. Là, dans l'obscurité rampent des choses engendrées par des millénaires passés dans un univers hostile, des créatures qui fuient même la pâle lumière du Sous-monde.***
 
-Parfois elles rampent hors de leurs trous, émergeant de l'obscurité, poussées par la faim, à la recherche de chair et de sang humain. On peut les apercevoir des tours de guet de Basseville, se déplaçant dans la vase où elles chassent les rats mutants qui infestent les dépôts d'ordures. On peut voir leurs yeux briller parmi les ruines, surveillant les caravanes d'esclaves, attendant les égarés ou les malades. Partout dans le Sous-Monde, on peut les entendre hurler et gronder pendant les heures de la nuit artificielle, toujours proches et pourtant invisibles, un son à hanter les cauchemars des hommes.
+***Parfois elles rampent hors de leurs trous, émergeant de l'obscurité, poussées par la faim, à la recherche de chair et de sang humain. On peut les apercevoir des tours de guet de Basseville, se déplaçant dans la vase où elles chassent les rats mutants qui infestent les dépôts d'ordures. On peut voir leurs yeux briller parmi les ruines, surveillant les caravanes d'esclaves, attendant les égarés ou les malades. Partout dans le Sous-Monde, on peut les entendre hurler et gronder pendant les heures de la nuit artificielle, toujours proches et pourtant invisibles, un son à hanter les cauchemars des hommes.***
 
-Parfois, un chasseur ou un prospecteur de minerai rapporte la peau d'une chose vaguement animale. Certaines sont humaines, ou l'ont été, avec une peau rugueuse et pourrie, des ongles ressemblant à des griffes, des vestiges d'yeux recouverts d'une membrane blanche, ou complètement noirs et sans pupilles visibles. D'autres n'ont qu'un vague reste de forme humaine, des choses recouvertes d'écailles avec d'énormes mâchoires hérissées de dents et une longue langue rouge.
+***Parfois, un chasseur ou un prospecteur de minerai rapporte la peau d'une chose vaguement animale. Certaines sont humaines, ou l'ont été, avec une peau rugueuse et pourrie, des ongles ressemblant à des griffes, des vestiges d'yeux recouverts d'une membrane blanche, ou complètement noirs et sans pupilles visibles. D'autres n'ont qu'un vague reste de forme humaine, des choses recouvertes d'écailles avec d'énormes mâchoires hérissées de dents et une longue langue rouge.***
 
-Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.|
+***Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.***
 
 #### LES AUTRES PARIAS
 
@@ -418,3 +418,28 @@ Les kids sont des jeunes inexpérimentés désireux de rejoindre un gang pour de
 | 4 | 2 | 2 | 3 | 3 | 1 | 3 | 1 | 6 |
 
 **Armement :** Les kids peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets et grenades.
+
+***ARMEZ VOS FIGURINES
+Les armes que vous choisissez pour vos combattants doivent être représentées sur les figurines. Les seules exceptions sont les poignards et les grenades, supposés être cachés dans les vêtements, et les pistolets placés dans les étuis qui peuvent représenter n'importe quel type de pistolet. Autrement, les gangers sont équipés de l'arme représentée sur leur figurine, il est donc important de décider des armes dont vous voulez équiper votre gang avant d'assembler vos figurines ou d'en acheter de nouvelles.***
+
+### ARMEMENT
+
+Chaque combattant que vous recrutez peut être équipé d'une ou plusieurs des armes accessibles à la maison à laquelle il appartient.
+
+En plus des limitations de chaque maison, les différents types de combattants ne peuvent accéder qu'à certains types d'armes. Les kids par exemple, ne peuvent posséder que des armes de corps à corps, des pistolets et des grenades.
+
+Un combattant ne peut porter qu'une arme lourde, par exemple une mitrailleuse ou un canon laser, mais pas les deux. Il n'y a pas de limite aux autres armes. La figurine est toujours considérée comme utilisant les armes qu'elle tient en mains à moins que le joueur ne précise le contraire. Les armes doivent être identifiables.
+
+Un combattant peut porter des grenades même si la figurine n'en possède apparemment pas, elles sont censées être cachées dans ses poches ou son sac. Le coût est celui de plusieurs grenades, pas d'une seule. Une fois équipé de grenades, un combattant peut en utiliser à chaque combat.
+
+**Armes réservées aux Chefs**
+Lorsque vous créez un gang, certaines armes sont réservées à son chef, comme indiqué dans la liste ci-contre. Cependant, sitôt qu'une campagne a commencé, ces armes sont accessibles à n'importe quel combattant, selon les règles des Comptoirs Commerciaux.
+
+**Grenades, Missiles & Cartouches de Fusil**
+Les grenades peuvent être transportées dans des sacs ou des poches, un combattant peut donc en porter même si la figurine n'en a apparemment pas. Une grenade peut être lancée lors de la phase de tir au lieu de faire feu avec une autre arme. Les grenades et les missiles pour les lance-grenades et les lance-missiles doivent être achetées séparément. Dans les deux cas, l'achat sert à équiper le combattant d'un type de munition qu'il utilisera toujours. C'est la même chose pour les cartouches de fusil spéciales, bien que les fusils aient des balles solides et des plombs en guise de munitions standards. Le coût des missiles et cartouches de fusil est le même pour tous
+les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir ci-dessous.
+
+| Grenades | Coût |
+| ---------------- | ------- |
+| à Fragmentation | 30 |
+| Antichar | 50 |
