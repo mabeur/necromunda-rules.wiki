@@ -192,3 +192,184 @@ Une grande partie du Sous-Monde est inexplorée ou inaccessible et, parmi les ru
 Quand un ancien secteur est redécouvert, il attire toujours des aventuriers. Les tentatives pour garder le secret échouent et rapidement, le dôme grouille de groupes aux intérêts divergents. Inévitablement, des combats se produisent dont les vainqueurs pourront choisir ce qu'ils voudront emporter.
 
 Archéotechnologie est le nom donné aux artefacts antiques. Ils se trouvent souvent dans des dômes oubliés, mais il est aussi possible de trouver de vieilles machines dans les couches inférieures des débris de la ruche. La valeur d'un objet dépend vraiment de sa nature. Les vieilles machineries rouillées ne peuvent servir qu'à la récupération et sont vendues au poids du métal. Par contre, les barres en cristal isotropique servant au stockage de l'énergie ne se détériorent pas tant qu'elles ne sont pas utilisées, et se vendent un bon prix.
+
+#### LES MUTANTS
+
+L'air, l'eau et la nourriture constamment recyclés de la ruche ont un effet évident sur les habitants. Des polluants et des toxines s'accumulent dans l'organisme et provoquent instabilités génétiques et mutations. Les effets sont encore pires dans les niveaux inférieurs où les toxines sont beaucoup plus concentrées. Les mutations sont tellement courantes que les déformations mineures sont tolérées jusqu'à un certain degré, même dans la Spire et la Cité-Ruche. Cependant, les mutants affligés de malformations trop voyantes sont éliminés, selon les lois très strictes de la ruche. Seuls ceux qui parviennent à fuir dans les niveaux inférieurs peuvent espérer échapper à la mort et commencer une nouvelle vie, se perdant au sein de la population grouillante du Sous-Monde.
+
+Les habitants du Sous-Monde sont plus tolérants envers les mutants. Tant qu'ils adoptent un profil bas et qu'ils ne sont pas trop grossièrement déformés, ils peuvent vivre en paix, même à l'intérieur d'une grande colonie. Les habitants du Sous-Monde n'ont pas l'habitude de questionner ou d'observer attentivement leurs voisins, et sont en général d'une indifférente bienveillance envers les mutants.
+
+Tout le monde n'a pas cette tolérance, la Maison Cawdor en particulier, est prompte à traquer les mutants. D'autres groupes fanatiques, comme les Rédempteurs, haïssent toutes les mutations, même les plus mineures. Ils hurlent des sermons appelant à la destruction totale de tous les déviants.
+
+Pour ceux qui sont trop déformés pour vivre dans les grandes colonies, la Zone et sa quasi absence de lois offre de nombreuses cachettes. Les êtres arborant les mutations les plus monstrueuses hantent inévitablement les abords des niveaux les plus bas: ce sont des parias même dans la Zone.
+
+Les mutants n'ont pas tous une apparence grotesque. Certains paraissent normaux, mais possèdent des pouvoirs psychiques. Ils sont plus facilement acceptés dans le Sous-Monde. Certains, les guérisseurs psychiques ou les voyants, par exemple, sont même recherchés et protégés car leurs facultés sont très utiles.
+
+
+(Des profondeurs du Sous-Monde il est possible d'accéder aux ruines des Bas-Fonds, anciennes fondations de la ruche, niveaux abandonnés depuis longtemps et oubliés par les habitants. C'est le domaine de la nuit perpétuelle, où des fumées toxiques s'échappent du cloaque de vase putride qui se trouve au fond de la ruche et remplissent les trous et les cavernes en ruines. Là, dans l'obscurité rampent des choses engendrées par des millénaires passés dans un univers hostile, des créatures qui fuient même la pâle lumière du Sous-monde.
+
+Parfois elles rampent hors de leurs trous, émergeant de l'obscurité, poussées par la faim, à la recherche de chair et de sang humain. On peut les apercevoir des tours de guet de Basseville, se déplaçant dans la vase où elles chassent les rats mutants qui infestent les dépôts d'ordures. On peut voir leurs yeux briller parmi les ruines, surveillant les caravanes d'esclaves, attendant les égarés ou les malades. Partout dans le Sous-Monde, on peut les entendre hurler et gronder pendant les heures de la nuit artificielle, toujours proches et pourtant invisibles, un son à hanter les cauchemars des hommes.
+
+Parfois, un chasseur ou un prospecteur de minerai rapporte la peau d'une chose vaguement animale. Certaines sont humaines, ou l'ont été, avec une peau rugueuse et pourrie, des ongles ressemblant à des griffes, des vestiges d'yeux recouverts d'une membrane blanche, ou complètement noirs et sans pupilles visibles. D'autres n'ont qu'un vague reste de forme humaine, des choses recouvertes d'écailles avec d'énormes mâchoires hérissées de dents et une longue langue rouge.
+
+Des centaines et des centaines de ces peaux sont accrochées aux murs de Basseville. Certaines sont rongées par la pourriture, d'autres recouvertes d'écailles vertes ou dorées. Ce sont quelques-unes des peaux de sauvages ou de hors-la-loi ramenés pour toucher les primes.)
+
+#### LES AUTRES PARIAS
+
+Le Sous-Monde est hors d'atteinte des lois des Maisons, qui n'y ont que très peu d'influence, et les grandes familles ne se préoccupent que très peu de ce qui s'y passe. Même la Maison Impériale réfléchirait à deux fois avant de tenter d'imposer sa volonté sur les niveaux anarchiques qui s'étendent à la base de la
+ruche. Le Sous-Monde offre un refuge à ceux qui tentent d'échapper à un châtiment ou à une vengeance. Criminels et dissidents peuvent sans crainte se mêler à la société. De plus grands groupes de parias peuvent y trouver un endroit sûr pour s'installer. Parmi ces groupes, on trouve des sectes fanatiques, les Rédempteurs qui haïssent les mutants, des Utopistes, des sectes cannibales, des réducteurs de têtes et un bon nombre d'autres mystiques et de fous.
+
+Parmi ceux qui se sont réfugiés dans le Sous-Monde, on trouve des membres de la famille dirigeante elle-même. Après le meurtre de Marius Helmawr, son fils Caetrus s'enfuit dans le Sous-Monde où il devint un chef hors-la-loi célèbre et un héros populaire. Son oncle, le seigneur Tibérius Helmawr, tenta pendant plusieurs années de le faire capturer ou tuer, mais il échoua toujours. Tous les espions Delaque envoyés pour retrouver Caetrus et ses proches rentrèrent bredouilles. A la mort de Tibérius, Caetrus réapparut pour revendiquer son héritage, mais il n'oublia jamais les années passées dans le Sous-Monde et récompensa généreusement tous ceux qui l'y avaient aidé.
+
+#### LES RATSKINS
+
+Les ratskins ont toujours vécu dans les ruines du Sous-Monde et ils considèrent ces lieux comme leur domaine ancestral. Ils ne savent presque rien du monde qui s'étend au-dessus d'eux et au-delà de la ruche. Ils ont vécu à part pendant tellement longtemps qu'ils ont développé un langage propre, et seuls ceux qui ont parfois à traiter avec les colonies acceptent d'apprendre quelques mots du langage commun de la ruche.
+
+Les perceptions des ratskins sont totalement adaptées aux conditions de vie dans le Sous-Monde. Leur vue est très développée et on suppose même qu'ils voient dans l'obscurité. Un ratskin peut sentir les différences de qualité de l'air et pister grâce à son odorat des hommes ou d'autres créatures. Leur ouïe est également très fine. Le moindre bruit peut les informer sur leur environnement, leur indiquant si un tunnel est vide ou si de dangereuses créatures s'y cachent.
+
+Les ratskins n'éprouvent aucun intérêt pour la Cité-Ruche et les hommes qui viennent d'en haut. Ils ne comprennent pas la quête incessante des étrangers pour quelques débris de métal ou des pierres brillantes. Ce qui les surprend le plus, c'est cette habitude étrange qu'ont les colons de manger des champignons toxiques, de tomber bêtement dans des puits, de rester sous les éboulements, et d'avoir en général des comportements insensés et même dangereux.
+
+Bien que les étrangers les étonnent et les énervent souvent, les ratskins les tolèrent, tant qu'ils les laissent en paix. Des aventuriers ratskins traitent même avec les colons et parfois leur louent leurs services en tant qu'éclaireurs ou pisteurs. Les ratskins restent cependant un peuple indépendant et fier, qui n'a besoin de personne et ne demande rien aux autres.
+
+Les ratskins sont capables de se déplacer dans le Sous-Monde comme personne. Ils connaissent tous les tunnels principaux, les moindres fissures et les chemins creusés par les infiltrations et les écoulements. Ils connaissent des chemins qui traversent le Sous-Monde que les colons ignorent totalement. Ils peuvent s'aventurer dans des dômes ignorés des hommes ordinaires. Les ratskins se déplacent dans le Sous-Monde avec une facilité déconcertante, apparaissant et disparaissant comme par magie.
+
+##### L'Esprit de la Ruche
+
+Pour les ratskins, le Sous-Monde est habité par un esprit sacré. C'est un territoire avec lequel ils sont en parfaite harmonie et qui est, à leurs yeux, de toute beauté. Les ratskins vénèrent la Ruche comme un dieu redoutable, généreux dans sa bonté et sans merci dans sa vengeance. A leurs yeux, les autres habitants provoquent souvent la colère de la Ruche en déclenchant accidentellement des éboulements et en creusant maladroitement des tunnels. Parfois les colons vont trop loin, profanant des lieux sacrés et polluant les points d'eau.
+
+##### Les Habitations des Ratskins
+
+Les ratskins vivent en petites communautés, cachés des colons et des explorateurs. Ils cultivent des champignons, qui leur fournissent de la nourriture et un matériau rougeâtre pour les constructions, et ils chassent les hordes de rats qui infestent la ruche. Ils évitent généralement ces étrangers inconscients dont le comportement irrite très souvent l'Esprit de la Ruche. La plupart des colons succombent rapidement aux prédateurs, champignons toxiques, éboulements et autres dangers, qui sont la manifestation de la colère de l'Esprit de la Ruche qui s'abat sur ceux qui ne le respectent pas.
+
+##### Les Ratskins et les Habitants de la Ruche
+
+Quelques ratskins louent leurs services en tant que guides ou pisteurs et certains deviennent semi-civilisés au contact des habitants de la ruche. Ils peuvent être trouvés et embauchés dans les grandes colonies comme Dust Falls, Glory Hole ou la Passe de Cul-de-Sac. Rares sont les expéditions qui oseraient se risquer dans les étendues inexplorées sans l'aide d'un pisteur ratskin.
+
+Malheureusement, quelques ratskins, contaminés par les vices des ruchiers, sombrent dans la toxicomanie, le jeu et la clochardisation. Ils traînent dans les colonies jusqu'à ce que les habitants perdent patience et les jettent dehors. Les bandes de ratskins renégats, avec leur solide réputation de sauvagerie, sont un fléau pour les colons comme pour leurs semblables.
+
+### GANGS
+
+Le Sous-Monde est un endroit dangereux où les gens forment des gangs pour explorer, voyager, combattre et survivre. Ceux qui rejoignent un gang sont tout simplement appelés gangers. Les traditions et les identités des Maisons sont si fortes que même les gangs du Sous-Monde se composent uniquement de membres d'une même Maison. Le sens du devoir d'un nécromundien est tout entier basé sur la loyauté envers sa Maison, et ses descendants établis dans le Sous-Monde revendiquent leur appartenance à cette Maison.
+
+Les gangers sont généralement originaires du Sous-Monde. Ils descendent de colons parfois établis dans le Sous-Monde depuis plusieurs générations. La loyauté de ces natifs du Sous-Monde envers la Maison de leurs ancêtres est alimentée par les idées romantiques qu'ils ont de la vie dans la Cité-Ruche, lieu où ils ne sont jamais allés et qu'ils ne peuvent qu'imaginer.
+
+D'autres viennent directement de la Cité-Ruche. Jeunes kids ou ruchiers déçus, ils sont nombreux à rejoindre des gangs ou à en former de nouveaux, et ils trouvent toujours des habitants du Sous-Monde prêts à leur donner une chance. En plus de ses membres permanents, un gang peut louer les services de mercenaires, de mutants psy ou de pisteurs ratskins.
+
+**Le Chef de Gang**
+Le chef de gang est généralement un combattant aguerri qui connaît bien la Zone locale et les dangers du Sous-Monde. Parfois un exilé venu de la Cité-Ruche mettra sur pied son propre gang, mais seuls les kids les plus inexpérimentés ou les gangers les plus pauvres se joindront à lui. Un gang recrute souvent de nouveaux membres. Les chefs rencontrant le plus de succès sont très respectés et la compétition pour entrer dans leurs gangs est féroce. Les gangers les plus expérimentés et les plus talentueux peuvent toujours trouver de nouveaux compagnons si leur chef est tué ou capturé. De tels combattants peuvent alors demander un prix élevé en échange de leurs services.
+
+Le rêve d'un chef de gang, et de tout ganger, est de devenir riche et d'aller habiter au sommet des spires, dans la Pointe. Certains partent vers la Cité-Ruche où leurs richesses leur permettent de vivre dans le luxe pendant des années. La plupart font des rêves de liberté dans la Pointe, loin de la multitude de la Cité-Ruche et du joug des patriarches familiaux. Seuls les plus riches parviennent à s'installer dans la Pointe où l'argent leur donne un pouvoir que les habitants de la Cité-Ruche auraient du mal à imaginer.
+
+#### DANS LES COLONIES
+
+L'endroit où tout commence est une des colonies situées dans les secteurs les plus bas du Sous-Monde. Des endroits comme la Passe du Cul-de-Sac et Dust Falls sont pleins de gangers qui passent leur temps dans les tavernes, les comptoirs commerciaux et les ateliers. Ils attendent des nouvelles d'ouvertures de nouveaux tunnels, des rumeurs sur des filons de minerai, des informations qui pourraient les mener à la fortune. Toute nouvelle est rapidement connue de tout le monde, propagée plus rapidement qu'une traînée de poudre. Les colonies se vident subitement quand les gangs rivaux se précipitent pour obtenir leur part du gâteau.
+
+Il est très facile de trouver des petits boulots dans une colonie. Les marchands louent les services de gangers pour acheminer des biens ou pour les escorter pendant leurs déplacements à travers le Sous-Monde. Les commerçants des villes sont toujours prêts à payer pour des renseignements ou des services. Les colons du coin louent souvent des bras pour acheminer des stocks d'algues ou du bétail jusqu'à leur colonie. Faute de mieux, une journée à fouiller dans les désolations permet toujours de ramasser quelques morceaux de métal qui seront vendus à un artisan quelconque. Obtenir un boulot est souvent une affaire de contacts, et ce sont ces contacts qui permettent au gang de vivre jour après jour. Plus vous connaissez de monde, plus on fait appel à vous, et plus il vous est facile d'augmenter l'effectif de votre gang et votre stock d'armes.
+
+#### LE COMBAT POUR LA FORTUNE
+
+Dans la Zone, toute rencontre entre gangs rivaux risque fort de se terminer en fusillade. Un gang qui ne bat pas ses rivaux se retrouve rapidement repoussé vers les terres les plus pauvres ou obligé de se contenter de ce qui est laissé par les autres. Seuls les plus forts obtiennent le respect des habitants du Sous-Monde, des marchands locaux et des gangs rivaux. Le respect mutuel n'empêche pas les gangs rivaux de se tirer dessus, mais donne le droit à certains d'exploiter une zone particulière ou de traverser le territoire des autres, en fonction des arrangements entre chefs.
+
+Des bagarres se déclenchent à la moindre occasion. Les rencontres fortuites ne sont pas rares, surtout quand des gangs rivaux partagent un territoire ou des tunnels. Parfois un gang attaquera délibérément une petite colonie ou un point d'eau que ses rivaux utilisent. Beaucoup de gangers sont issus de familles vivant dans des terriers situés dans les désolations. Les gangs sont très attentionnés envers les habitants qui leur fournissent de la nourriture, de l'eau et des nouvelles, car la survie d'un gang dépend de ce type de contacts.
+
+La découverte de tunnels ou de dômes attire les gangs comme des papillons dans la lumière. Plus les ressources sont riches, plus les gangs seront déterminés et plus sanglants seront les combats. Les découvertes d'archéo-technologie, de pierres précieuses, de gemmes de carnotite, de spores à perles et de toutes choses de valeur se soldent toujours par une bataille féroce au milieu des ruines. Même si un gang parvient à remplir ses sacs de pierres précieuses, il n'a aucune garantie de ne pas tomber dans une embuscade sur le trajet du retour. Les plus riches découvertes sont souvent partagées sur place et enterrées loin des yeux des gangs rivaux.
+
+#### MERCENAIRES
+
+Peu de gangs comptent plus d'une vingtaine de membres et la plupart en ont moins d'une douzaine. Certains de ces membres sont des gangers, des combattants expérimentés qui savent comment survivre dans la Zone, d'autres sont des kids, toujours prêts à prouver leur valeur à leurs compagnons plus âgés. Les gangers peuvent être recrutés dans toutes les grandes colonies, le prix à payer dépendra du niveau du combattant.
+
+Si un chef de gang le désire, il peut faire appel aux services de spécialistes ou même à ceux de pistoleros notoires qui se louent au plus offrant. Ces individus solitaires n'ont souvent aucun serment d'allégeance envers une quelconque Maison. Ils sont à part, souvent issus de castes inférieures ou d'une origine obscure. Ils sont prêts à se battre pour n'importe qui.
+
+Un chef de gang louera parfois les services d'un pisteur ratskin, surtout s'il veut explorer des secteurs des Bas-Fonds inconnus et dangereux. Les ratskins peuvent guider un gang à travers des fissures et des tunnels que les gangers ne découvriraient jamais. Leurs sens sont extrêmement développés, ils peuvent trouver leur chemin grâce à leur odorat et à leur ouïe, ce que personne d'autre ne peut faire.
+
+Les renégats et les solitaires sont plus difficiles à trouver. Ce sont des personnages célèbres et mystérieux, certains ont un passé presque légendaire. Il est difficile de comprendre pourquoi certains d'entre eux restent dans le Sous-Monde. La plupart ont largement les moyens de retourner dans la Cité-Ruche ou même plus haut, il faut croire qu'autre chose les pousse à rester dans la Zone. Plusieurs des solitaires les plus célèbres sont des mutants et d'autres sont à peine humains. Dans l'ensemble, il est préférable de ne pas trop se préoccuper des origines et des motivations de ceux qui comptent parmi les plus redoutables guerriers de ce monde violent.
+
+#### GANGS HORS-LA-LOI
+
+Même dans le Sous-Monde, la plupart des gangers suivent un code de déontologie. Disons plutôt que la plupart des gangers veulent donner l'impression de suivre ce code. Ce qu'ils font quand personne ne les regarde est une autre affaire. Ceux qui ne respectent pas le code peuvent être mis hors-la-loi par un tribunal de marchands. Les hors-la-loi ne sont pas les bienvenus dans les colonies, les marchands ne traitent pas avec eux, du moins pas ouvertement, et les autres gangs peuvent réclamer des récompenses pour leur capture.
+
+##### Le Code du Sous-Monde
+
+A l'intérieur des colonies, un ganger qui tue un colon peut être mis hors-la-loi ainsi que son gang. Les batailles rangées à l'intérieur des colonies ne sont pas
+tolérées par les marchands qui emploient des mercenaires appelés vigiles pour maintenir l'ordre. De même, le vol, la fraude ou l'agression à l'intérieur d'une colonie peuvent provoquer la mise hors-la-loi ou le lynchage du coupable. Les petites colonies et les terriers isolés sont aussi régis par ce code, bien qu'ils soient plus vulnérables aux délits que les communautés importantes. Le plus souvent, les hors-la-loi ne laissent derrière eux aucun témoin qui pourrait lever vers eux un doigt accusateur.
+
+Un gang qui attaque un marchand, sa propriété ou ses employés sera aussi condamné. Si un marchand est tué, les autres offriront une récompense pour la capture ou la mort du gang responsable. Tout ganger trouvé en possession de biens volés à un marchand peut être exécuté sur le champ et son gang mis hors-
+la-loi. Même dans le Sous-Monde, les marchands jouissent d'un statut spécial et peuvent se déplacer librement n'importe où. La subsistance de nombreux habitants du Sous-Monde dépend directement du commerce et le meurtre ou le vol d'un marchand est l'une des plus graves violations du code.
+
+##### Captifs et Rançons
+
+Loin des colonies, les gangs luttent constamment entre eux, se tirant dessus et se massacrant sans arrêt. Inévitablement, des gangers blessés tombent parfois entre les mains d'ennemis qui les abattraient sans hésiter en combat. Il est cependant généralement admis que tuer de sang froid un prisonnier est inacceptable. A la place, les captifs sont rendus à leur gang contre une rançon ou, si le gang ne peut pas payer, vendus à un marchand d'esclaves. Peu de gangers se risqueraient à tuer un prisonnier car tous savent qu'ils peuvent être capturés un jour.
+
+##### Récompenses et Primes de la Guilde
+
+Les gangs hors-la-loi ont beaucoup de mal à survivre car ils ne peuvent plus entrer dans les colonies pour leurs affaires. Leurs têtes mises à prix, ils peuvent être pourchassés et tués. Leur situation peut même les forcer à voler des colons ou des marchands pour survivre. Bien sûr, ils peuvent toujours avoir quelques amis fidèles ou quelques relations bien placées, mais leur vie n'est pas facile et encore moins lucrative.
+
+Un gang peut faire lever sa mise hors-la-loi en payant une amende pour les vols et les crimes qu'il a commis. Cependant, s'il a tué un marchand, il ne sera plus jamais en sécurité nulle part. Les marchands n'acceptent pas que le sang d'un des leurs soit versé et ils sont prêts à toutes les extrémités pour assouvir
+leur vengeance.
+
+### CREATION D'UN GANG
+
+*Avant de pouvoir commencer à jouer à Necromunda, vous devez recruter un gang. Un gang peut être choisi parmi les six maisons décrites précédemment. Vous pouvez commencer avec une boîte de gang vendue pas Games Workshop, simplement en créant une feuille de gang basée sur les combattants et les armes portées par les figurines. Vous pouvez également créer le gang de votre choix et acheter ensuite les figurines nécessaires.*
+
+#### CHOISIR UN GANG
+
+Un gang peut comprendre un nombre quelconque de membres à partir de trois. Pour commencer votre gang, consultez la liste de recrutement des gangs figurant à la fin de ce chapitre. La liste donne le coût du recrutement et de l'équipement des différents combattants. Vous disposez d'un total de 1000 crédits que vous pouvez dépenser pour recruter votre gang.
+
+Un gang est toujours constitué de combattants issus des Maisons rivales de la Cité-Ruche: Orlock, Goliath, Van Saar, Escher, Cawdor et Delaque. Vous pouvez
+choisir une d'entre elles pour votre gang.
+
+#### LES COMBATTANTS
+
+Il existe quatre types de combattants: chef, ganger, balaise et kid.
+
+##### Le Chef de Gang
+
+Votre gang doit être commandé par un chef. Cette figurine représente le joueur lui-même. Un gang ne peut avoir qu'un seul chef.
+
+##### Gangers
+
+Les combattants ordinaires des gangs sont appelés gangers. Ils peuvent être recrutés dans les bars et les comptoirs commerciaux du Sous-Monde. Ce sont des guerriers expérimentés, compétents et fiables, qui constituent l'ossature de la plupart des gangs.
+
+##### Balaises
+
+Les combattants armés d'une arme spéciale ou possédant un équipement technique complexe sont appelés balaises. Ils sont plus grands et plus costauds que les gangers ordinaires à cause du poids de l'équipement qu'ils portent. Les balaises sont aussi des techniciens, habitués à réparer ou à fabriquer des choses. Ceci est nécessaire car leurs armes, plus complexes que celles des autres combattants, doivent être toujours gardées en bon état de fonctionnement.
+
+##### Kids
+
+Les kids sont des combattants jeunes et inexpérimentés. Les colonies sont pleines de ces gamins à la recherche d'une chance de rejoindre un gang et de participer enfin à de vraies actions. Les kids sont souvent les petits frères ou cousins des gangers, qui leur apprennent l'art du combat. Ce sont de piètres tireurs et ils sont les premiers à tourner les talons en cas de coup dur.
+
+#### LA FEUILLE DE GANG
+
+Vous aurez besoin de noter tous les détails concernant votre gang sur une feuille de gang. Vous en trouverez un exemplaire vierge ci-contre. Nous vous suggérons d'en faire autant de copies que vous aurez besoin.
+
+Une fois que vous avez choisi votre gang, prenez une feuille de gang et inscrivez dans les cases correspondantes tous les détails concernant chaque combattant. Il est préférable de concevoir d'abord votre gang sur une feuille de brouillon car vous devrez probablement modifier l'attribution des armes pour vous rapprocher le plus possible des 1000 points autorisés. S'il vous reste quelques crédits après la constitution de votre gang, inscrivez-les dans la case "Magot". Vous trouverez dans les pages qui suivent un exemple de feuille de gang pour les Orlock de Grimm Ironhead. Vous pouvez commencer avec ce gang ou concevoir le vôtre.
+
+La feuille de gang est un enregistrement précis de l'état de votre gang et il est utile de la garder près de vous en cours de partie. Vous pourrez avoir besoin d'y noter certains détails pendant le jeu, tels que les explosions d'armes, des blessures légères, etc.
+
+Vous devez donner un nom à votre gang et à chacun de vos combattants. Vous pouvez inventer n'importe lesquels, mais vous trouverez tout au long de ce livre de nombreux exemples de noms nécromundiens.
+
+#### LISTE DES TERRITOIRES
+
+La feuille de gang comprend un espace dans lequel vous inscrirez les territoires de votre gang. Quand vous jouez une campagne, chaque gang possède un certain nombre de territoires symbolisant ses différents contacts commerciaux, les propriétés des membres du gang et les secteurs auxquels ils ont régulièrement accès. Au cours des combats successifs, vous pourrez acquérir d'autres territoires ou en perdre au profit de vos adversaires. Les territoires génèrent des revenus que vous pourrez dépenser ensuite pour engager des combattants ou acheter d'autres armes, comme expliqué plus loin.
+
+### RECRUTEMENT
+
+*La liste qui suit est utilisée pour recruter et équiper votre gang. Vous disposez de 1000 crédits avec lesquels vous devez engager au moins trois hommes, chef compris. Tout crédit non dépensé est caché dans le repaire du gang et pourra être utilisé plus tard pour acheter quelque chose de plus cher.*
+
+#### CHOISIR UN GANG
+
+*Vous disposez de 1000 crédits pour recruter et équiper votre gang en respectant les restrictions suivantes.*
+
+- 3 Combattants Minimum : Un gang est composé d'un minimum de 3 membres.
+- Chef : Votre gang doit avoir un chef et un seul.
+- Gangers:Vous pouvez avoir autant de gangers que vous pouvez en recruter.
+- Balaises : Un gang peut comprendre jusqu'à 2 balaises, pas plus.
+- Kids : La moitié maximum de votre gang peut être composée de kids.
+- Poignards : Tous les combattants possèdent un poignard même si la figurine semble ne pas en avoir.
+
+##### CHEF DE GANG
+
+**Coût de recrutement** : 120 crédits
+
+Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus intelligent de la bande. Il maintient la discipline et décide où il faut se battre, quand il faut recruter de nouveaux membres et comment dépenser le butin du gang.
+
