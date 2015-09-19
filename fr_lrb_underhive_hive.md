@@ -375,3 +375,46 @@ Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus 
 | M | CC | CT | F | E | PV | I | A | Cd |
 | --- | --- | --- | --- | --- | --- |--- | --- | --- |
 | 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
+
+**Armement :** Le chef de gang peut être équipé d'armes choisies dans les listes armes de corps à corps, pistolets, armes de base, grenades et armes spéciales.
+
+**Règles Spéciales**
+Contrairement aux autres membres du gang, le chef est efficace même s'il est seul. Il est considéré comme ayant toujours un ami à 2ps, que ce soit réellement le cas ou non. Cela signifie donc qu'il peut toujours effectuer un test pour éviter d'être bloqué.
+
+Tout combattant dans un rayon de 6ps autour de son chef peut utiliser le Cd du chef pour tous ses tests de Commandement. Ceci s'applique tant que le chef lui-même n'est pas démoralisé ou au tapis.
+
+##### GANGERS
+
+**Coût de recrutement** : 50 crédits
+
+Les gangers constituent l'ossature d'un gang. Ce sont des combattants expérimentés et fiables.
+
+| M | CC | CT | F | E | PV | I | A | Cd |
+| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 |
+
+**Armement :** Les gangers peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets, grenades et armes de base.
+
+##### BALAISES
+
+**Coût de recrutement :** 60 crédits
+
+Les balaises ont une stature imposante qui leur permet de porter un armement lourd. Ils sont aussi très compétents techniquement, ce qui est une bonne chose car leur armement nécessite une maintenance quotidienne pour fonctionner correctement.
+
+| M | CC | CT | F | E | PV | I | A | Cd |
+| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 |
+
+**Armement :** Les balaises peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets, armes spéciales, grenades et armes lourdes.
+
+##### KIDS
+
+**Coût de recrutement :** 25 crédits
+
+Les kids sont des jeunes inexpérimentés désireux de rejoindre un gang pour devenir des combattants. Ces piètres guerriers progresseront avec le temps pour devenir de précieux gangers.
+
+| M | CC | CT | F | E | PV | I | A | Cd |
+| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| 4 | 2 | 2 | 3 | 3 | 1 | 3 | 1 | 6 |
+
+**Armement :** Les kids peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets et grenades.
