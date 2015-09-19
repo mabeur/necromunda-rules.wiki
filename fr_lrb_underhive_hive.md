@@ -193,10 +193,6 @@ Quand un ancien secteur est redécouvert, il attire toujours des aventuriers. Le
 
 Archéotechnologie est le nom donné aux artefacts antiques. Ils se trouvent souvent dans des dômes oubliés, mais il est aussi possible de trouver de vieilles machines dans les couches inférieures des débris de la ruche. La valeur d'un objet dépend vraiment de sa nature. Les vieilles machineries rouillées ne peuvent servir qu'à la récupération et sont vendues au poids du métal. Par contre, les barres en cristal isotropique servant au stockage de l'énergie ne se détériorent pas tant qu'elles ne sont pas utilisées, et se vendent un bon prix.
 
-| Bonjour |
-| ------- |
-| ok |
-
 | M | CC | CT | F | E | PV | I | A | Cd |
 | - | -- | -- | - | - | -- | - | - | -- |
 | 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
