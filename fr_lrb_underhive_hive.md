@@ -374,4 +374,4 @@ Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus 
 
 | M | CC | CT | F | E | PV | I | A | Cd |
 | --- | --- | --- | --- | --- | --- |--- | --- | --- |
-| 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
+| 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 |  8 |
