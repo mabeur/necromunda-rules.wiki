@@ -420,6 +420,7 @@ Les kids sont des jeunes inexpérimentés désireux de rejoindre un gang pour de
 **Armement :** Les kids peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets et grenades.
 
 ***ARMEZ VOS FIGURINES***
+
 ***Les armes que vous choisissez pour vos combattants doivent être représentées sur les figurines. Les seules exceptions sont les poignards et les grenades, supposés être cachés dans les vêtements, et les pistolets placés dans les étuis qui peuvent représenter n'importe quel type de pistolet. Autrement, les gangers sont équipés de l'arme représentée sur leur figurine, il est donc important de décider des armes dont vous voulez équiper votre gang avant d'assembler vos figurines ou d'en acheter de nouvelles.***
 
 ### ARMEMENT
