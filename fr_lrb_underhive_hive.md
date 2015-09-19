@@ -440,7 +440,7 @@ Les grenades peuvent être transportées dans des sacs ou des poches, un combatt
 les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir ci-dessous.
 
 | Grenades | Coût |
-| ---------------- | ------- |
+| ---------------- | --- |
 | à Fragmentation | 30 |
 | Antichar | 50 |
 
@@ -450,7 +450,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Antichar | 115 |
 
 | Balles | Coût |
-| ---------- | ----- |
+| ---------- | --- |
 | Dum-dum pour pistolets automatiques | 5 |
 | Tueuses pour fusils | 5 |
 | Incendaires pour fusils | 5 |
