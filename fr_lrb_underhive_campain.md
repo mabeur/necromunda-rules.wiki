@@ -54,7 +54,7 @@ En plus des guerriers mis hors de combat durant la bataille, les guerriers qui s
 
 Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés et consultez le tableau des Blessures Graves. Le premier dé représente les dizaines et le second les unités. Ainsi un jet de 1 puis de 5 donne 15, un jet de 3 puis de 6 donne 36, etc. Ce type de dé est appelé D66.
 
-| Résultat des dés | Conséquences |
+| Résultat | Conséquences |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 11-16 | **MORT** - Le guerrier est tué et son corps est abandonné aux rats mutants du Sous-monde. Tout l'équipement et les armes portés par le guerrier sont perdus. |
 | 21 | **BLESSURES MULTIPLES** - Le guerrier n'est pas mort mais a subi plusieurs blessures. Lancez 1D6 fois sur ce tableau. Relancez tout résultat "Mort" ou "Récupération Totale". |
@@ -62,6 +62,7 @@ Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés
 | 23 | **BLESSURE A LA JAMBE** - Le guerrier est touché à une jambe. Il récupère mais ne peut plus se déplacer rapidement. La caractéristique de Mouvement du guerrier est réduite de 1. Déterminez aléatoirement quelle jambe a été touchée. |
 | 24 | **BLESSURE AU BRAS** - Le guerrier est touché au bras. Il récupère mais sa force est désormais réduite. La caractéristique de Force du guerrier est réduite de 1 quand il utilise ce bras. Déterminez aléatoirement quel bras a été touché. N'oubliez pas que certaines armes utilisent la Force du guerrier, une épée par exemple. |
 | 25 | **BLESSURE A LA TETE** - Une blessure grave à la tête laisse le guerrier un peu dérangé. Au début de chaque partie, lancez 1D6 pour déterminer comment il est affecté. De 1 à 3, le guerrier a l'esprit confus et est affecté par les règles de Stupidité. De 4 à 6, le guerrier est enragé et incontrôlable il est affecté par les règles de Frénésie. |
+
 | 26 | **BORGNE** - Le guerrier survit mais perd l'usage d'un oeil. Déterminez aléatoirement lequel. Un personnage
 borgnea sa Capacité de Tir réduite de 1. Si le guerrier perd par la suite l'usage de son second oeil, il doit
 quitter le gang. |
