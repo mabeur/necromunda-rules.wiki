@@ -62,10 +62,12 @@ Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés
 | 23 | **BLESSURE A LA JAMBE** - Le guerrier est touché à une jambe. Il récupère mais ne peut plus se déplacer rapidement. La caractéristique de Mouvement du guerrier est réduite de 1. Déterminez aléatoirement quelle jambe a été touchée. |
 | 24 | **BLESSURE AU BRAS** - Le guerrier est touché au bras. Il récupère mais sa force est désormais réduite. La caractéristique de Force du guerrier est réduite de 1 quand il utilise ce bras. Déterminez aléatoirement quel bras a été touché. N'oubliez pas que certaines armes utilisent la Force du guerrier, une épée par exemple. |
 | 25 | **BLESSURE A LA TETE** - Une blessure grave à la tête laisse le guerrier un peu dérangé. Au début de chaque partie, lancez 1D6 pour déterminer comment il est affecté. De 1 à 3, le guerrier a l'esprit confus et est affecté par les règles de Stupidité. De 4 à 6, le guerrier est enragé et incontrôlable il est affecté par les règles de Frénésie. |
-| 26 | **BORGNE** - Le guerrier survit mais perd l'usage d'un oeil. Déterminez aléatoirement lequel. Un personnage
-borgnea sa Capacité de Tir réduite de 1. Si le guerrier perd par la suite l'usage de son second oeil, il doit
-quitter le gang. |
 
+| Résultat | Conséquences |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 26 | **BORGNE** - Le guerrier survit mais perd l'usage d'un oeil. Déterminez aléatoirement lequel. Un personnage
+borgne a sa Capacité de Tir réduite de 1. Si le guerrier perd par la suite l'usage de son second oeil, il doit
+quitter le gang. |
 | 31 | **PARTIELLEMENT SOURD** - Le guerrier survit mais ses blessures l'ont rendu partiellement sourd. Un personnage ne subit pas de pénalité s'il est partiellement sourd, mais s'il l'est une seconde fois, son Commandement est réduit de 1. |
 | 32 | **CHOC** - Le guerrier survit mais reste très nerveux et agité suite au traumatisme qu'il a subi. Sa caractéristique d'Initiative est réduite de 1. |
 | 33 | **BLESSURE A LA MAIN** - Une blessure à la main occasionne la perte d'1D3 doigts. Déterminez aléatoirement la main touchée. La Capacité de Combat du guerrier est réduite de 1. Si un guerrier perd les cinq doigts d'une main, il ne peut plus l'utiliser, ne peut rien porter avec et ne peut plus utiliser d'armes nécessitant deux mains. |
