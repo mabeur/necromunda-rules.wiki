@@ -86,7 +86,7 @@ Lorsque les guerriers sont recrutés, ils ont déjà une certaine expérience, q
 rejoignent le gang. Le tableau ci-dessous montre l'expérience avec laquelle les différents types de guerriers commencent. Notez les points d'expérience des nouveaux guerriers sur votre feuille de gang.
 
 | Type de Combattant | Points d'Expérience Initiaux |
-| ------------------ | |------------------------------ |
+| ------------------ | ------------------------------ |
 | Kid | 0 |
 | Ganger | 20 + 1D6 |
 | Balaise | 60 + 1D6 |
