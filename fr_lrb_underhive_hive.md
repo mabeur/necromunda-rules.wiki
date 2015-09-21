@@ -459,7 +459,39 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 
 #### ARMEMENT DE LA MAISON GOLIATH
 
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+| Massue, Matraque ou Hache | 10 |
 
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Laser | 15 |
+| Pistolet automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-Flammes | ---- |
+| Lance-Grenades | ---- |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Autocanon | 300 |
+| Mitrailleuse | 120 |
+| Bolter Lourd | 180 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Epée Tronçonneuse | 25 |
+| Fuseur | 95 |
+| Pistolet Bolter | 20 |
 
 #### ARMEMENT DE LA MAISON ORLOCK
 #### ARMEMENT DE LA MAISON VAN SAAR
