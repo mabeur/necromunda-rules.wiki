@@ -468,7 +468,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | -------- | ---- |
 | Pistolet Mitrailleur | 15 |
 | Pistolet Laser | 15 |
-| Pistolet automatique | 10 |
+| Pistolet Automatique | 10 |
 
 | Armes de base | Coût |
 | ------------ | ---- |
@@ -478,8 +478,8 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 
 | Armes spéciales | Coût |
 | --------------- | ---- |
-| Lance-Flammes | ---- |
-| Lance-Grenades | ---- |
+| Lance-flammes | 40 |
+| Lance-grenades | 130 |
 
 | Armes Lourdes | Coût |
 | ------------- | ---- |
@@ -494,7 +494,178 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Pistolet Bolter | 20 |
 
 #### ARMEMENT DE LA MAISON ORLOCK
+
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+| Chaîne ou fléau | 10 |
+
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Laser | 15 |
+| Pistolet Automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-flammes | 40 |
+| Lance-grenades | 130 |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Lance-missiles | 185 |
+| Mitrailleuse | 120 |
+| Bolter Lourd | 180 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Epée Tronçonneuse | 25 |
+| Fuseur | 95 |
+| Bolter | 35 |
+
 #### ARMEMENT DE LA MAISON VAN SAAR
+
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+| Massue, Matraque ou Hache | 10 |
+
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Bolter | 20 |
+| Pistolet Laser | 15 |
+| Pistolet Automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-flammes | 40 |
+| Lance-plasma | 70 |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Mitrailleuse | 120 |
+| Lance-plasma Lourd | 285 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Epée Tronçonneuse | 25 |
+| Fuseur | 95 |
+| Pistolet à Plasma | 25 |
+
 #### ARMEMENT DE LA MAISON DELAQUE
+
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+| Massue, Matraque ou Hache | 10 |
+
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Laser | 15 |
+| Pistolet Automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-flammes | 40 |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Mitrailleuse | 120 |
+| Canon Laser | 400 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Pistolet Bolter | 20 |
+| Bolter | 35 |
+| Epée Tronçonneuse | 25 |
+| Fuseur | 95 |
+
 #### ARMEMENT DE LA MAISON CAWDOR
+
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Laser | 15 |
+| Pistolet Automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Bolter | 35 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-flammes | 40 |
+| Lance-grenades | 130 |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Mitrailleuse | 120 |
+| Bolter Lourd | 180 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Epée Tronçonneuse | 25 |
+| Pistolet Bolter | 20 |
+
 #### ARMEMENT DE LA MAISON ESCHER
+
+| Armes de corps à corps | Coût |
+| ----------------------- | ------- |
+| Poignard | Gratuit |
+| Epée | 10 |
+| Massue, Matraque, ou Hache | 10 |
+
+| Pistolets | Coût |
+| -------- | ---- |
+| Pistolet Mitrailleur | 15 |
+| Pistolet Laser | 15 |
+| Pistolet Automatique | 10 |
+
+| Armes de base | Coût |
+| ------------ | ---- |
+| Fusil d'Assaut | 20 |
+| Fusil Laser | 25 |
+| Fusil | 20 |
+
+| Armes spéciales | Coût |
+| --------------- | ---- |
+| Lance-flammes | 40 |
+
+| Armes Lourdes | Coût |
+| ------------- | ---- |
+| Mitrailleuse | 120 |
+| Lance-plasma Lourd | 285 |
+
+| Réservé au Chef | Coût |
+| --------------- | ---- |
+| Pistolet Bolter | 20 |
+| Bolter | 35 |
+| Epée Tronçonneuse | 25 |
+| Pistolet à Plasma | 25 |
