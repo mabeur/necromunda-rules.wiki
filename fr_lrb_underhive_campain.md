@@ -55,7 +55,7 @@ En plus des guerriers mis hors de combat durant la bataille, les guerriers qui s
 Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés et consultez le tableau des Blessures Graves. Le premier dé représente les dizaines et le second les unités. Ainsi un jet de 1 puis de 5 donne 15, un jet de 3 puis de 6 donne 36, etc. Ce type de dé est appelé D66.
 
 | Résultat des dés | Conséquences |
-| ---------------- | -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 11-16 | **MORT** - Le guerrier est tué et son corps est abandonné aux rats mutants du Sous-monde. Tout l'équipement et les armes portés par le guerrier sont perdus. |
 | 21 | **BLESSURES MULTIPLES** - Le guerrier n'est pas mort mais a subi plusieurs blessures. Lancez 1D6 fois sur ce tableau. Relancez tout résultat "Mort" ou "Récupération Totale". |
 | 22 | **BLESSURE AU TORSE** - Le guerrier a été sévèrement touché au torse. Il récupère mais est affaibli par la blessure et sa caractéristique d'Endurance est réduite de 1. |
