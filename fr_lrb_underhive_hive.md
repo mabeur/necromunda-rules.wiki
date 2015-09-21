@@ -457,6 +457,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Incendaires pour fusils | 5 |
 | Bolts pour fusils | 15 |
 
+
 #### ARMEMENT DE LA MAISON GOLIATH
 
 | Armes de corps à corps | Coût |
@@ -492,6 +493,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Epée Tronçonneuse | 25 |
 | Fuseur | 95 |
 | Pistolet Bolter | 20 |
+
 
 #### ARMEMENT DE LA MAISON ORLOCK
 
@@ -529,6 +531,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Fuseur | 95 |
 | Bolter | 35 |
 
+
 #### ARMEMENT DE LA MAISON VAN SAAR
 
 | Armes de corps à corps | Coût |
@@ -565,6 +568,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Fuseur | 95 |
 | Pistolet à Plasma | 25 |
 
+
 #### ARMEMENT DE LA MAISON DELAQUE
 
 | Armes de corps à corps | Coût |
@@ -600,6 +604,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | Epée Tronçonneuse | 25 |
 | Fuseur | 95 |
 
+
 #### ARMEMENT DE LA MAISON CAWDOR
 
 | Armes de corps à corps | Coût |
@@ -633,6 +638,7 @@ les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir c
 | --------------- | ---- |
 | Epée Tronçonneuse | 25 |
 | Pistolet Bolter | 20 |
+
 
 #### ARMEMENT DE LA MAISON ESCHER
 
