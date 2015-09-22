@@ -240,7 +240,7 @@ Gangers | - | X | X | - | X | - | -
 Balaises | - | X | - | X | X | - | X
 Chef de Gang | X | X | X | - | X | X | X
 
-VAN SAAR| Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+VAN SAAR| Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | - | - | - | X | - | X
 Gangers | - | X | - | - | X | - | X
@@ -250,7 +250,7 @@ Chef de Gang | X | X | X | - | X | X | X
 ###### COMPETENCE D'AGILITE
 
 Résultat | Conséquence
-:--------: | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+:--------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 1 | **Agilité Féline** - Une figurine avec cette compétence divise par deux la hauteur de chute au moment de calculer la Force des touches résultant d'une chute, arrondie à l'entier inférieur.
 2 | **Esquive** - Une figurine avec cette compétence bénéficie d'une sauvegarde de 6+ au tir et au corps à corps. Cette sauvegarde est non modifiable, c'est-à-dire non affectée par le modificateur d'une arme. Elle est effectuée
 séparément et en plus des sauvegardes d'armures. Si une figurine réussit à esquiver une attaque effectuée par une arme à gabarit ou à aire d'effet, vous pouvez la déplacez jusqu'à 2ps. Si ce déplacement lui permet de sortir du gabarit, le combattant évite le tir. Autrement, il est susceptible d'être touché, même s'il a réussi son jet d'esquive.
