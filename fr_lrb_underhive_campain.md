@@ -205,9 +205,175 @@ De même, l'âge et l'expérience d'un combattant sont des paramètres important
 
 Pour utiliser le tableau ci-dessous, comparez le type de combattant avec chaque compétence, si l'intersection des deux est marquée d'un "X" alors vous pouvez effectuer un jet sur le tableau correspondant. Une intersection vide indique que vous ne pouvez pas effectuer de jet sur le tableau correspondant, à moins que vous n'ayez obtenu un 2 ou un 12 sur le Tableau de Progression.
 
-**CAWDOR** | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+CAWDOR | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | X | X | - | - | - | -
 Gangers | X | X | X | - | - | - | -
 Balaises | - | - | X | X | X | - | X
 Chef de Gang | X | X | X | X | X | - | X
+
+ESCHER | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+Kids | X | X | - | - | - | - | -
+Gangers | X | X | - | - | - | X | -
+Balaises | X | - | - | X | X | - | X
+Chef de Gang | X | X | X | - | X | X | X
+
+DELAQUE | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+Kids | - | - | - | - | X | X | -
+Gangers | X | - | - | - | X | X | -
+Balaises | - | - | - | X | X | X | X
+Chef de Gang | X | X | X | - | X | X | X
+
+GOLIATHS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+Kids | - | - | X | X | - | - | -
+Gangers | - | X | X | X | - | - | -
+Balaises | - | X | - | X | X | - | X
+Chef de Gang | - | X | X | X | X | X | X
+
+ORLOCKS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+Kids | - | - | X | - | X | - | -
+Gangers | - | X | X | - | X | - | -
+Balaises | - | X | - | X | X | - | X
+Chef de Gang | X | X | X | - | X | X | X
+
+VAN SAAR| Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+Kids | - | - | - | - | X | - | X
+Gangers | - | X | - | - | X | - | X
+Balaises | - | X | - | X | X | - | X
+Chef de Gang | X | X | X | - | X | X | X
+
+###### COMPETENCE D'AGILITE
+
+Résultat | Conséquence
+:--------: | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+1 | **Agilité Féline** - Une figurine avec cette compétence divise par deux la hauteur de chute au moment de calculer la Force des touches résultant d'une chute, arrondie à l'entier inférieur.
+2 | **Esquive** - Une figurine avec cette compétence bénéficie d'une sauvegarde de 6+ au tir et au corps à corps. Cette sauvegarde est non modifiable, c'est-à-dire non affectée par le modificateur d'une arme. Elle est effectuée
+séparément et en plus des sauvegardes d'armures. Si une figurine réussit à esquiver une attaque effectuée par une arme à gabarit ou à aire d'effet, vous pouvez la déplacez jusqu'à 2ps. Si ce déplacement lui permet de sortir du gabarit, le combattant évite le tir. Autrement, il est susceptible d'être touché, même s'il a réussi son jet d'esquive.
+3 | **Saut en Arrière** - Au début d'une phase de corps à corps, la figurine peut tenter de se désengager d'un combat en sautant en arrière. Lancez 1D6. Si le résultat est inférieur à son Initiative, elle peut immédiatement se reculer de 2ps, échappant à son adversaire. Si le résultat est égal ou supérieur à son Initiative, elle doit rester sur place et combattre normalement.
+4 | **Bond** - La figurine peut bondir d'1D6ps, ajoutant cette distance à son déplacement. Elle peut se déplacer et bondir, courir et bondir ou charger et bondir, mais ne peut bondir qu'une seule fois par tour. Un bond peut permettre à la figurine de passer sans aucune pénalité par dessus tout obstacle dont la hauteur ne dépasse pas celle d'un homme, y compris les figurines adverses. De plus, la figurine peut bondir hors d'un corps à corps à la fin de n'importe quelle phase de corps à corps sans subir les conséquences habituelles. Le bond peut permettre de franchir un trou, mais le joueur doit annoncer le bond avant d'effectuer le jet pour déterminer sa longueur. Si la figurine ne parvient pas à bondir assez loin, elle tombe.
+5 | **Réflexes Foudroyants** - Une figurine qui possède cette compétence peut doubler sa valeur d'Initiative quand elle dégaine son arme lors d'un tir d'engagement. Voyez le scénario Premier Sangpour plus de détails.
+6 | **Sprint** - La figurine peut tripler son déplacement quand elle court ou charge, au lieu de le doubler.
+
+###### COMPETENCES DE COMBAT
+
+1 Maître Combattant
+Si votre figurine est attaquée par plusieurs adversaires
+au corps à corps, elle peut tirer avantage du nombre
+de ses attaquants. Pour chaque adversaire au-delà du
+premier, ajoutez +1 à sa Capacité de Combat.
+2 Désarmer
+Votre figurine peut utiliser cette compétence contre
+un adversaire au corps à corps, au début de la phase
+de corps à corps. Lancez 1D6. Sur un résultat de 4+,
+l'adversaire perd automatiquement une arme de votre
+choix. Cette arme est détruite et ne pourra donc plus
+jamais être utilisée, elle doit être effacée de la feuille
+de gang. Une figurine est censée avoir toujours un
+poignard, quelles que soient les circonstances
+3 Feinte
+Votre figurine peut convertir toute parade qu'elle est
+autorisée à faire en attaque supplémentaire. L'attaque
+remplace la parade. Votre figurine peut choisir de
+feindre ou parer chaque fois qu'elle attaque (vous
+pouvez parer une fois et feindre la fois suivante).
+4 Parade
+Une figurine possédant cette compétence peut effectuer
+une parade lors d'un combat au corps à corps même si
+elle ne possède pas d'arme qui permette normalement
+de le faire. La figurine utilise le plat de sa main ou le côté
+de son arme. Si la figurine possède une arme qui permet
+normalement de parer, elle peut obliger son adversaire
+à relancer jusqu'à deux dés d'attaque, au lieu d'un seul. 
+5 Contre-attaque
+Si une figurine possède une épée, elle est normalement
+capable de parer (forcer son adversaire à relancer son
+meilleur dé d'attaque). Cependant, une parade est
+annulée si l'adversaire possède lui aussi une épée ou s'il
+possède la compétence Paradedécrite plus haut. Si un
+combattant possède la compétence Contre-Attaque et
+que sa parade est annulée pour une raison quelconque,
+il peut alors effectuer une attaque supplémentaire.
+6 Saut de Côté
+La figurine possède la faculté inhabituelle de sauter
+de côté et d'esquiver un coup au corps à corps. Si une
+figurine est touchée au corps à corps, lancez 1D6. Sur
+un résultat de 4+, la figurine saute de côté et, évitant
+le coup, s'en sort indemne. 
+NECROMUNDA
+97COMPÃ‰TENCES DE DISCRÃ‰TION
+1 Embuscade
+La figurine peut se mettre en alerte et se cacher dans le
+même tour. Normalement, un combattant qui se met en
+alerte ne rien faire d'autre pendant son tour. Toutefois,
+s'il possède cette compétence, il peut faire les deux.
+2 Plongeon
+La figurine peut courir et se cacher dans le même tour.
+Normalement, un combattant qui court ne peut pas se
+cacher dans le même tour. Toutefois, s'il possède cette
+compétence, il peut faire les deux.
+3  Roi de l'Ã‰vasion
+Cette figurine ne peut pas être capturée après une
+bataille. Si vous obtenez le résultat Capturé sur le
+Tableau des Blessures Graves, alors la figurine s'échappe
+indemne avec tout son équipement.
+4 Zigzag
+La figurine se déplace en faisant des zigzags qui la
+rendent très difficile à toucher. Tout ennemi lui tirant
+dessus à courte portée subit un malus pour toucher
+de -2, alors qu'un tir à longue portée ne subit qu'un
+malus de -1. Ceci ne s'applique que si la figurine est à
+découvert, pas si elle est à couvert.
+5 Infiltration
+Une figurine avec cette compétence est toujours
+placée sur le champ de bataille après le camp adverse
+et n'importe où pourvu qu'elle soit hors de vue de
+l'adversaire. Si les deux joueurs possèdent des
+figurines avec cette compétence, ils lancent tous les
+deux 1D6, le résultat le plus bas se place en premier.
+6 Dissimulation
+Toute sentinelle tentant de localiser cette figurine doit
+réduire de moitié sa distance normale de localisation.
+Les règles pour les guetteurs et la localisation sont
+couvertes dans les scénarios.
+COMPÃ‰TENCES DE MUSCLE
+1 Bulldozer
+La figurine ajoute +2 à son RC pendant le tour où elle
+charge, au lieu de +1.
+2 Gros Bras
+Cette compétence peut uniquement être prise par un
+balaise. Le balaise peut se déplacer et tirer avec une
+arme qui normalement ne le permet pas. Cependant
+si la figurine se déplace et tire dans le même tour, elle
+subit un malus de -1 pour toucher. 
+3 Coup Fatal
+Une figurine qui possède cette compétence bénéficie
+d'un bonus de Force de +1 au corps à corps. La Force
+d'un combattant est utilisée pour calculer l'efficacité
+des armes de corps à corps, ce bonus s'applique donc
+à toutes les armes de ce type.
+4 Coup d'Boule
+Si la figurine inflige 2 touches ou plus lors d'un combat
+au corps à corps, elle peut alors décider d'échanger
+toutes les touches contre une seule bénéficiant d'un
+bonus de Force. Ce bonus est de +1 pour chaque
+touche cumulée, vous pouvez donc échanger 2touches
+de Force 4 contre une seule de Force5, ou 3touches de
+Force4 contre une seule de Force6, etc. 
+5 Projection
+Si vous gagnez un round de combat, au lieu de blesser
+votre adversaire, vous pouvez le projeter d'1D6ps dans
+la direction de votre choix. Il subit une touche de F
+égale à la moitié de la distance parcourue. S'il heurte un
+objet solide avant d'atteindre la distance prévue, il
+s'arrête là. S'il heurte une autre figurine, les deux
+subissent une touche de F égale à la moitié du résultat.
+Notez que vous pouvez le jeter du haut d'un bâtiment!
+6 Dur à Cuire
+Si une figurine possédant cette compétence subit des
+touches au corps à corps, elle peut réduire la Force de
+chacune de 1.
