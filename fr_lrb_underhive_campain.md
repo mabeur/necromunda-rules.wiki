@@ -57,7 +57,7 @@ Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés
 #### TABLEAU DES BLESSURES GRAVES [D66]
 
 | Résultat | Conséquences |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| :----------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 11-16 | **MORT** - Le guerrier est tué et son corps est abandonné aux rats mutants du Sous-monde. Tout l'équipement et les armes portés par le guerrier sont perdus. |
 | 21 | **BLESSURES MULTIPLES** - Le guerrier n'est pas mort mais a subi plusieurs blessures. Lancez 1D6 fois sur ce tableau. Relancez tout résultat "Mort" ou "Récupération Totale". |
 | 22 | **BLESSURE AU TORSE** - Le guerrier a été sévèrement touché au torse. Il récupère mais est affaibli par la blessure et sa caractéristique d'Endurance est réduite de 1. |
@@ -107,7 +107,7 @@ Le chapitre Scénarios inclut tous les détails des points d'expérience qui peu
 Quand un gang combat un gang ennemi ayant une meilleure Valeur, ses guerriers gagnent des points d'expérience supplémentaires. Plus l'ennemi est fort, plus les challengers gagnent de points. Le nombre de points d'expérience supplémentaires que chaque guerrier survivant gagne pour une victoire et pour une défaite est indiqué ci-dessous.
 
 | Différence entre les Valeurs des Gangs | Bonus d'Expérience Victoire/Défaite |
-| -------------------------------------- | ----------------------------------- |
+| :--------------------------------------: | :-----------------------------------: |
 | 1-49 | +1/+0 |
 | 50-99 | +2/+1 |
 | 100-149 | +3/+2 |
@@ -132,7 +132,7 @@ Quand un kid dépasse 20 points d'expérience il devient un ganger. Vous pouvez 
 ##### TABLEAU D'EXPERIENCE
 
 | Points d'Expérience | Titre | Notes |
-| ------------------- | --------------- | ------------------------------------------------------------------ |
+| :-------------------: | :---------------: | ------------------------------------------------------------------ |
 | 0-5 | Bleu |  |
 | 6-10 | Kid |  |
 | 11-15 | Kid |  |
@@ -160,7 +160,7 @@ Quand un kid dépasse 20 points d'expérience il devient un ganger. Vous pouvez 
 Faites les jets de progression autorisés après la bataille, afin que les deux joueurs puissent observer le résultat. Lancez 2D6 dans le tableau suivant.
 
 | 2D6 | Résultat |
-| ----- | ------------------------------------------------------------------------------------------------|
+| :-----: | ------------------------------------------------------------------------------------------------|
 | 2 | Nouvelle Compétence : Choisissez n'importe quel tableau de compétences et générez aléatoirement une compétence. |
 | 3-4 | Nouvelle Compétence : Choisissez un des tableaux de compétences disponibles pour votre gang et générez aléatoirement une compétence. |
 | 5 | Augmentation de Caractéristique : Lancez 1D6 : 1-3 = +1F ; 4-6 = +1A |
