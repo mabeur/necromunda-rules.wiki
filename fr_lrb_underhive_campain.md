@@ -206,3 +206,4 @@ De même, l'âge et l'expérience d'un combattant sont des paramètres important
 Pour utiliser le tableau ci-dessous, comparez le type de combattant avec chaque compétence, si l'intersection des deux est marquée d'un "X" alors vous pouvez effectuer un jet sur le tableau correspondant. Une intersection vide indique que vous ne pouvez pas effectuer de jet sur le tableau correspondant, à moins que vous n'ayez obtenu un 2 ou un 12 sur le Tableau de Progression.
 
 Bonjour | Bonjour
+------- | -------
