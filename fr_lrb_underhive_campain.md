@@ -190,7 +190,7 @@ Un jet de Progression de 5-9 augmente une caractéristique. Par exemple, un jet 
 Cependant, les caractéristiques ne peuvent pas dépasser les limites indiquées sur le profil ci-dessous. Si une des deux caractéristiques indiquées par le jet a déjà atteint son niveau maximum, vous devez prendre l'autre. Si les deux ont déjà atteint leur niveau maximum, vous pouvez choisir d'augmenter n'importe quelle autre caractéristique autorisée de +1 à la place.
 
 |  | M | CC | CT | F | E | PV | I | A | Cd |
-| -------------- | --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| :--------------: | :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | Valeur Maximum | 4 | 2 | 2 | 3 | 3 | 1 | 3 | 1 | 6 |
 
 Notez les augmentations de caractéristiques pour chaque guerrier sur la feuille de gang.
