@@ -205,35 +205,35 @@ De même, l'âge et l'expérience d'un combattant sont des paramètres important
 
 Pour utiliser le tableau ci-dessous, comparez le type de combattant avec chaque compétence, si l'intersection des deux est marquée d'un "X" alors vous pouvez effectuer un jet sur le tableau correspondant. Une intersection vide indique que vous ne pouvez pas effectuer de jet sur le tableau correspondant, à moins que vous n'ayez obtenu un 2 ou un 12 sur le Tableau de Progression.
 
-CAWDOR | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+CAWDOR | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | X | X | - | - | - | -
 Gangers | X | X | X | - | - | - | -
 Balaises | - | - | X | X | X | - | X
 Chef de Gang | X | X | X | X | X | - | X
 
-ESCHER | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+ESCHER | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | X | X | - | - | - | - | -
 Gangers | X | X | - | - | - | X | -
 Balaises | X | - | - | X | X | - | X
 Chef de Gang | X | X | X | - | X | X | X
 
-DELAQUE | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+DELAQUE | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | - | - | - | X | X | -
 Gangers | X | - | - | - | X | X | -
 Balaises | - | - | - | X | X | X | X
 Chef de Gang | X | X | X | - | X | X | X
 
-GOLIATHS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+GOLIATHS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | - | X | X | - | - | -
 Gangers | - | X | X | X | - | - | -
 Balaises | - | X | - | X | X | - | X
 Chef de Gang | - | X | X | X | X | X | X
 
-ORLOCKS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Techno
+ORLOCKS | Agilité | Combat | Férocité | Muscle | Tir | Discrétion | Tech
 ------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
 Kids | - | - | X | - | X | - | -
 Gangers | - | X | X | - | X | - | -
@@ -252,8 +252,7 @@ Chef de Gang | X | X | X | - | X | X | X
 Résultat | Conséquence
 :--------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 1 | **Agilité Féline** - Une figurine avec cette compétence divise par deux la hauteur de chute au moment de calculer la Force des touches résultant d'une chute, arrondie à l'entier inférieur.
-2 | **Esquive** - Une figurine avec cette compétence bénéficie d'une sauvegarde de 6+ au tir et au corps à corps. Cette sauvegarde est non modifiable, c'est-à-dire non affectée par le modificateur d'une arme. Elle est effectuée
-séparément et en plus des sauvegardes d'armures. Si une figurine réussit à esquiver une attaque effectuée par une arme à gabarit ou à aire d'effet, vous pouvez la déplacez jusqu'à 2ps. Si ce déplacement lui permet de sortir du gabarit, le combattant évite le tir. Autrement, il est susceptible d'être touché, même s'il a réussi son jet d'esquive.
+2 | **Esquive** - Une figurine avec cette compétence bénéficie d'une sauvegarde de 6+ au tir et au corps à corps. Cette sauvegarde est non modifiable, c'est-à-dire non affectée par le modificateur d'une arme. Elle est effectuée séparément et en plus des sauvegardes d'armures. Si une figurine réussit à esquiver une attaque effectuée par une arme à gabarit ou à aire d'effet, vous pouvez la déplacez jusqu'à 2ps. Si ce déplacement lui permet de sortir du gabarit, le combattant évite le tir. Autrement, il est susceptible d'être touché, même s'il a réussi son jet d'esquive.
 3 | **Saut en Arrière** - Au début d'une phase de corps à corps, la figurine peut tenter de se désengager d'un combat en sautant en arrière. Lancez 1D6. Si le résultat est inférieur à son Initiative, elle peut immédiatement se reculer de 2ps, échappant à son adversaire. Si le résultat est égal ou supérieur à son Initiative, elle doit rester sur place et combattre normalement.
 4 | **Bond** - La figurine peut bondir d'1D6ps, ajoutant cette distance à son déplacement. Elle peut se déplacer et bondir, courir et bondir ou charger et bondir, mais ne peut bondir qu'une seule fois par tour. Un bond peut permettre à la figurine de passer sans aucune pénalité par dessus tout obstacle dont la hauteur ne dépasse pas celle d'un homme, y compris les figurines adverses. De plus, la figurine peut bondir hors d'un corps à corps à la fin de n'importe quelle phase de corps à corps sans subir les conséquences habituelles. Le bond peut permettre de franchir un trou, mais le joueur doit annoncer le bond avant d'effectuer le jet pour déterminer sa longueur. Si la figurine ne parvient pas à bondir assez loin, elle tombe.
 5 | **Réflexes Foudroyants** - Une figurine qui possède cette compétence peut doubler sa valeur d'Initiative quand elle dégaine son arme lors d'un tir d'engagement. Voyez le scénario Premier Sangpour plus de détails.
