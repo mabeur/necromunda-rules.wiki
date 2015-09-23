@@ -1,4 +1,4 @@
-## CAMPAGNES - BATAILLES DANS LE SOUS-MONDE
+## CAMPAGNES
 
 ### CAMPAGNES DE NECROMUNDA
 
@@ -921,3 +921,33 @@ Un pisteur ratskin possède les objets suivants :
 ***Mais ce ne fut pas cette nouvelle qui choqua Glory Hole. Helmawr n'était pas mort dans son lit comme on aurait pu s'y attendre. Il n'était pas non plus tombé à cause du poison ou de la sorcellerie, bien que ces causes de mort soient assez fréquentes dans la famille impériale. Un assassin était parvenu à franchir les pièges et les champs énergétiques, les portes d'adamantium et leurs serrures psychiques jusqu'au sanctuaire du Seigneur. Helmawr s'était battu comme un démon. Ce n'est qu'après une lutte féroce qu'il était tombé, ses mains puissantes accrochées à la gorge de son meurtrier, dans une mortelle étreinte mutuelle.***
 
 ***C'est ainsi, dit-on, que l'on retrouva Marius Helmawr et Dogbit Karg.***
+
+## BATAILLES DANS LE SOUS-MONDE
+
+***Les bavardages sont le souffle vital du Sous-monde. Les marchands propagent les nouvelles de découvertes, de nouveaux tunnels et de nouvelles veines de minerai dans toute la Zone. Dans les bars de Dust Falls, de Deux Tunnels et d'une douzaine d'autres endroits, les dernières découvertes et rumeurs dominent les conversations.***
+
+***Quand les nouvelles sont rares, les bavardages ressassent d'anciennes histoires. Dans le Sous-Monde, la réputation d'un homme ne dure que tant qu'il y a des gens pour raconter son histoire et d'autres pour l'écouter. Les vieilles histoires, les vraiment vieilles, font partie de la légende du Sous-monde. Racontées d'innombrables fois, il est difficile d'y faire la part de la fable et celle de la réalité.***
+
+***L'une d'entre elles concerne une famille de colons Delaque, appelée Valois, qui vivait dans les Désolations Blanches près de Glory Hole. Ils étaient trois, un homme de grande taille avec un fils adulte et une fille de quinze ou seize ans. Ils creusèrent un terrier dans la poussière meuble de la ruche, construisirent une pompe à eau à côté et dégagèrent un puits qui bientôt grouilla d'une gelée d'algues vertes.***
+
+***On n'entendit pas parler des Valois pendant quelques mois, jusqu'au jour où un kid solitaire en provenance des Désolations Blanches arriva exténué à Glory Hole. Il était blessé de partout et avait perdu beaucoup de sang. La soif le faisait délirer et on ne pouvait rien comprendre à ses divagations. Les seuls mots qu'il prononçait étaient "le diable Valois... Le diable Valois", qu'il répétait sans arrêt comme pour se préserver contre quelque chose de démoniaque.***
+
+***Pendant plusieurs jours, le kid resta fiévreux, appelant parfois des compagnons imaginaires ou délirant à propos d'ennemis illusoires. Une fois, ses hurlements furent particulièrement terrifiants, et les mots résonnèrent dans les rues "le diable Valois... Valois."***
+
+***Des passants entendirent les hurlements et certains reconnurent le nom de la famille de colons. Un homme sembla
+particulièrement affecté par ces cris. Il avait la peau pâle et le crâne chauve des Delaque. L'homme s'agenouilla près du kid, silhouette blême enveloppée de noir, et murmura des mots que personne ne put entendre. Le kid se calma aussitôt et tomba bientôt dans un profond sommeil.***
+
+***L'apparition mystérieuse du kid fit que les gens commencèrent à se demander ce que devenaient les colons appelés Valois. De façon surprenante, personne n'avait eu de nouvelles depuis leur départ. Ils n'étaient pas revenus à Glory Hole et aucun marchand ne les avait croisés. Un marchand appelé Azzlo annonça qu'il emmenait un convoi d'esclaves dans les Désolations le lendemain et offrit de passer par le terrier des Valois si quelqu'un se proposait de l'accompagner. Bien sûr, Azzlo ne cherchait qu'à obtenir une protection peu onéreuse car il n'avait aucune intention d'aller seul chez les Valois.***
+
+***Le lendemain à l'aube, Glory Hole était en effervescence. Le kid s'était brutalement réveillé, s'était redressé
+bizarrement dans son lit et avait poussé un dernier cri avant de mourir inexplicablement. L'étranger qui lui avait
+parlé la veille ne fut retrouvé nulle part. Les gardes de la porte indiquèrent qu'un Delaque était passé la veille au soir. Il était accompagné d'un bossu que personne n'avait jamais vu auparavant et de la femme Hotis, une ratskin, celle qui s'asseyait dans le Terrier d'Hagen et disait la bonne aventure pour quelques crédits.***
+
+***Une députation de marchands conduisit une demi-douzaine de gangs jusqu'au terrier des Valois. Les Désolations
+étaient tranquilles et les cendres blanches elles-mêmes semblaient étrangement calmes. L'entrée du terrier était fermée à clé de l'intérieur, c'était une porte solide, conçue pour résister aux féroces tempêtes de cendres et aux renégats prédateurs. Les gangers entrèrent en utilisant une mine thermique. Un des chefs, un Goliath appelé Brak, descendit l'échelle sommaire et pénétra dans le terrier.***
+
+***Le conduit était éclairé, et il y avait dans l'habitation tous les signes habituels d'occupation. Un repas de gelée attendait sur la gazinière. Des vêtements et des bottes étaient rangés dans l'entrée. Rien ne sortait de l'ordinaire dans le terrier, à l'exception d'une pièce, remplie d'armes et de munitions, avec des bouteilles d'eau, des ceintures, des anneaux, des bracelets et un bric-à-brac divers. Ici et là, parmi cette pile brillante, on pouvait reconnaître une arme ou un objet familier, appartenant à quelque ganger connu de Glory Hole.***
+
+***Des Valois eux-mêmes, l'expédition ne trouva rien. Il n'y avait pas le moindre signe de combat ni d'indications sur ce qui avait pu leur arriver. Mais à l'extérieur du terrier, sur une colline à côté des pales grinçantes de la pompe à eau, il y avait trois tombes fraîchement creusées dans les cendres blanches. Celui qui avait creusé les tombes n'avait pas laissé de nom mais y avait accroché des bouts de tissu blanc portant l'image d'un serpent transpercé par une épée.***
+
+***Le terrier des Valois fut abandonné, les affaires laissées en place. Personne ne voulait toucher quoi que ce soit dans cet endroit, pas même le marchand Azzlo. Il s'agenouilla à côté du puits contenant la gelée et passa instinctivement son doigt dans la matière verte. Au moins ceci pourrait-il rapporter quelque chose! Il passa la langue sur l'épaisse gelée luisante. Il cracha et grimaça. Elle avait le goût du sang.***
