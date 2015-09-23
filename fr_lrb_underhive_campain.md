@@ -123,7 +123,7 @@ Quand un gang combat un gang ennemi ayant une meilleure Valeur, ses guerriers ga
 
 Au  fur et à mesure qu'ils gagnent des points d'expérience, les guerriers peuvent effectuer des jets de progression. Le tableau suivant montre le nombre de points d'expérience qu'un guerrier doit gagner avant de pouvoir effectuer un jet. Le jet doit être effectué immédiatement après la partie où la progression est obtenue, pendant que les deux joueurs sont présents pour observer le résultat.
 
-Par exemple, un ganger a 25 points d'expérience. Durant sa première bataille, il gagne 9 points d'expérience. Cela amène son total à 34, lui permet d'atteindre le niveau d'expérience suivant et l'autorise à effectuer un jet de progression. Un autre jet sera possible quand son expérience atteindra 41, puis 51, puis 61, etc. Le montant d'expérience nécessaire pour effectuer un jet de progression augmente alors que le guerrier devient plus puissant.
+*Par exemple, un ganger a 25 points d'expérience. Durant sa première bataille, il gagne 9 points d'expérience. Cela amène son total à 34, lui permet d'atteindre le niveau d'expérience suivant et l'autorise à effectuer un jet de progression. Un autre jet sera possible quand son expérience atteindra 41, puis 51, puis 61, etc. Le montant d'expérience nécessaire pour effectuer un jet de progression augmente alors que le guerrier devient plus puissant.*
 
 ##### KIDS
 
