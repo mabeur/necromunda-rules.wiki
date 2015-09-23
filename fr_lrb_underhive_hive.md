@@ -2,6 +2,10 @@
 
 ### LES RUCHES DE NECROMUNDA
 
+***La mort rôdait dans le labyrinthe de tunnels de Basseville. Les colons vivaient dans l'attente de la découverte du prochain meurtre. Des terriers entiers avaient vu leurs habitants massacrés, marchands ou chef de gangs respectés. personne n'avait été épargné. L'assassin courait encore. La seule piste était ces petites cartes de visite laissées sur chacun des corps. Les cartes représentaitent une tête de mort qui ricanait et faisait un clin d'oeil quand on la touchait.***
+
+*** Au fur et à mesure que la mort frappait, la tension montait dans la colonie. Les voisins se retournaient contre les voisins, et une atmosphère de suspicion se répandait. Des kids ajoutaient encore à la confusion en parcourant les tunnels vides, pénétrant par effraction dans les terriers pour voler ou tout simplement pour éviter de se retrouver dans l'obscurité. Les marchands doublèrent les salaires des gardes, mais il y eut peu de volontaires pour arpenter les rues en pleine nuit.***
+
 *Les ruches de Necromunda émergent des désolations de cendres telles d'immenses montagnes. Spire après spire, tour après tour, les ruches montent tellement au-dessus des nuages empoisonnés qu'elles percent l'atmosphère de la planète. Pour ses millions d'habitants, chaque ruche est un monde à part entière, aussi isolé des déserts de cendres et des ruches voisines que de l'espace et de ses étoiles lointaines.*
 
 Personne ne connaît l'âge des ruches de Necromunda. Leur taille témoigne de plusieurs milliers d'années de croissance. Chaque couche, bâtie sur la précédente, monte toujours plus loin de la surface polluée de la planète. Les couches les plus basses et les plus vieilles se trouvent désormais loin sous la surface, enterrées sous les cendres corrosives empilées à la base de la ruche. Ce sont aujourd'hui des endroits lugubres et dangereux, habités seulement par des mutants engendrés par les polluants chimiques, en proie aux maladies et la folie.
