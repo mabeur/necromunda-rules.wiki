@@ -277,8 +277,7 @@ Résultat | Conséquence
 2 | **Plongeon** - La figurine peut courir et se cacher dans le même tour. Normalement, un combattant qui court ne peut pas se cacher dans le même tour. Toutefois, s'il possède cette compétence, il peut faire les deux.
 3 |  **Roi de l'évasion** - Cette figurine ne peut pas être capturée après une bataille. Si vous obtenez le résultat Capturé sur le Tableau des Blessures Graves, alors la figurine s'échappe indemne avec tout son équipement.
 4 | **Zigzag** - La figurine se déplace en faisant des zigzags qui la rendent très difficile à toucher. Tout ennemi lui tirant dessus à courte portée subit un malus pour toucher de -2, alors qu'un tir à longue portée ne subit qu'un malus de -1. Ceci ne s'applique que si la figurine est à découvert, pas si elle est à couvert.
-5 | **Infiltration** - Une figurine avec cette compétence est toujours placée sur le champ de bataille après le camp adverse et n'importe où pourvu qu'elle soit hors de vue de l'adversaire. Si les deux joueurs possèdent des
-figurines avec cette compétence, ils lancent tous les deux 1D6, le résultat le plus bas se place en premier.
+5 | **Infiltration** - Une figurine avec cette compétence est toujours placée sur le champ de bataille après le camp adverse et n'importe où pourvu qu'elle soit hors de vue de l'adversaire. Si les deux joueurs possèdent des figurines avec cette compétence, ils lancent tous les deux 1D6, le résultat le plus bas se place en premier.
 6 | **Dissimulation** - Toute sentinelle tentant de localiser cette figurine doit réduire de moitié sa distance normale de localisation. Les règles pour les guetteurs et la localisation sont couvertes dans les scénarios.
 
 ###### COMPETENCES DE MUSCLE
@@ -288,8 +287,7 @@ Résultat | Conséquence
 1 | **Bulldozer** - La figurine ajoute +2 à son RC pendant le tour où elle charge, au lieu de +1.
 2 | **Gros Bras** - Cette compétence peut uniquement être prise par un balaise. Le balaise peut se déplacer et tirer avec une arme qui normalement ne le permet pas. Cependant si la figurine se déplace et tire dans le même tour, elle subit un malus de -1 pour toucher.
 3 | **Coup Fatal** - Une figurine qui possède cette compétence bénéficie d'un bonus de Force de +1 au corps à corps. La Force d'un combattant est utilisée pour calculer l'efficacité des armes de corps à corps, ce bonus s'applique donc à toutes les armes de ce type.
-4 | **Coup d'Boule** - Si la figurine inflige 2 touches ou plus lors d'un combat au corps à corps, elle peut alors décider d'échanger toutes les touches contre une seule bénéficiant d'un bonus de Force. Ce bonus est de +1 pour chaque touche cumulée, vous pouvez donc échanger 2touches de Force 4 contre une seule de Force5, ou 3touches de
-Force4 contre une seule de Force6, etc. 
+4 | **Coup d'Boule** - Si la figurine inflige 2 touches ou plus lors d'un combat au corps à corps, elle peut alors décider d'échanger toutes les touches contre une seule bénéficiant d'un bonus de Force. Ce bonus est de +1 pour chaque touche cumulée, vous pouvez donc échanger 2 touches de Force 4 contre une seule de Force 5, ou 3 touches de Force 4 contre une seule de Force 6, etc. 
 5 | **Projection** - Si vous gagnez un round de combat, au lieu de blesser votre adversaire, vous pouvez le projeter d'1D6ps dans la direction de votre choix. Il subit une touche de F égale à la moitié de la distance parcourue. S'il heurte un objet solide avant d'atteindre la distance prévue, il s'arrête là. S'il heurte une autre figurine, les deux subissent une touche de F égale à la moitié du résultat. Notez que vous pouvez le jeter du haut d'un bâtiment !
 6 | **Dur à Cuire** - Si une figurine possédant cette compétence subit des touches au corps à corps, elle peut réduire la Force de chacune de 1.
 
@@ -302,8 +300,7 @@ Résultat | Conséquence
 3 | **Volonté de Fer** - Seul le chef de gang peut posséder cette compétence. Elle vous permet de relancer un test de déroute tant que votre chef n'est pas au tapis ou hors de combat.
 4 | **Réputation de Tueur** - Les ennemis tremblent lorsque la figurine les charge à cause de sa terrible réputation. Elle provoque la peur.
 5 | **Nerfs d'Acier** - La figurine peut relancer un test raté pour éviter d'être bloquée. 
-6 | **Vrai Brave** - Un résultat de 1 ou 2 sur le Tableau des Dommages donne une blessure légère. Un résultat de 3 à 5 provoque la mise au tapis, et un résultat de 6 provoque la mise hors de combat. De même, quand vous effectuez
-un jet sur le Tableau des Blessures Spéciales (pistolet à aiguilles par exemple), ajoutez 1 au résultat le plus bas du tableau (1-2 devient 1-3 par exemple).
+6 | **Vrai Brave** - Un résultat de 1 ou 2 sur le Tableau des Dommages donne une blessure légère. Un résultat de 3 à 5 provoque la mise au tapis, et un résultat de 6 provoque la mise hors de combat. De même, quand vous effectuez un jet sur le Tableau des Blessures Spéciales (pistolet à aiguilles par exemple), ajoutez 1 au résultat le plus bas du tableau (1-2 devient 1-3 par exemple).
 
 ###### COMPETENCES DE TECHNO
 
@@ -325,8 +322,7 @@ Résultat | Conséquence
 3 | **Pistolero** - La figurine peut porter un pistolet dans chaque main et tirer avec chacun d'eux. Ceci lui permet de tirer deux fois dans la phase de tir, si elle porte effectivement deux pistolets. Si elle porte une arme de base, spéciale ou lourde, une de ses mains est utilisée pour la porter, elle ne peut donc pas avoir deux pistolets.
 4 | **Tir au Jugé** - La figurine peut tirer même si elle vient de courir. Cependant, elle subit alors un malus pour toucher de 1 et ne peut bénéficier d'aucun bonus. Notez qu'il est impossible même avec cette compétence de courir et tirer dans le même tour avec une arme lourde. 
 5 | **oeil de Lynx** - Une figurine qui possède cette compétence peut ignorer les règles obligeant un tireur à faire feu sur la cible ennemie la plus proche. Elle peut à la place tirer sur toute figurine qu'elle voit. De plus, elle peut tirer sur une cible à très longue portée: une fois et demi la portée maximale. Par exemple, un fusil laser ayant une portée maximale de 24ps, sa très longue portée est de 36ps. Les tirs à très longue portée subissent les mêmes pénalités que ceux à longue portée. Cette compétence ne peut être utilisée qu'avec des armes de base. Pas avec des pistolets, des armes spéciales ni des armes lourdes.
-6 | **Tir Rapide** - Si la figurine ne se déplace pas durant sa phase de mouvement, elle pourra tirer deux fois pendant la phase de tir. Cette compétence ne fonctionne qu'avec une arme spécifique de type pistolet ou arme de base, le choix doit être fait lors de l'obtention de la compétence. Elle doit être notée sur la feuille de gang :
-Tir rapide au Pistolet bolter par exemple.
+6 | **Tir Rapide** - Si la figurine ne se déplace pas durant sa phase de mouvement, elle pourra tirer deux fois pendant la phase de tir. Cette compétence ne fonctionne qu'avec une arme spécifique de type pistolet ou arme de base, le choix doit être fait lors de l'obtention de la compétence. Elle doit être notée sur la feuille de gang : Tir rapide au Pistolet bolter par exemple.
 
 #### TERRITOIRE
 
@@ -433,10 +429,399 @@ JET D66 | TERRITOIRE | REVENU
 65 | **Archéotechnologie** - Votre gang a découvert une entrée menant à un dôme inexploré. Un ganger peut ramasser les restes d'anciennes machines qui pourront être vendus pour 2D6x10 crédits. Tant que votre gang prendra garde à ne pas vendre trop de marchandises d'un seul coup, personne ne se doutera que vous avez découvert un nouveau dôme. Aucun risque si vous vous contentez de 2D6x10 crédits. Cependant, vous pouvez décider d'exploiter davantage le dôme. Un ganger peut ramasser 3D6x10, 4D6x10, 5D6x10 ou même 6D6x10 dans le gisement, mais si le jet des dés donne un double, votre ganger a été repéré au moment où il entrait dans le dôme. Vous continuez à exploiter le dôme, mais le secret a été éventé, et le dôme est immédiatement investi par des chasseurs de trésors et considéré comme Champ de Ruines.  | 2D6x10
 66 | **Pieds-tendre** - Vous êtes devenu ami avec un groupe de ruchiers récemment immigré dans le Sous-Monde pour commencer une nouvelle vie. Le sort de ces nouveaux colons est entre les mains de votre gang. Peut-être sont-ils des amis ou des proches d'un de vos combattants et sont-ils venus délibérément s'installer près de lui. Grâce à vos contacts et à votre influence, vous allez pouvoir aider ces colons à bien démarrer et, naturellement ils vous en seront reconnaissants et désireux à la moindre occasion de vous renvoyer l'ascenseur. Vous pouvez choisir n'importe quel territoire du tableau. Ce territoire représente le métier qu'ont choisi ces colons ou une découverte qu'ils ont faite au cours de leur exploration du Sous-Monde. Ce territoire vous rapporte les ressources normales. | Au Choix
 
+### COMPTOIRS COMMERCIAUX
 
-Un comptoir commercial situé dans une grande
-colonie peut abriter de nombreux commerçants
-proposant des biens ou des services. Les petites
-colonies sont approvisionnées par des marchands
-ambulants, cousins pauvres des riches marchands de
-la Cité-Ruche, qui se déplacent d'un endroit à un autre.
+*Une colonie de taille moyenne abrite au moins un comptoir commercial où les marchands locaux vendent et achètent ce dont ils ont besoin. Ces derniers font aussi office de banquiers, échangeant des biens contre de l'argent qui peut être dépensé dans n'importe quel comptoir du Sous-Monde.*
+
+Un comptoir commercial situé dans une grande colonie peut abriter de nombreux commerçants proposant des biens ou des services. Les petites colonies sont approvisionnées par des marchands ambulants, cousins pauvres des riches marchands de la Cité-Ruche, qui se déplacent d'un endroit à un autre.
+
+#### DEPENSER SON ARGENT
+
+Après chaque partie, un gang peut exploiter normalement les ressources de ses territoires. L'argent obtenu peut être dépensé pour recruter des gangers et acheter de l'équipement.
+
+##### Nouvelles Recrues
+
+Les nouveaux combattants sont recrutés de la même manière que les combattants d'origine. Reportez-vous au chapitre Recrutement. Les nouvelles recrues peuvent être équipées des armes décrites, mais ne peuvent pas recevoir d'autre équipement avant d'avoir participé à au moins une bataille.
+
+Le gang peut recruter n'importe quel type de combattant, au choix du joueur. Mais les restrictions habituelles doivent s'appliquer, concernant le nombre de balaises, de chef, etc. Par exemple, un joueur ne peut pas recruter un second chef ou compter plus de deux balaises dans son gang.
+
+##### Recruter des Mercenaires
+
+S'il le souhaite, un joueur peut recruter des mercenaires et des aventuriers. Reportez-vous au chapitre Mercenaires pour plus de détails.
+
+##### Armes
+
+Si un joueur désire acheter de nouvelles armes ou d'autres équipements pour ses combattants, consultez les listes qui suivent. Ces listes indiquent tout l'équipement disponible dans le Sous-monde, et pas seulement les armes courantes incluses dans la Liste des armes. Les objets rares ne sont pas toujours disponibles et leur prix peut varier.
+
+##### Quand Acheter
+
+Il est préférable que les joueurs effectuent recrutements et achats après la fin d'une bataille, en effectuant les jets de dés en présence de leur adversaire. D'un autre côté, les joueurs peuvent préférer attendre que la tension des combats soit retombée et effectuer leurs achats à tête reposée. Déterminez les objets rares disponibles tout de suite, quand les deux joueurs sont présents, et décidez plus tard des achats que vous aller effectuer.
+
+#### ACHATS
+
+Les objets communs peuvent être achetés dans n'importe quelle colonie du Sous-monde, dans un comptoir ou un atelier. Les joueurs peuvent acheter autant de ces objets qu'ils le veulent. Le prix des objets courants étant fixe, les joueurs payent toujours la même somme pour leur acquisition.
+
+Les objets rares sont difficiles, parfois même impossibles à trouver. Ils sont rarement mis en vente et leur prix
+est souvent largement supérieur à leur vraie valeur. Les joueurs doivent être prêts à sauter sur l'occasion dès qu'elle se présente, spécialement pour l'équipement et les armes les plus difficiles à trouver.
+
+Pour représenter la rareté de certains objets, chaque joueur lance un dé au début de la phase d'achat pour déterminer le nombre d'objets rares disponibles. Lancez 1D3 (lancez 1D6, 1-2=1, 3-4=2, 5-6=3). Le résultat indique le nombre d'objets rares proposés au chef du gang alors qu'il parcourt le comptoir commercial et rend visite à ses contacts dans les tavernes et les tripots.
+
+Lancez 1D66 autant de fois que le résultat obtenu et consultez la liste des objets rares pour voir lesquels vous sont proposés. Vous pouvez acheter tous ou certains objets proposés, mais en un seul exemplaire à chaque fois, à moins que le même résultat n'ait été obtenu plusieurs fois par le jet du D66. Notez que chaque joueur lance séparément. Les gangs ne se trouvent pas forcément au même endroit et n'ont pas les mêmes contacts. Un joueur ne peut pas acheter d'objets offerts à un autre joueur.
+
+##### Gangers et Commerce
+
+Si un joueur le désire, il peut utiliser un ganger pour parcourir le comptoir commercial et voir s'il y a des
+objets rares à acheter. Un ganger effectuant cette action ne peut pas collecter les revenus des territoires du gang. La recherche d'objets rares remplace la collecte des ressources. Pour chaque ganger effectuant cette action, vous pouvez ajouter un objet rare (déterminé aléatoirement) à la liste de ceux que vous pouvez déjà acheter.
+
+##### Tableau des Objets Rares
+
+La liste suivante est utilisée pour déterminer les objets rares proposés à votre chef de gang. 1D3 objets sont proposés à votre chef de gang, et +1 pour chaque ganger affecté à la recherche d'objets rares. Les prix sont donnés plus loin dans la Liste des Prix.
+
+#### TABLEAU DES OBJETS RARES
+
+D66 | Type | Objet
+----- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------
+11-14 | Arme Energétique | Jetez 1D6 : 1 Hache ; 2 Gantelet ; 3 Matraque ; 4-6 Epée
+15 | Arme Rare | Jetez 1D6 : 1-3 Arme à Aiguilles [Jetez 1D6 : 1-4: Pistolet, 5-6: Fusil] ; 4-5 Lance-toile ; 6 Arme de Maître
+16 | Grenades à Gaz | Jetez 1D6 : 1-2 Asphyxiantes ; 3-4 Cauchemar ; 5-6 Hallucinogènes
+21-22 | Grenades | Jetez 1D6 : 1 A Fusion ; 2-3 Photoniques ; 4 A Plasma ; 5-6 Fumigènes
+23-24 | Surgénérateur pour Armes Laser | 
+25-31 | Viseur | Jetez 1D6 : 1-2 Viseur ; Laser 3 ; Lunette 4 ; Lunette télescopique ; 5-6 Viseur infrarouge
+32-34 | Armure | Jetez 1D6 : 1-4 Gilet pare-balles ; 5 Carapace ; 6 Composite
+35 | Bionique | Choisissez parmi : Bras, Oeil ou Jambe
+36 | Autoréparateur |
+41 | Bio-booster |
+42 | Bio-scanner |
+43 | Fiole d'Esprit de Serpent |
+44 | Lame Rétractable |
+45 | Harnais antigrav |
+46 | Grappin Mécanique |
+51 | Lunettes Infrarouge |
+52 | Barre à Energie Isotropique |
+53-54 | Médipac |
+55 | Vase Mung |
+56 | Plan Ratskin |
+61 | Hurleurs |
+62 | Microprocesseur Cérébral |
+63 | Silencieux |
+64 | Etouffeurs |
+65-66 | Recharges d'Arme |
+
+#### REVENTE
+
+Un joueur peut revendre des armes en même temps qu'il s'en procure de nouvelles. Quand les gangs deviennent plus puissants, ils abandonnent souvent leur ancien armement. Cependant, l'occasion se vend moins cher que le neuf à cause du mauvais traitement que lui font subir vos combattants.
+
+Un gang peut automatiquement revendre de l'équipement pour la moitié du prix d'achat. Dans le cas d'armes rares dont le prix d'achat peut varier, elles sont vendues à la moitié du prix fixe (l'équipement perfectionné est particulièrement sensible aux mauvais traitement des combats). Par exemple, un viseur laser qui coûte 40+3D6 crédits ne peut être vendu que 20 crédits.
+
+D'un autre côté, l'armement usagé peut être gardé pour une utilisation future (notez-le sur la feuille de gang) ou être échangé entre les membres du gang (pas entre les différents gangs). Des armes de rechange peuvent toujours être utiles pour remplacer des armes perdues ou pour équiper de nouvelles recrues.
+
+#### LISTES D'ARMES DES MAISONS
+
+Lors de vos achats dans un comptoir de commerce, les listes d'armes des Maisons restent en application. Vous ne pouvez donc acquérir que les armes inscrites sur la liste correspondant à votre Maison, dans la section Création de Gang.
+
+Afin d'obtenir un objet commun absent de votre liste d'armes de Maison, il vous faut sacrifier, au terme d'une bataille, vos jets sur le tableau des Objets Rares. Vous pouvez alors acquérir l'objet commun de votre choix.
+
+Par contre, vous sacrifiez ainsi la totalité de vos jets sur le tableau des Objets Rares, soit 1D3 et les bonus +1 accordés par ganger parti à la recherche d'objets rares.
+
+Il est interdit de jeter les dés sur le tableau des Objets Rares pour voir quels sont ceux disponibles, puis choisir d'acheter un objet commun à la place si le résultat ne vous semble pas satisfaisant.
+
+#### TABLEAU DES PRIX
+
+Le tableau suivant indique le prix des objets en vente dans les comptoirs. Le prix des objets rares figure aussi sur ce tableau, mais ils ne peuvent pas être achetés s'ils ne sont pas d'abord proposés à la vente comme expliqué précédemment.
+
+Dans certains cas le prix est variable, avec un prix de base auquel s'ajoute un surcoût variable. Par exemple 40+3D6 crédits. La variation représente la majoration due à la rareté de l'objet, le bonus à payer pour pouvoir le posséder. Le coût des objets communs est inclus, mais ils ne restent accessibles qu'aux gangs qui les ont sur leur liste de Maison.
+
+##### ARMES DE CORPS A CORPS
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Epée | 10 | Commune
+Epée Tronçonneuse | 25 | Commune
+Matraque, Gourdin | 10 | Commune
+Chaîne, Fléau | 10 | Commune
+Couteau (Le 1er est gratuit) | 5 | Commune
+Arme à Deux Mains | 15 | Commune
+Hache Energétique | 35+3D6 | Rare
+Gantelet Energétique | 85+3D6 | Rare
+Matraque Energétique | 35+3D6 | Rare
+Epée Energétique | 40+3D6 | Rare
+
+##### PISTOLETS
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Pistolet Mitrailleur | 15 | Commune
+Pistolet Bolter | 20 | Commune
+Lance-flammes Léger | 20 | Commune
+Pistolet Laser | 15 | Commune
+Pistolet à Aiguilles | 100+4D6 | Rare
+Pistolet à Plasma | 25 | Commune
+Pistolet Automatique | 10 | Commune
+Lance-toile | 120+4D6 | Rare
+
+##### ARMES DE BASE
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Fusil d'Assaut | 20 | Commune
+Bolter | 35 | Commune
+Fusil Laser | 25 | Commune
+Fusil (Balles ordinaires + plombs) | 20 | Commune
+
+##### ARMES SPECIALES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Lance-flammes | 40 | Commune
+Lance-grenades (Grenades non incluses) | 130 | Commune
+Fuseur | 95 | Commune
+Fusil à Aiguilles | 230+4D6 | Rare
+Lance-plasma | 70 | Commune
+
+##### ARMES LOURDES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Autocanon | 300 | Commune
+Mitrailleuse | 120 | Commune
+Bolter Lourd | 180 | Commune
+Lance-plasma Lourd | 285 | Commune
+Canon Laser | 400 | Commune
+Lance-missiles (Missiles non inclus) | 185 | Commune
+
+##### GRENADES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Asphyxiantes | 15+2D6 | Rare
+A Fragmentation | 30 | Commune
+Hallucinogènes | 40+4D6 | Rare
+Antichars | 50 | Commune
+A Fusion | 40+3D6 | Rare
+Photoniques | 20+2D6 | Rare
+A Plasma | 30+3D6 | Rare
+Cauchemar | 20+2D6 | Rare
+Fumigènes | 10+3D6 | Rare
+
+##### MISSILES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Missile à Fragmentation | 35 | Commune
+Missile Antichar | 115 | Commune
+
+##### MUNITIONS SPECIALES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Balles Tueuses | 5 | Commune
+Balles Incendiaires | 5 | Commune
+Bolts | 15 | Commune
+Surgénérateur Laser | 15 | Rare
+Balles Dum-dum | 5 | Commune
+
+##### VISEURS
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Viseur Laser | 40+3D6 | Rare
+Lunette | 40+3D6 | Rare
+Lunette Télescopique | 40+3D6 | Rare
+Viseur Infrarouge | 30+3D6 | Rare
+
+##### ARMURE
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Gilet Pare-balles | 10+2D6 | Rare
+Carapace | 70+3D6 | Rare
+Composite | 25+3D6 | Rare
+
+##### BIONIQUES
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Bras | 80+3D6 | Rare
+Oeil | 50+3D6 | Rare
+Jambe | 80+3D6 | Rare
+
+##### DIVERS
+
+Objet | Coût | Fréquence
+----------------------------------------- | --------------------------------------- | ---------------------
+Autoréparateur | 80+4D6 | Rare
+Bio-booster | 50+4D6 | Rare
+Bio-scanner | 50+3D6 | Rare
+Fiole d'Esprit de Serpent | 30+2D6 | Rare
+Harnais | 10 | Commune
+Lame Rétractable | 10+D6 | Rare
+Filtres Respiratoires | 10 | Commune
+Harnais Antigrav | 40+4D6 | Rare
+Grappin Magnétique | 30+4D6 | Rare
+Lunettes Infrarouge | 30+3D6 | Rare
+Barre à Energie Isotropique | 50+4D6 | Rare
+Microprocesseur Anesthésiant | 20 | Commune
+Médipac | 80+4D6 | Rare
+Vase Mung | D6x10 | Rare
+Arme de Maître | Arme x2 | Rare
+Lentilles de Contact | 15 | Commune
+Photoviseur | 10 | Commune
+Plan Ratskin | D6x10 | Rare
+Respirateur | 10 | Commune
+Hurleurs (pour une bataille) | 10+3D6 | Rare
+Silencieux | 10+2D6 | Rare
+Microprocesseur Cérébral | 30+3D6 | Rare
+Etouffeurs (pour une bataille) | 10+3D6 | Rare
+Recharge d'Arme | Arme/2 | Rare
+
+#### AJUSTER LA VALEUR D'UN GANG
+
+La Valeur d'un gang est égale à la somme des valeurs de ses combattants et de leurs Points d'Expérience. Comme la valeur d'un combattant inclut son équipement, les joueurs doivent modifier les sous-totaux sur la feuille de gang chaque fois que du matériel est acheté ou vendu.
+
+Les arme et objets conservés par le gang mais non utilisés restent cachés dans un des recoins de votre repaire et ne comptent pas dans la Valeur du gang.
+
+Pour les objets dont le prix est variable, comptez uniquement leur valeur de base, pas les prix réellement payés pour les acheter. Ainsi, un combattant équipé d'un oeil bionique voit sa valeur augmentée de 80, pas de 80+3D6. Le prix variable représente le supplément à payer à cause de la rareté de l'équipement ajouté à la valeur réelle.
+
+#### MORT D'UN COMBATTANT
+
+Quand un combattant est tué, tout son équipement et toutes ses armes sont perdus. Ceci est très important, tenez-en compte dès le début. Il n'est pas possible de modifier la répartition de l'équipement après la mort d'un combattant.
+
+### MERCENAIRES
+
+*Ce chapitre des règles de campagne introduit les mercenaires dans le jeu. Ce sont des aventuriers qui se battent
+pour de l'argent, des personnages solitaires qui parcourent le Sous-Monde en proposant leurs services dans les
+comptoirs commerciaux des colonies comme Dust Falls, Deux Tunnels et la Passe du Cul-de-Sac.*
+
+##### RECRUTEMENT DES MERCENAIRES
+
+Un joueur peut recruter des mercenaires quand il crée son gang. Ils peuvent aussi être recrutés au comptoir commercial du coin après une bataille. Un gang peut se séparer d'un mercenaire après n'importe quelle partie.
+
+Les mercenaires n'appartiennent pas au gang avec lequel ils combattent et ils ne l'aident pas pour autre chose que le combat. Cela signifie qu'ils ne comptent pas comme membres du gang pour les exploitations de territoires ou les dépenses d'entretien. 
+
+Un joueur ne peut ni acheter d'armes supplémentaires pour ses mercenaires ni vendre l'équipement d'un mercenaire. Les mercenaires ne gagnent pas de Points d'Expérience et n'acquièrent donc pas de nouvelles compétences ou de bonus de caractéristiques. 
+
+***Il y a bien longtemps, un filet de déchets liquides se mit à couler à travers la ruche vers un dôme abandonné. Avec le temps, le filet devint un torrent et le toit du dôme s'écroula sous la pression. Les fluides avaient entraîné quantités de débris dans le dôme, recouvrant le sol d'une couche épaisse de sédiments. Finalement, l'érosion gagna la base du dôme et provoqua son affaissement. Les déchets s'écoulèrent alors plus bas, vers un autre dôme.***
+
+***Le flot grandit d'année en année, entraînant les débris toujours plus bas et détruisant une série de dômes et créant finalement une chute rugissante et multicolore, un abîme béant s'enfonçant jusqu'aux niveaux les plus profonds de la ruche.***
+
+***Aujourd'hui, l'infiltration a disparu et seul un petit filet de poussière continue à couler. Mais la brèche est toujours là, plongeant à travers le Sous-Monde jusqu'aux niveaux les plus lugubres des Bas-Fonds. On l'appelle l'Abysse, gouffre profond de deux kilomètres, qui traverse les dômes en lieu et place de l'antique flot de déchets. Perché au bord de l'Abysse se trouve Dust Falls, une colonie importante d'où les gangs ambitieux lancent leurs expéditions vers les profondeurs de la ruche. Leur parcours les mène directement dans les Bas-Fonds, jusqu'au lac de boue chimique qui se trouve tout en bas.***
+
+##### REMUNERATION
+
+Le gang doit rémunérer le mercenaire au moment de son recrutement et après chaque combat auquel il est mêlé, y compris le premier. Cette rémunération est tirée du magot du gang, comme l'achat de nouvelles armes ou le recrutement de nouveaux combattants. Si le magot du gang ne suffit pas pour payer un mercenaire, il quitte le gang qui ne peut plus en recruter d'autres avant d'avoir livré une autre bataille.
+
+La Valeur du gang est augmentée par la présence d'un mercenaire à raison de sa rémunération x5.
+
+Bien que la présence d'un mercenaire soit une bonne chose, surtout pour un nouveau gang, c'est aussi un désavantage. Premièrement, et c'est le plus important, il ne gagne pas de Points d'Expérience et ne peut pas progresser en caractéristiques, son niveau reste celui qui était le sien quand il a été recruté. Cela signifie qu'il est moins indispensable à un gang développé qui a déjà des combattants compétents. Deuxièmement, sa rémunération grève lourdement le magot du gang et réduit ses chances de recruter de nouveaux combattants et d'acheter de nouvelles armes, ce qui est vital pour son avenir.
+
+Les trois types de mercenaires sont les desperados, les pisteurs ratskins et les chasseurs de primes. On les trouve facilement près des comptoirs commerciaux et leurs tarifs sont clairement indiqués.
+
+#### DESPERADOS
+
+Les desperados préfèrent la liberté et la vie d'aventurier mercenaire à celle de ganger. Ils voyagent de ville en
+ville, ne se faisant que peu d'amis ou de connaissances, exploitant toute possibilité de se faire de l'argent avant d'aller chercher ailleurs. Les desperados sont trop indépendants pour supporter un chef très longtemps, quel qu'il soit. Ils louent leurs services comme ils en ont envie. Malgré leur mode de vie solitaire et leur naturelle insouciance, les desperados sont de bons combattants et leur aide est toujours recherchée. Nombre d'entre eux travaillent pour les marchands mais il s'en trouve toujours pour donner un coup de main à un gang en échange d'une partie de ses revenus.
+
+##### RECRUTEMENT
+
+Si un joueur recrute un desperado, il doit lui payer la rémunération standard de 15 crédits. Un gang peut recruter autant de desperados qu'il désire. Leur profil et leurs compétences sont définis après le recrutement. Une valeur standard de 75 pour chaque desperado (c'est à dire 5 fois la rémunération de 15) est ajoutée pour le calcul de la Valeur du Gang.
+
+##### PROFIL
+Les Desperados ont souvent des compétences spéciales et un profil amélioré, définis après le recrutement. Leur profil de base est donné ci-dessous, il représente les valeurs de départ de leurs caractéristiques. Un desperado bénéficie d'un certain nombre de "progressions" comme précisé.
+
+##### PROGRESSION
+
+M | CC | CT | F | E | PV | I | A | Cd
+:---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---:
+4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7
+
+Un desperado possède 6 "progressions", qui sont des bonus de caractéristiques ou des compétences. Lancez 1D6 six fois et consultez le tableau ci-dessous, notez les progressions et les compétences obtenues. Un desperado ne peut pas augmenter une de ses caractéristiques au delà de +2 par rapport à son profil de base. Si vous obtenez une troisième fois le même résultat, relancez. De même, si le résultat du D6 indique une compétence déjà possédée, relancez.
+
+1D6 | Progression
+---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1 | +1 en Capacité de Tir
+2 | +1 en Initiative
+3 | +1 en Commandement
+4 | Lancez 1D6 : 1 : +1 en CC ; 2 : +1 en F ; 3 : +1 en E ; 4 : +1 PV ; 5 : +1 A ; 6 : +1 en Cd
+5-6 | Lancez 1D6 : 1-3 : Pistolero (Tir) ; 4-5 : Réflexes Foudroyants (Agilité) ; 6 : Lancez 1D6 : 1 : Tir d'Expert (Tir) ; 2 : Tir éclair (Tir) ; 3 : Tir au Jugé (Tir); 4 : oeil de Lynx (Tir) ; 5 : Tir Rapide (Tir) ; 6 : Réputation de Tueur (Férocité)
+
+##### ARMES DE DESPERADOS
+
+Un mercenaire combat avec ses propres armes qui peuvent être une des combinaisons d'armes données ci-dessous. Jamais il n'achète ou n'utilise d'autres armes ou équipement (il est bien connu que les mercenaires dépensent tout ce qu'ils gagnent à se saouler et à jouer). Choisissez une des combinaisons suivantes :
+
+- Poignard + 2 Pistolets Bolters
+- Poignard + Pistolet à Plasma + Pistolet Laser
+- Poignard + Pistolet à Plasma + Pistolet Mitrailleur
+- Poignard + Pistolet Bolter + Lance-Flammes léger
+
+#### CHASSEURS DE PRIME
+
+Les chasseurs de primes sont parmi les plus coriaces et les plus dangereux habitants du Sous-Monde de Necromunda. Ils peuvent survivre dans des conditions périlleuses, loin dans les désolations, poursuivant des hors-la-loi et des mutants à travers les ruines. Les chasseurs de primes sont des solitaires qui refusent généralement de s'associer à un gang. Ils loueront cependant leurs services à un chef de gang si aucune prime digne de ce nom ne leur tend les bras, mais de tels engagements sont généralement temporaires.
+
+Les primes sont affichées près des comptoirs commerciaux, offrant une récompense à quiconque parviendra à ramener des hors-la-loi, individus ou gangs, des mutants et divers criminels. Parfois des primes sont proposées pour la tête de renégats ratskins ou de monstres du Sous-Monde. Les récompenses offertes sont importantes, mais le travail est dangereux et de nombreux chasseurs de primes meurent isolés dans les désolations, abattus par les hors-la-loi ou les mutants qu'ils pourchassaient.
+
+##### RECRUTEMENT
+
+Si un joueur désire recruter un chasseur de primes, il doit payer la rémunération standard de 35 crédits. Un gang ne peut compter qu'un seul chasseur de primes. Son profil et ses compétences sont définis après son recrutement.
+
+Une valeur standard de 175 pour le chasseur de primes (5 fois la rémunération de 35) est ajoutée pour le calcul de la Valeur du Gang.
+
+##### PROFIL DES CHASSEURS DE PRIMES
+
+Les chasseurs de primes ont des compétences spéciales et un profil amélioré, définis après le recrutement. Leur profil de base est donné ci-dessous, il représente les valeurs de départ de leurs caractéristiques. Un chasseur de primes bénéficie d'un certain nombre de "progressions" comme précisé ci-dessous.
+
+M | CC | CT | F | E | PV | I | A | Cd
+:---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---:
+4 | 4 | 4 | 3 | 3 | 2 | 4 | 1 | 8
+
+Un chasseur de primes possède 3 "progressions", soit des bonus sur son profil, soit des compétences. Lancez 1D6 trois fois et consultez le tableau ci-dessous, notez les progressions et les compétences obtenues au fur et à mesure. Un chasseur de primes ne peut pas augmenter une de ses caractéristiques au-delà de +2 par rapport à son profil de base. Si vous obtenez une troisième fois le même résultat, relancez. De même, si le résultat du D6 indique une compétence qu'il possède déjà, relancez.
+
+1D6 | Progression
+----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1-2 | Lancez 1D6 - 1 : +1 en Capacité de Combat ; 2 : +1 en Capacité de Tir ; 3 : +1 en Initiative ; 4 : +1 en Commandement ; [5 : Lancez 1D6 : 1-3 : +1 en Force ; 4-6: +1 en Endurance] ; [6 : Lancez 1D6 : 1-3: Pistolero (Tir) ; 4-5 : Réflexes Foudroyants (Agilité)
+3-6 | Lancez 1D6 - 1-2: Tir d'Expert (Tir) ; 3-4 : Nerfs d'Acier (Férocité) ; 5: oeil de Lynx (Tir) ; [6 : Lancez 1D6 : 1: Esquive (Agilité) ; 2 : Vrai Brave (Férocité) ; 3 : Armurier (Techno) ; 4 : Réflexes Foudroyants (Agilité) ; 5 : Bond (Agilité) 6 : Réputation de Tueur (Férocité)]
+
+##### REGLES SPECIALES
+
+Les chasseurs de primes sont coriaces, efficaces et redoutables. De plus, ils possèdent des caractéristiques
+particulières qui sont décrites dans les règles suivantes.
+
+###### Capture
+
+Si un chasseur de primes met un ennemi hors de combat en corps à corps, celui-ci est automatiquement capturé à la fin de la partie. On n'effectue pas de jet sur le Tableau des Blessures Graves, le combattant est capturé quel que soit le camp vainqueur et même si le chasseur de primes est ensuite tué.
+
+###### Revendication d'une Prime
+
+Pour chaque ennemi capturé par le gang, lancez 1D6. Sur un résultat de 6, le chasseur de primes reconnaît parmi eux un hors-la-loi recherché. Le gang peut livrer le combattant aux marchands. Notez que le gang n'est pas obligé de le faire, il peut préférer demander une rançon pour rendre le captif à son gang.
+
+Si un hors-la-loi est échangé contre une récompense, le gain du gang s'élève à la valeur totale du captif, armes et équipement compris (ceci doit être livré avec lui). Ajoutez la récompense aux ressources collectées dans les territoires du gang.
+
+Pour déterminer ce qui arrive ensuite à un combattant livré aux marchands contre une récompense, lancez 1D6.
+
+Résultat | Conséquence
+------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1 | Vendu comme esclave aux guildes de marchands. Le combattant disparaît à jamais.
+2 | Amende égale à la valeur du combattant avec ses armes et équipement. Son gang peut le libérer en payant cette amende. Toutes ses armes et toute pièce d'équipement qui n'est pas intégrée à son corps (organes bioniques, microprocesseurs, etc) sont confisquées par les marchands.
+3 | Amende égale à la valeur totale du combattant. Son gang peut le libérer avec armes et équipement en payant cette amende.
+4 | Amende de 1D6x10 crédits. Son gang peut le libérer en payant cette amende.
+5 | Amende ou condamnation. Le gang peut choisir entre payer une amende de 1D6x5 crédits ou laisser le combattant effectuer sa peine en travaux forcés, auquel cas il ne participera pas à la prochaine partie.
+6 | Insuffisance de preuves. Libération immédiate.
+
+Les amendes doivent être payées sur le magot du gang avant la prochaine partie. Si un joueur ne peut pas ou ne veut pas payer, le combattant est vendu comme esclave. Ce n'est que dans le cas "Amende ou condamnation" que le joueur peut choisir entre payer et se passer des services de son combattant pendant une partie.
+
+##### ARMES DE CHASSEURS DE PRIMES
+
+Les chasseurs de prime combattent avec leurs propres armes décrites ci-dessous. Ils sont toujours armés jusqu'aux dents (cela fait partie du job). Les chasseurs de primes ne peuvent pas acheter ou utiliser d'autres armes ou équipements (ils mettent tout ce qu'ils gagnent de côté en rêvant au jour où ils prendront leur retraite dans la Pointe).
+
+Les chasseurs de primes peuvent s'équiper des armes ci-dessous :
+
+- Poignards (n'importe quel nombre)
+- Pistolet Bolter avec viseur laser
+- Bolter ou Fusil laser avec surgénérateur
+- Ã‰pée tronçonneuse
+- Fusil avec balles ordinaires, plombs et balles tueuses
+- Respirateur ou filtres respiratoires
+- Photoviseur ou lentilles de contact
+- Plus un des objets suivants : Bio-Booster, Fiole d'Esprit de Serpent, Recharge d'arme (choisir l'arme), Armure Composite, N'importe quel organe bionique
+
+#### PISTEURS RATSKINS
+
