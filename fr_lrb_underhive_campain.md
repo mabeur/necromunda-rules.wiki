@@ -817,7 +817,7 @@ Les chasseurs de primes peuvent s'équiper des armes ci-dessous :
 - Poignards (n'importe quel nombre)
 - Pistolet Bolter avec viseur laser
 - Bolter ou Fusil laser avec surgénérateur
-- Ã‰pée tronçonneuse
+- Epée tronçonneuse
 - Fusil avec balles ordinaires, plombs et balles tueuses
 - Respirateur ou filtres respiratoires
 - Photoviseur ou lentilles de contact
@@ -825,3 +825,99 @@ Les chasseurs de primes peuvent s'équiper des armes ci-dessous :
 
 #### PISTEURS RATSKINS
 
+Les ratskins sont les indigènes du Sous-Monde. Ils connaissent le dédale des tunnels bien mieux que n'importe quel colon. Les ratskins s'intéressent très peu aux colons qu'ils considèrent comme des profanateurs du grand et noble Esprit de la Ruche et évitent autant que possible les lieux qu'ils fréquentent.
+
+Quelques ratskins louent leurs services aux gangs du Sous-monde comme guides ou pisteurs et certains deviennent presque civilisés à leur au contact. Ils peuvent être trouvés et engagés dans les plus grandes colonies comme Dust Falls, Glory Hole ou la Passe de Cul-de-Sac. Très peu d'expéditions s'aventurent dans les désolations sans l'aide experte d'un pisteur ratskin.
+
+##### RECRUTEMENT
+
+Si un joueur désire recruter un pisteur ratskin, il doit payer la rémunération standard de 15 crédits. Un gang ne peut compter qu'un seul pisteur ratskin. Le profil et les compétences d'un pisteur ratskin sont définis après son recrutement.
+
+Une valeur standard de 75 pour le pisteur ratskin (c'est à dire 5 fois la rémunérations de 15) est ajoutée
+pour le calcul de la Valeur du Gang.
+
+##### PROFIL
+
+Les pisteurs ratskins ont des compétences spéciales et un profil amélioré, définis après le recrutement. Leur profil de base est donné ci-dessous, il représente les valeurs de départ de leurs caractéristiques. Un pisteur ratskin bénéficie d'un certain nombre de "progressions" comme précisé ci-dessous.
+
+##### PROGRESSIONS
+
+M | CC | CT | F | E | PV | I | A | Cd
+:---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---:
+4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7
+
+Un pisteur ratskin possède 3 "progressions", soit des bonus sur son profil, soit des compétences. Lancez 1D6 trois fois et consultez le tableau ci-dessous, notez les progressions et les compétences obtenues au fur et à mesure. Un pisteur ratskin ne peut pas augmenter une caractéristique au-delà de +2 par rapport à son profil de base. Si vous obtenez une troisième fois le même résultat, relancez. De même, si le résultat du D6 indique une compétence qu'il
+possède déjà, relancez.
+
+1D6 | Progression
+---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1 | +1 en Capacité de Combat
+2 | +1 en Initiative
+3 | Lancez 1D6 - 1 : +1 en CC ; 2 : +1 en Force ; 3 : +1 en Endurance ; 4 : +1 PV ; 5 : +1 Attaque ; 6 : +1 en Cd
+4-6 | Lancez 1D6 - 1 : Esquive (Agilité) ; 2 : Bond (Agilité) ; 3 : Sprint (Agilité) ; [4-6 : Lancez 1D6 - 1 : Saut de Côté (Combat) ; 2 : Nerfs d'Acier (Combat) ; 3 : Embuscade (Discrétion) ; 4 : Roi de l'évasion (Discrétion) ; 5 : Infiltration (Discrétion) ; 6 : Dissimulation (Discrétion)]
+
+##### REGLES SPECIALES POUR LES PISTEURS
+
+Les ratskins sont des guides et des pisteurs très compétents, ceci est représenté par les règles spéciales suivantes :
+
+###### Guide
+
+Un gang avec un pisteur ratskin est capable d'utiliser sa connaissance du Sous-Monde et des innombrables passages et tunnels. Ceci donne au gang un sérieux avantage en cas de confrontation avec l'ennemi, lui permettant de se déplacer rapidement vers son objectif.
+
+Un gang qui comprend un pisteur ratskin peut ainsi ajouter ou soustraire 1 au résultat du dé pour déterminer le scénario joué. Si les deux camps ont un pisteur ratskin, cet avantage s'annule.
+
+Notez qu'un gang avec l'équipement "Plan de Ratskin" qui donne aussi un bonus sur le jet de scénario, n'obtient pas d'avantage supplémentaire par la présence d'un pisteur. Le gang a déjà accès au réseau de tunnels et de passages existant dans cette zone.
+
+###### Exploration
+
+Si un gang avec un pisteur ratskin gagne un scénario, il peut explorer le secteur environnant, après le jeu, à la recherche de nouveaux territoires. Le chef de gang demande au ratskin de rechercher des minéraux, des sites potentiels de colonies, des champignonnières et autres choses intéressantes.
+
+Lancez 1D6 pour envoyer un ratskin en exploration :
+
+Résultat | Conséquence
+--- | ------------------------------------------------------------------------------------------------------------
+1 | Le ratskin disparaît et n'est jamais revu.
+2-5 | Il revient sans rien signaler d'intéressant.
+6 | Le ratskin a découvert un nouveau territoire. Reportez-vous au Tableau des Territoires et générez aléatoirement un nouveau territoire. Il est ajouté à ceux déjà possédés par le gang, sauf pour les territoires Archéotechnologie et Pieds Tendres. Le ratskin considère les lieux anciens comme sacrés et ne signalera pas sa découverte. De même, s'il découvre des pieds tendres, il ne dira rien et les laissera livrés à eux-mêmes, car tel
+est le souhait de l'Esprit de la Ruche. A la place, le pisteur ratskin annonce qu'il n'a rien trouvé.
+
+###### Résistance à la Douleur
+
+Les ratskins sont remarquablement résistants à la douleur et possèdent une aptitude naturelle à survivre dans le Sous-monde. Ils sont moins susceptibles de se perdre ou d'être capturés que les autres et, quand ils sont blessés, ils réussissent mieux à se mettre à l'abri.
+
+Pour ces raisons, un ratskin mis hors de combat lance deux fois sur le Tableau des Blessures Graves et choisit le résultat qu'il veut appliquer.
+
+###### ARMES DE PISTEURS
+
+Un pisteur ratskin combat toujours avec ses propres armes décrites ci-dessous. Il ne peut pas en acheter d'autres, ni de l'équipement (ils ont la réputation de dépenser ce qu'ils gagnent en alcool et en champignons hallucinogènes, étonnez-vous alors que la plupart tournent mal et deviennent des renégats).
+
+Un pisteur ratskin possède les objets suivants :
+
+- Poignards (n'importe quel nombre)
+- Massue, matraque, gourdin ou hache
+- Fiole d'esprit de serpent
+- Plus un des objets suivants : Fusil avec balles et plombs, Fusil d'assaut, Fusil laser
+
+***A l'époque de Marius Helmawr, plus de trois cent cinquante ans avant la naissance de Gerontius, un étranger apparut dans le Sous-monde en la colonie de Glory Hole. Sa peau pâle et glabre et le souffle silencieux de sa voix le désignèrent immédiatement comme originaire de la Maison Delaque.***
+
+***L'étranger, qui se présenta sous le nom d'Avris, dépensait sans compter dans les tavernes et les comptoirs, pressant toujours ses compagnons à raconter des histoires sur les gangs locaux. Au début, les gens se méfiaient du riche étranger, mais bientôt ils s'habituèrent à lui et l'acceptèrent comme un solitaire de passage dans cette partie de la ruche.***
+
+***Un jour, quelques semaines après l'arrivée d'Avris, Glory Hole reçut la visite du gang de Karg.***
+
+***La nouvelle passa de terrier en terrier "Karg est en ville ! Ses hommes approchent du comptoir de Rylan et Karg se dirige vers chez Hagen."***
+
+***Dogbit Karg était le plus terrible des chefs de gangs de Glory Hole. Son gang était réputé et craint de Deux Tunnels jusqu'à Dust Falls. Il était de retour après presque un an dans le Sous-Monde. On disait que deux de ses gars avaient été tués. Un grand type nommé Gund et le vieux Tête de Fer, le bras droit de Karg.***
+
+***Au Terrier de Hagen, comme s'appelait le bar de Hagen, Avris et Karg discutèrent. Hagen, vieux complice du chef de gang servit des verres et laissa la bouteille en partant. Le terrier s'était vidé quand Karg y était entré, il avait suffi d'un geste de la tête et d'un mot pour mettre une centaine de personnes dans la rue. Quelques hommes, trop curieux pour leur propre bien traînaient devant le bar ou se trouvaient une occupation inopinée dans les ateliers de l'autre côté de la rue.***
+
+***Pendant plus d'une heure, les deux hommes discutèrent et burent. Enfin, Karg se leva en demandant à Hagen une autre bouteille de whiskar. Emportant la bouteille avec lui, Karg quitta le bar et se dirigea vers le comptoir de Rylan. Hagen, qui avait ouvert ses portes pour Karg, se retrouva entouré par une petite foule. Quand il se retourna, l'homme nommé Avris était parti, son verre intact posé sur la table.***
+
+***Le matin suivant, le gang de Karg quitta Glory Hole et se dirigea vers les Désolations Blanches. Avris était introuvable pourtant aucun homme de la garde ne se rappelait l'avoir laissé passer.***
+
+***Plusieurs semaines passèrent sans nouvelles de Karg. D'autres gangs arrivèrent et repartirent. Des hors-la-loi attaquèrent la pompe à eau d'Ollough et tuèrent Lough, son plus jeune fils. Hagen accusa les Ratskins et promit une bouteille de Torboyo pour chaque scalp qu'on lui ramènerait. Il y en eut rapidement une douzaine accrochés au-dessus de son bar. Dans l'ensemble, les choses étaient calmes.***
+
+***Ce fut un petit marchand nommé Mylo qui apporta la nouvelle de la mort du seigneur Marius Helmawr. Apparemment, deux des fils de Helmawr avaient aussi été tués, mais personne ne savait avec certitude quand et comment les choses s'étaient déroulées. Tiberius, le jeune frère de Marius était le nouveau Seigneur Helmawr. Certains disaient que Caetrus, le troisième fils de Marius était en fuite avec sa famille et que Tiberius projetait d'envoyer plusieurs chasseurs de primes à ses trousses.***
+
+***Mais ce ne fut pas cette nouvelle qui choqua Glory Hole. Helmawr n'était pas mort dans son lit comme on aurait pu s'y attendre. Il n'était pas non plus tombé à cause du poison ou de la sorcellerie, bien que ces causes de mort soient assez fréquentes dans la famille impériale. Un assassin était parvenu à franchir les pièges et les champs énergétiques, les portes d'adamantium et leurs serrures psychiques jusqu'au sanctuaire du Seigneur. Helmawr s'était battu comme un démon. Ce n'est qu'après une lutte féroce qu'il était tombé, ses mains puissantes accrochées à la gorge de son meurtrier, dans une mortelle étreinte mutuelle.***
+
+***C'est ainsi, dit-on, que l'on retrouva Marius Helmawr et Dogbit Karg.***
