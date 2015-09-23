@@ -377,7 +377,7 @@ La feuille de gang comprend un espace dans lequel vous inscrirez les territoires
 Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus intelligent de la bande. Il maintient la discipline et décide où il faut se battre, quand il faut recruter de nouveaux membres et comment dépenser le butin du gang.
 
 | M | CC | CT | F | E | PV | I | A | Cd |
-| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | 4 | 4 | 4 | 3 | 3 | 1 | 4 | 1 | 8 |
 
 **Armement :** Le chef de gang peut être équipé d'armes choisies dans les listes armes de corps à corps, pistolets, armes de base, grenades et armes spéciales.
@@ -394,7 +394,7 @@ Tout combattant dans un rayon de 6ps autour de son chef peut utiliser le Cd du c
 Les gangers constituent l'ossature d'un gang. Ce sont des combattants expérimentés et fiables.
 
 | M | CC | CT | F | E | PV | I | A | Cd |
-| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | 4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 |
 
 **Armement :** Les gangers peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets, grenades et armes de base.
@@ -406,7 +406,7 @@ Les gangers constituent l'ossature d'un gang. Ce sont des combattants expérimen
 Les balaises ont une stature imposante qui leur permet de porter un armement lourd. Ils sont aussi très compétents techniquement, ce qui est une bonne chose car leur armement nécessite une maintenance quotidienne pour fonctionner correctement.
 
 | M | CC | CT | F | E | PV | I | A | Cd |
-| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | 4 | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 |
 
 **Armement :** Les balaises peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets, armes spéciales, grenades et armes lourdes.
@@ -418,7 +418,7 @@ Les balaises ont une stature imposante qui leur permet de porter un armement lou
 Les kids sont des jeunes inexpérimentés désireux de rejoindre un gang pour devenir des combattants. Ces piètres guerriers progresseront avec le temps pour devenir de précieux gangers.
 
 | M | CC | CT | F | E | PV | I | A | Cd |
-| --- | --- | --- | --- | --- | --- |--- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | 4 | 2 | 2 | 3 | 3 | 1 | 3 | 1 | 6 |
 
 **Armement :** Les kids peuvent être équipés d'armes choisies dans les listes armes de corps à corps, pistolets et grenades.
