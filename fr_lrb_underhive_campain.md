@@ -951,3 +951,95 @@ parlé la veille ne fut retrouvé nulle part. Les gardes de la porte indiquèren
 ***Des Valois eux-mêmes, l'expédition ne trouva rien. Il n'y avait pas le moindre signe de combat ni d'indications sur ce qui avait pu leur arriver. Mais à l'extérieur du terrier, sur une colline à côté des pales grinçantes de la pompe à eau, il y avait trois tombes fraîchement creusées dans les cendres blanches. Celui qui avait creusé les tombes n'avait pas laissé de nom mais y avait accroché des bouts de tissu blanc portant l'image d'un serpent transpercé par une épée.***
 
 ***Le terrier des Valois fut abandonné, les affaires laissées en place. Personne ne voulait toucher quoi que ce soit dans cet endroit, pas même le marchand Azzlo. Il s'agenouilla à côté du puits contenant la gelée et passa instinctivement son doigt dans la matière verte. Au moins ceci pourrait-il rapporter quelque chose! Il passa la langue sur l'épaisse gelée luisante. Il cracha et grimaça. Elle avait le goût du sang.***
+
+### JOUER UNE CAMPAGNE
+
+Dans une partie intégrée à une campagne, vous avez deux choses de plus à faire. Premièrement, décider avant la partie du lieu du combat et régler les détails d'avant-combat. Deuxièmement, effectuer après la partie les jets d'exploitation de territoires, de blessures et les autres détails d'après-combat.
+
+#### SEQUENCE D'AVANT-COMBAT
+
+Appliquez la séquence suivante avant le début de chaque bataille:
+
+1. Le gang avec la Valeur la plus basse détermine 
+le choix du scénario en faisant un jet sur le Tableau
+des Scénarios. Si ce dernier nécessite un attaquant
+et un défenseur, le joueur qui choisira le scénario
+sera l'attaquant.
+
+2D6 | Résultat
+---- | ------------------------------------------------------------------------------------------------------------
+2 | Le gang avec la meilleure Valeur peut choisir le scénario. Le combat est livré dans un vieux dôme délabré. Si un des camps utilise une arme lourde ou encore des grenades au cours de la partie, le plafond du dôme s'effondre sur un résultat de 4+ sur 1D6. Effectuez ce jet à chaque utilisation de ces armes. Si le plafond s'effondre, la partie se solde immédiatement par un match nul et toutes les figurines doivent alors réussir un jet sous leur Initiative afin de ne pas être blessées. Les figurines qui ratent ce jet subissent une touche de Force 4 avec un
+modificateur de sauvegarde d'armure de -1.
+3 | Le gang avec la plus forte Valeur choisit le scénario joué.
+4-6 | Jouez le scénario Empoignade.
+7-11 | Le gang avec la plus faible Valeur choisit le scénario joué.
+12 | Le gang avec la plus faible Valeur choisit le scénario. En outre les deux camps doublent les points d'expérience gagnés.
+
+2. Jetez les dés pour les combattants souffrant de blessures persistantes ou des dommages à la tête afin d'établir leur conduite pendant la bataille.
+
+3.  Placez le décor et les combattants en suivant les indications du scénario.
+
+#### SEQUENCE D'APRES-COMBAT
+
+Après les combats, les joueurs doivent respecter la séquence suivante. Vous n'avez pas à la suivre jusqu'au bout puisque vous n'êtes pas obligé d'acheter de nouveaux équipements immédiatement, mais tout jet de dé doit se faire en présence des deux joueurs ou d'un joueur neutre. Il est conseillé de suivre la séquence au moins jusqu'au point 4 (exploitation des territoires) directement après la partie.
+
+1.  Déterminez les dommages pour les guerriers hors de combat à la fin de la partie. Ceux au tapis à la fin d'une partie sont mis hors de combat sur un résultat de 4+ et doivent en plus faire les jets de dommages. Voir le Tableau des Blessures Graves.
+
+2.  Déterminez les points d'expérience gagnés par vos combattants et effectuez les jets de progression éventuels. Consulter les chapitres Expérience et Scénarios pour les détails.
+
+3.  Effectuez les changements de territoires requis si nécessaire. Des territoires peuvent être gagnés ou perdus suivant le scénario joué.
+
+4.  Exploitez vos territoires tel que cela est décrit dans le chapitre Territoires.
+
+5.  Recrutez de nouveaux combattants et achetez de nouveaux équipements tel que cela est décrit dans le chapitre Comptoirs Commerciaux.
+
+6.  Déterminez la nouvelle Valeur de votre gang et vous voilà prêt à en découdre de nouveau.
+
+#### DISSOLUTION D'UN GANG
+
+Vous pouvez décider de dissoudre volontairement votre gang à la fin d'une partie et de recommencer avec un autre. Les territoires sont perdus, mais les anciens combattants peuvent être recrutés par le nouveau gang. Les anciens combattants à nouveau engagés ont un coût de recrutement égal à leur valeur indiquée dans la Liste des gangs, plus celle de leur équipement, plus 1 crédit par point d'expérience.
+
+Le chef d'un gang dissout, s'il est toujours en vie, ne peut pas être recruté pour un nouveau gang. Il part seul pour les désolations et plus personne ne le revoit.
+
+#### ACHAT D'EQUIPEMENT ENTRE LES PARTIES
+
+Le chapitre Comptoirs Commerciaux précise que les combattants peuvent acheter de nouveaux équipements en utilisant le magot du gang. Ils peuvent revendre des objets dont ils ne se servent plus ou s'échanger de l'équipement. L'équipement non utilisé peut aussi être mis de côté pour une utilisation ultérieure.
+
+Les armes achetées, échangées ou prises dans le stock doivent correspondre à celles auxquelles le combattant a droit. Vous ne pouvez pas donner une arme lourde à un ganger, par exemple.
+
+Inscrivez les changements d'équipement sur la feuille de gang. L'armement des figurines doit correspondre. Un combattant changeant d'armement doit être remplacé par une autre figurine, ou par une conversion.
+
+### SCENARIO 1 : EMPOIGNADE
+
+*Lorsqu'ils explorent les ruines du Sous-monde, les gangs risquent de rencontrer des rivaux. Les rencontres ne finissent pas toutes dans la violence. Parfois deux gangs se rencontrent et, ne trouvant aucune bonne raison de se rentrer dedans, poursuivent leur chemin. D'autres rencontres finissent en combats sanglants, sans qu'aucun camp ne veuille céder. De fait, tous les gangs doivent être prêts à se défendre, à protéger leurs familles et leurs amis des Désolations ou tout simplement à se faire respecter des contacts commerciaux et des rivaux.*
+
+Le scénario Empoignade représente une rencontre fortuite qui tourne au vinaigre. Deux gangs se croisent en traversant un dôme en ruines. Les deux chefs cherchent la bagarre. Aucun n'est prêt à laisser l'autre s'en aller sans combattre.
+
+#### TERRAIN
+
+Les joueurs placent un élément de terrain chacun leur tour, soit une structure de bâtiment, soit une passerelle. Nous suggérons un terrain de jeu de 1,20m x 1,20m ou légèrement plus petit, de façon à ce que les gangs commencent en étant suffisamment éloignés l'un de l'autre.
+
+#### GANGS
+Chaque joueur lance un dé. Celui qui obtient le plus petit résultat choisit son côté de table et place tous ,ses guerriers dans un rayon de 8ps du bord de la table. Puis son adversaire se place dans un rayon de 8ps à partir du bord opposé.
+
+#### DEBUT DE LA PARTIE
+
+Les deux joueurs lancent 1D6. Celui qui obtient le meilleur résultat commence le premier tour.
+
+#### FIN DE LA PARTIE
+
+Le but d' Empoignade est de repousser l'ennemi. Si un gang rate son test de déroute, ou si un joueur décide de dérouter, le jeu se termine immédiatement. Le gang mis en déroute perd et l'autre gang gagne automatiquement.
+
+#### EXPERIENCE
+
+Les guerriers qui participent à Empoignade gagnent les points d'expérience suivants. 
+
+Exp. | Détails
+---- | -----------------------------------------------------------------------------------------------------------
++D6 | **Survie :** Si le guerrier survit à la bataille, il gagne 1D6 points. Même les guerriers qui sont blessés et mis hors de combat reçoivent ces points pour leur participation.
++5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige durant la bataille. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5 points sont marqués dans ce cas, pas 5 points par blessure.
++10 | **Chef du Gang Vainqueur :** Le chef du gang vainqueur marque dix points d'expérience supplémentaires.
+
+#### SPECIAL
+
+Si le gang vainqueur met hors de combat trois fois plus d'ennemis que ses propres pertes (avec un minimum de trois figurines ennemies hors de combat), il peut s'emparer d'un territoire du gang ennemi choisi aléatoirement. Pour déterminer aléatoirement un territoire, lancez 1D6 et comptez à partir du haut de la liste des territoires ennemis, ou utilisez une autre méthode appropriée.
