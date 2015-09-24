@@ -960,7 +960,7 @@ Dans une partie intégrée à une campagne, vous avez deux choses de plus à fai
 
 Appliquez la séquence suivante avant le début de chaque bataille:
 
-1.Le gang avec la Valeur la plus basse détermine 
+1. Le gang avec la Valeur la plus basse détermine 
 le choix du scénario en faisant un jet sur le Tableau
 des Scénarios. Si ce dernier nécessite un attaquant
 et un défenseur, le joueur qui choisira le scénario
