@@ -967,9 +967,8 @@ et un défenseur, le joueur qui choisira le scénario
 sera l'attaquant.
 
 2D6 | Résultat
----- | ------------------------------------------------------------------------------------------------------------
-2 | Le gang avec la meilleure Valeur peut choisir le scénario. Le combat est livré dans un vieux dôme délabré. Si un des camps utilise une arme lourde ou encore des grenades au cours de la partie, le plafond du dôme s'effondre sur un résultat de 4+ sur 1D6. Effectuez ce jet à chaque utilisation de ces armes. Si le plafond s'effondre, la partie se solde immédiatement par un match nul et toutes les figurines doivent alors réussir un jet sous leur Initiative afin de ne pas être blessées. Les figurines qui ratent ce jet subissent une touche de Force 4 avec un
-modificateur de sauvegarde d'armure de -1.
+---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2 | Le gang avec la meilleure Valeur peut choisir le scénario. Le combat est livré dans un vieux dôme délabré. Si un des camps utilise une arme lourde ou encore des grenades au cours de la partie, le plafond du dôme s'effondre sur un résultat de 4+ sur 1D6. Effectuez ce jet à chaque utilisation de ces armes. Si le plafond s'effondre, la partie se solde immédiatement par un match nul et toutes les figurines doivent alors réussir un jet sous leur Initiative afin de ne pas être blessées. Les figurines qui ratent ce jet subissent une touche de Force 4 avec un modificateur de sauvegarde d'armure de -1.
 3 | Le gang avec la plus forte Valeur choisit le scénario joué.
 4-6 | Jouez le scénario Empoignade.
 7-11 | Le gang avec la plus faible Valeur choisit le scénario joué.
