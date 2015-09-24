@@ -960,7 +960,7 @@ Dans une partie intégrée à une campagne, vous avez deux choses de plus à fai
 
 Appliquez la séquence suivante avant le début de chaque bataille:
 
-1. Le gang avec la Valeur la plus basse détermine 
+1.Le gang avec la Valeur la plus basse détermine 
 le choix du scénario en faisant un jet sur le Tableau
 des Scénarios. Si ce dernier nécessite un attaquant
 et un défenseur, le joueur qui choisira le scénario
@@ -974,9 +974,9 @@ sera l'attaquant.
 7-11 | Le gang avec la plus faible Valeur choisit le scénario joué.
 12 | Le gang avec la plus faible Valeur choisit le scénario. En outre les deux camps doublent les points d'expérience gagnés.
 
-2. Jetez les dés pour les combattants souffrant de blessures persistantes ou des dommages à la tête afin d'établir leur conduite pendant la bataille.
+2.Jetez les dés pour les combattants souffrant de blessures persistantes ou des dommages à la tête afin d'établir leur conduite pendant la bataille.
 
-3.  Placez le décor et les combattants en suivant les indications du scénario.
+3.Placez le décor et les combattants en suivant les indications du scénario.
 
 #### SEQUENCE D'APRES-COMBAT
 
