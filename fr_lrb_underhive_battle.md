@@ -95,6 +95,7 @@ Le scénario Empoignade représente une rencontre fortuite qui tourne au vinaigr
 Les joueurs placent un élément de terrain chacun leur tour, soit une structure de bâtiment, soit une passerelle. Nous suggérons un terrain de jeu de 1,20m x 1,20m ou légèrement plus petit, de façon à ce que les gangs commencent en étant suffisamment éloignés l'un de l'autre.
 
 #### GANGS
+
 Chaque joueur lance un dé. Celui qui obtient le plus petit résultat choisit son côté de table et place tous ,ses guerriers dans un rayon de 8ps du bord de la table. Puis son adversaire se place dans un rayon de 8ps à partir du bord opposé.
 
 #### DEBUT DE LA PARTIE
@@ -193,7 +194,7 @@ Après la fin de la partie, chaque gang peut vendre son butin. Le revenu obtenu 
 ravitaillement, des rations, des munitions, etc. Ces relais sont souvent des fermes ou des mines tenues par des
 amis ou des parents.*
 
-Le scénario Attaque éclair représente un raid audacieux effectué par un petit groupe de guerriers contre un relais d'un gang adverse. Votre but n'est pas de tout détruire, mais juste de causer quelques  dommages pour rappeler à vos rivaux que votre gang est une force non négligeable dans le coin.
+Le scénario *Attaque éclair* représente un raid audacieux effectué par un petit groupe de guerriers contre un relais d'un gang adverse. Votre but n'est pas de tout détruire, mais juste de causer quelques  dommages pour rappeler à vos rivaux que votre gang est une force non négligeable dans le coin.
 
 #### TERRAIN
 
@@ -222,7 +223,9 @@ L'objectif du scénario Attaque éclair est l'un de ceux ci-dessous. L'attaquant
 
 Le défenseur se place en premier. Il déploie 1D6 membres de son gang pour représenter les guerriers se trouvant autour du relais. Le défenseur choisit les guerriers qu'il veut déployer. Les défenseurs peuvent être placés n'importe où sur la table mais à 8ps ou plus d'un bord de table.
 
-Puis l'attaquant déploie son gang n'importe où sur la table mais pas à moins de 8ps d'un guerrier ennemi. Cependant, notez que dans la mission Pagaille, les attaquants doivent être placés à 4ps ou moins d'un bord de la table, comme décrit précédemment. L'attaquant a un nombre de guerriers déterminé aléatoirement participant au scénario Attaque éclair. **Lancez 1D6 :** 1-2 = 4 guerriers ; 3-4 = 5 guerriers ; 5-6 = 6 guerriers. Les guerriers restants ne sont pas disponibles, ils sont restés pour protéger le territoire du gang contre des représailles et pour ne pas attirer l'attention sur le groupe d'attaque. L'attaquant peut choisir les guerriers qu'il envoie à l'attaque.
+Puis l'attaquant déploie son gang n'importe où sur la table mais pas à moins de 8ps d'un guerrier ennemi. Cependant, notez que dans la mission Pagaille, les attaquants doivent être placés à 4ps ou moins d'un bord de la table, comme décrit précédemment.
+
+L'attaquant a un nombre de guerriers déterminé aléatoirement participant au scénario *Attaque éclair.* **Lancez 1D6 :** 1-2 = 4 guerriers ; 3-4 = 5 guerriers ; 5-6 = 6 guerriers. Les guerriers restants ne sont pas disponibles, ils sont restés pour protéger le territoire du gang contre des représailles et pour ne pas attirer l'attention sur le groupe d'attaque. L'attaquant peut choisir les guerriers qu'il envoie à l'attaque.
 
 #### DEBUT DE LA PARTIE
 
@@ -244,10 +247,151 @@ Le défenseur protège la famille de son gang, ses amis ou ses possessions et n'
 
 #### EXPERIENCE
 
-Les guerriers qui prennent part au scénario Attaque Eclair gagnent les points d'expérience suivants.
+Les guerriers qui prennent part au scénario *Attaque Eclair* gagnent les points d'expérience suivants.
 
 Exp. | Détails
 :----: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 +D6 | **Survie :** Si le guerrier survit à la bataille, il gagne 1D6 points. Même les guerriers qui sont blessés et mis hors de combat reçoivent ces points pour leur participation.
 +5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige durant la bataille. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5points sont marqués dans ce cas, pas 5 points par blessure.
 +10 | **Attaquant Vainqueur :** Chaque attaquant survivant marque dix points d'expérience si les attaquants ont gagné la partie.
+
+### SCENARIO 4 : EMBUSCADE
+
+*Ruines et tunnels du Sous-monde offrent aux gangs d'innombrables possibilités d'embuscades contre leurs rivaux.*
+
+Dans le scénario Embuscade, un gang a tendu un piège à un autre. L'embuscade doit cependant être soigneusement mise au point, car si les adversaires parviennent à l'éviter, les chasseurs pourraient bien rapidement devenir les proies !
+
+#### TERRAIN
+
+Dans ce scénario, le joueur qui a choisi le scénario est l'attaquant (celui qui tend l'embuscade) et l'autre
+joueur est le défenseur (celui dont le gang tombe dans l'embuscade).
+
+En commençant par l'attaquant, les joueurs placent un élément de terrain chacun leur tour, soit un bâtiment, soit une passerelle. La zone de ruines représente le terrain autour de la planque du défenseur. Nous suggérons que le terrain soit placé dans une zone d'environ 1,20m x 1,20m.
+
+#### GANGS
+
+Avant de placer son gang, le défenseur sépare ses guerriers en un ou plusieurs groupes de deux figurines ou plus. Le défenseur choisit un groupe et le place approximativement au centre de la table.
+
+Puis l'attaquant place entièrement son gang. Tout attaquant doit être placé à couvert et caché, comme décrit dans les règles. Ils ne peuvent pas être placés à moins de 12ps d'un défenseur, pour le reste, placez-les comme vous voulez.
+
+Puis le défenseur place le reste de son gang, un groupe à la fois. Il désigne le groupe qu'il veut placer et lance 1D6. Sur un résultat de 1-5, tous les guerriers de ce groupe doivent être placés à 4ps ou moins d'un défenseur déjà placé. Sur un résultat de 6, le groupe peut être placé n'importe où sur la table, ce qui permet de tendre une embuscade aux tendeurs d'embuscade !
+
+Notez que bien que les attaquants ne peuvent pas se déployer à 12ps ou moins d'un défenseur, ce n'est pas le cas des défenseurs qui peuvent se déployer jusqu'à 1ps des attaquants. Ils ne peuvent pas être déployés en corps à corps.
+
+#### DEBUT DE LA PARTIE
+
+Lorsque les deux camps ont terminé leur placement, le défenseur lance 1D6 pour chaque groupe qu'il a pu placer librement (pour lesquels il a obtenu 6). Sur un total inférieur à 6, l'attaquant joue en premier. Sur un total de 6 ou plus, le défenseur joue en premier.
+
+#### FIN DE LA PARTIE
+
+Si un gang rate un jet de déroute, ou qu'un joueur déroute volontairement, la partie s'arrête immédiatement. Le gang qui déroute perd et l'autre gang gagne automatiquement le scénario.
+
+#### EXPERIENCE
+
+Les guerriers qui prennent part au scénario *Embuscade* gagnent les points d'expérience suivants.
+
+Exp. | Détails
+:----: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++D6 | **Survie :** Si le guerrier survit à la bataille, il gagne 1D6 points. Même les guerriers qui sont blessés et mis hors de combat reçoivent ces points pour leur participation.
++5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5 points sont marqués dans ce cas, pas 5 points par blessure.
++10 | **Chef du Gang Vainqueur :** Le chef du gang vainqueur gagne dix points d'expérience.
+
+#### SPECIAL
+
+Si le gang vainqueur met hors de combat trois fois plus d'ennemis que ses propres pertes (avec un minimum de trois figurines ennemies hors de combat), il peut s'emparer d'un territoire du gang ennemi choisi aléatoirement. Pour déterminer aléatoirement un territoire, lancez 1D6 et comptez à partir du haut de la liste des territoires ennemis, ou utilisez une autre méthode appropriée.
+
+### SCENARIO 5 : RAID
+
+Dans le scénario *Raid*, un gang attaque le territoire d'un autre. Le territoire est gardé par une ou plusieurs sentinelles et des renforts supplémentaires ne sont pas loin. Les attaquants doivent éviter ou éliminer les sentinelles, détruire l'objectif et se retirer aussi vite que possible.
+
+Ce scénario introduit de nouvelles règles pour les sentinelles qui rendent le jeu particulièrement tendu. Il est légèrement plus difficile que les précédents, vous pouvez donc le laisser de côté jusqu'à ce que vous maîtrisiez bien les règles.
+
+#### TERRAIN
+
+Dans cette partie, le joueur qui a choisi le scénario est l'attaquant et l'autre joueur est le défenseur.
+
+En commençant par le défenseur, les joueurs placent un élément de terrain chacun leur tour, soit une structure de bâtiment en ruines, soit une passerelle. Nous suggérons que le terrain soit placé dans une zone d'environ 1,20m x 1,20m.
+
+La table représente le meilleur des territoires du défenseur. Si le défenseur a plusieurs territoires d'une valeur égale, l'attaquant choisit celui qu'il veut. Le terrain est soit le territoire lui-même, soit son entrée (entrée de mine, de tunnel, de terrier, de dôme), soit une partie du Sous-monde qu'un contact vous a demandé de protéger ou de fouiller (un marchand, le propriétaire d'un atelier ou des amis d'une colonie du Sous-monde)
+
+#### OBJECTIF DU RAID
+
+Après avoir préparé le terrain, le défenseur place l'Objectif du Raid (l'élément de décor "entrée de tunnel") où il veut sur la table afin de représenter le passage qui mène vers une réserve souterraine contenant une trouvaille de valeur qu'un contact du défenseur a demandé de protéger ou transporter. Les joueurs ont toute liberté pour inventer ce qui leur semble approprié pour le type de territoire attaqué. Les attaquants doivent détruire l'Objectif du Raid pour gagner.
+
+L'Objectif du Raid a une Endurance de 6 et peut subir l'équivalent de 3 blessures avant d'être détruit.
+
+#### GANGS
+
+Le défenseur se place en premier. Il déploie 1D6 membres de son gang comme sentinelles, en choisissant ceux qu'il veut. Les sentinelles peuvent être placées n'importe où sur la table, à au moins 8ps d'un bord de table.
+
+Puis l'attaquant déploie son gang à 4ps ou moins d'un bord de table déterminé au hasard. L'attaquant dispose de 2D6 guerriers pour ce raid. Les autres guerriers ne sont pas disponibles, ayant été laissés à la base pour ne pas attirer l'attention et pour protéger le territoire du gang contre les représailles. L'attaquant peut choisir les guerriers qu'il envoie dans ce raid.
+
+#### DEBUT DE LA PARTIE
+
+L'attaquant joue en premier.
+
+#### SENTINELLES
+
+Jusqu'à ce que l'alarme soit donnée (voir ci-dessous), les sentinelles se déplacent de 1D6-3ps par tour. Lancez séparément pour chaque sentinelle pour déterminer de combien elle se déplace. Si la distance est négative, c'est l'attaquant qui peut déplacer la sentinelle. Par exemple, un jet de 1 donne un résultat de -2, l'attaquant peut donc déplacer la sentinelle de 2ps dans n'importe quelle direction. Après avoir déplacé chaque sentinelle, lancez le dé de dispersion et tournez-la dans la direction indiquée.
+
+#### ALARME
+
+*Les gangs comptent sur leurs contacts et leurs amis pour leur fournir des ressources, que ce soit sous forme d'argent, de nourriture, d'abris ou en leur échangeant ce qu'ils découvrent dans les désolations. Dans le jeu, tout cela est appelé territoires, bien que certains â€œterritoiresâ€ soient plutôt des contacts que des endroits du Sous-monde. Les territoires d'un gang sont toujours vulnérables aux attaques des autres gangs et une des façons les plus efficaces d'asphyxier un gang est de s'en prendre à ses sources de revenus.*
+
+Jusqu'à ce que l'alarme soit donnée, les sentinelles se déplacent comme indiqué ci-dessus. De plus, leur CC est divisée par 2 (arrondissez au chiffre supérieur) et elles ne peuvent pas tirer.
+
+Après que l'alarme a été donnée, les sentinelles peuvent se déplacer et attaquer librement. De plus, le défenseur
+peut amener des renforts comme décrit ci-dessous. L'alarme peut être donnée de plusieurs façons :
+
+**Localisation :** Lancez 2D6 à la fin du tour du défenseur. Les sentinelles peuvent essayer de localiser les attaquants se trouvant dans un rayon égal au résultat du dé, tant qu'ils peuvent être vus normalement, c'est à dire se trouvent dans leur champ de vision.
+
+Les attaquants à découvert sont localisés sur un résultat de 2 ou plus sur 1D6.
+
+Les attaquants partiellement à couvert sont localisés sur un résultat de 4 ou plus sur 1D6.
+
+Les attaquants à couvert ou se cachant sont localisés sur un résultat de 6 sur 1D6.
+ 
+Les sentinelles localiseront tout attaquant se trouvant à une distance inférieure ou égale à leur Initiative en ps sur un résultat de 2 ou plus sur 1D6, qu'il soit à couvert ou caché. Par exemple, une sentinelle avec une Initiative de 4 localise des attaquants cachés se trouvant à 4ps ou moins sur un jet de 2 ou plus.
+
+Une sentinelle qui repère un attaquant donne l'alarme. 
+
+Les attaquants peuvent également être localisés s'ils entrent dans le champ de vision de la sentinelle durant leur tour. La portée de localisation de la sentinelle est la même que durant son tour et les mêmes jets de dés sont nécessaires. N'oubliez pas que les sentinelles ne peuvent voir que dans leur champ normal de vision, voir le diagramme ci-dessus.
+
+Une sentinelle ne peut donner l'alarme que si elle survit au tour des attaquants. Si elle est mise hors de combat, elle ne peut pas donner l'alarme.
+
+**Tir :** Si un attaquant tire, lancez 2D6 et ajoutez la Force de l'arme au résultat. Si le résultat est supérieur à 10, l'alarme est donnée. Cependant, cette règle ne s'applique pas aux armes silencieuses comme les fusils à aiguilles. Notez également que tirer peut donner l'alarme même s'il n'y a plus de sentinelles.
+
+**Combat :** Une sentinelle attaquée en corps à corps donnera l'alarme si elle survit au tour. N'oubliez pas que la CC de la sentinelle est divisée par 2 jusqu'à ce que l'alarme ait été donnée. Si l'attaquant utilise un pistolet ou une épée tronçonneuse en corps à corps, vous devez déterminer comme ci-dessus si le bruit donne l'alarme, même si la sentinelle est éliminée.
+
+De plus, le bruit des combats peut donner l'alarme même si la sentinelle ne survit pas. L'attaquant lance 1D6. Si le résultat est inférieur ou égal au nombre d'attaquants en corps à corps, le bruit de la lutte a été remarqué et l'alarme est donnée. Par exemple, si 3 attaquants agressent et tuent une sentinelle, il faut obtenir 4 ou plus pour ne pas être remarqué.
+
+#### RENFORTS
+
+Au début de la partie, le défenseur divise ses guerriers non déployés comme sentinelles en groupes d'une ou plusieurs figurines, comme il l'entend. Ces guerriers ne sont pas placés mais peuvent entrer comme renforts.
+
+Une fois l'alarme donnée, le défenseur peut tenter de faire entrer un groupe de renforts par tour. Désignez le groupe que vous voulez faire entrer et lancez 1D6. Si le résultat est supérieur ou égal au nombre de guerriers dans le groupe ou qu'il est égal à 6, le groupe peut entrer sur la table comme décrit ci-dessous. Comme vous pouvez le voir, plus le groupe est important, moins il a de chance d'entrer, aussi le défenseur doit-il soigneusement composer ses groupes.
+
+Les renforts entrent par l'un des trois côtés non utilisés pour le déploiement de l'attaquant. Lancez 1D6 pour déterminer par quel côté les renforts entrent comme indiqué sur le diagramme ci-dessous. Les renforts ne peuvent pas être placés à moins de 8ps d'un attaquant. Les renforts peuvent se déplacer et tirer normalement durant le tour où ils sont placés.
+
+#### FIN DE LA PARTIE
+
+La partie se termine et les attaquants gagnent si l'Objectif est détruit et si les attaquants survivants quittent la table par le côté où ils se sont déployés.
+
+Le jeu se termine aussi si tous les attaquants sont abattus, mis hors de combat ou en déroute. Dans ce cas, le défenseur gagne. Le défenseur protège les familles du gang et ses amis et n'a donc pas à passer de tests de déroute. Le défenseur ne peut pas être mis en déroute ni dérouter volontairement dans ce scénario.
+
+#### EXPERIENCE
+
+Les guerriers qui prennent part au scénario *Embuscade* gagnent les points d'expérience suivants :
+
+Exp. | Détails
+:----: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++D6 | **Survie :** Si le guerrier survit, il gagne 1D6 points. Même les guerriers qui sont blessés et mis hors de
+combat reçoivent ces points pour leur participation.
++5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige durant la bataille. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5points sont marqués dans ce cas, pas 5 points par blessure.
++5 | **Destruction de l'Objectif :** L'attaquant infligeant la touche qui détruit l'objectif gagne 5 points d'expérience.
++10 | **Défense Réussie :** Si le défenseur gagne la partie, son chef de gang gagne dix points d'expérience.
+
+#### SPECIAL
+
+Si l'objectif est détruit, lancez 1D6. Sur un 6, le territoire est perdu. Le défenseur l'efface de sa feuille de gang et ne peut plus en retirer de revenus. Sur un résultat de 1-5, le territoire est endommagé, ou un contact est perdu. Le joueur ne peut pas en retirer de revenu après cette bataille, mais il conserve le territoire et pourra l'exploiter de nouveau dans l'avenir.
+
