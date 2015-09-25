@@ -18,7 +18,7 @@
 ####[Campagnes](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_campain)
 > Bien qu'il soit parfaitement possible de livrer des batailles indépendantes, une partie de l’intérêt de Necromunda est de jouer une campagne se déroulant sur plusieurs parties. Cela vous donne l'occasion d'observer votre gang se développer, de voir vos guerriers obtenir de nouvelles compétences pendant que de nouveaux combattants arrivent et que votre gang devient de plus en plus célèbre. Ce chapitre explique comment les règles de campagne permettent à un gang de progresser.
 
-####[Batailles](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_campain)
+####[Batailles](https://github.com/mabeur/necromunda-rules/wiki/fr_lrb_underhive_battles)
 > Dans une partie intégrée à une campagne, vous avez deux choses de plus à faire. Premièrement, décider avant la partie du lieu du combat et régler les détails d'avant-combat. Deuxièmement, effectuer après la partie les jets d'exploitation de territoires, de blessures et les autres détails d'après-combat.
 
 --
