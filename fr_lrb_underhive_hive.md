@@ -146,7 +146,7 @@ Les marchands portent un insigne distinctif suspendu à une énorme chaîne. Plu
 
 ### LE SOUS-MONDE
 
-*Le Sous-Monde s'étend sous la Cité-Ruche et son organisation est au-delà des lois dictées par les Maisons et la ruche. Sa profondeur varie de quelques centaines de mètres à plus d'un kilomètre et sa surface n'est ni constante ni strictement définie. C'est un no man's land, un endroit mal famé: la zone... Un homme peut y recommencer une nouvelle vie ou y connaître une fin soudaine. Tout le monde sait que celui qui ose y tenter sa chance peut gagner une véritable fortune ou trouver la mort.*
+*Le Sous-Monde s'étend sous la Cité-Ruche et son organisation est au-delà des lois dictées par les Maisons et la ruche. Sa profondeur varie de quelques centaines de mètres à plus d'un kilomètre et sa surface n'est ni constante ni strictement définie. C'est un no man's land, un endroit mal famé : la zone... Un homme peut y recommencer une nouvelle vie ou y connaître une fin soudaine. Tout le monde sait que celui qui ose y tenter sa chance peut gagner une véritable fortune ou trouver la mort.*
 
 *Le Sous-Monde est un lieu de luttes entre clans guerriers. Cette zone de combat est l'endroit de la ruche qui nous intéresse le plus.*
 
@@ -158,7 +158,7 @@ Chaque dôme fournit un espace disponible partagé en zones abritant les immeubl
 
 #### LES NIVEAUX INFERIEURS
 
-Le Sous-Monde est aussi appelé à juste titre par les habitants de la ruche: la Zone. La Cité-Ruche est sombre, polluée et décrépite, mais le Sous-Monde est cent fois pire. Les cavernes aux plafonds bombés sont jonchées de ruines. Des sols fissurés et des immeubles effondrés ont transformé de nombreux secteurs en terrains vagues remplis de débris. Des effluves empoisonnés, des poussières toxiques et des saletés proviennent de la ruche au-dessus et recouvrent tout d'une épaisse couche de détritus.
+Le Sous-Monde est aussi appelé à juste titre par les habitants de la ruche : la Zone. La Cité-Ruche est sombre, polluée et décrépite, mais le Sous-Monde est cent fois pire. Les cavernes aux plafonds bombés sont jonchées de ruines. Des sols fissurés et des immeubles effondrés ont transformé de nombreux secteurs en terrains vagues remplis de débris. Des effluves empoisonnés, des poussières toxiques et des saletés proviennent de la ruche au-dessus et recouvrent tout d'une épaisse couche de détritus.
 
 La géographie du Sous-Monde est particulière. Au milieu des tas de ruines, on peut trouver des poches isolées qui, avec un peu d'efforts, peuvent devenir habitables. A certains endroits, on peut trouver des restes d'anciennes activités, machines ou artefacts qui peuvent être réutilisés ou vendus. Il existe aussi des veines de minerais qui traversent le Sous-Monde, ainsi que d'anciennes décharges à ordures qui peuvent aussi fournir des matériaux rares et négociables. Des régions entières restent inexplorées et la plus grande partie de la ruche est inaccessible à cause de tunnels effondrés ou inondés. De nombreux dômes sont complètement vides, n'étant pas habitables et ne contenant pas le moindre objet de valeur.
 
@@ -168,7 +168,7 @@ Des tunnels et des puits relient les salles voûtées entre elles. Les tunnels s
 
 ***Il paraît impensable que ceux qui vivent dans la richesse et le pouvoir puissent envier cette vie d'égalité. Ce rêve plein d'espoirs qui balaye le passé et libère des devoirs et des responsabilités de la charge. Il s'en trouve parfois, ruchiers venant de la Pointe partant "vers le mur" comme ils disent, tournant le dos à leurs semblables et choisissant de vivre d'une manière anonyme dans le Sous-Monde.***
 
-***Helmawr, Catali, Ty, Ulanti, Greim, Ran lo et Ko'iron, issus de la plus haute noblesse de la ruche Primus, ont tous des raisons particulières de s'aventurer dans le Sous-monde. Des hommes aux accents étranges et aux noms imprononçables, ou sans nom du tout, occupant mystérieusement leurs journées, se cachant, cherchant, questionnant, goûtant à la douce saveur du danger, inconnue à ceux qui vivent dans la chaude splendeur d'au-delà du Mur. Qui peut dire les raisons qui amènent un homme à cuver tranquillement son Whyskar dans un recoin sombre, loin de l'agitation et des préoccupations du monde?***
+***Helmawr, Catali, Ty, Ulanti, Greim, Ran lo et Ko'iron, issus de la plus haute noblesse de la ruche Primus, ont tous des raisons particulières de s'aventurer dans le Sous-monde. Des hommes aux accents étranges et aux noms imprononçables, ou sans nom du tout, occupant mystérieusement leurs journées, se cachant, cherchant, questionnant, goûtant à la douce saveur du danger, inconnue à ceux qui vivent dans la chaude splendeur d'au-delà du Mur. Qui peut dire les raisons qui amènent un homme à cuver tranquillement son Whyskar dans un recoin sombre, loin de l'agitation et des préoccupations du monde ?***
 
 #### LES COLONS
 
@@ -204,8 +204,7 @@ Les prospecteurs travaillent seuls ou en groupes. Ils construisent souvent des t
 
 D'autres richesses peuvent être tirées des champignons mutants qui poussent dans l'obscurité du Sous-monde. Les détritus des Bas-Fonds fournissent un terrain idéal pour leur développement et le Sous-monde entretient une écologie de parasites et de créatures mutantes. Il existe des milliers de variétés de champignons et de moisissures, certaines sont comestibles ou utilisables, d'autres sont hautement toxiques et très dangereuses.
 
-Les champignons négociables sont activement recherchés. Les champiognons à perles par exemple, qui poussent très lentement et dont la chair contient de petites perles brillantes. La qualité de chaque perle dépend des polluants sur lesquels le champignon a poussé et de son âge. Les plus prisées sont les perles noires de Necromunda qui suffisent à assurer l'avenir d'un homme pour longtemps. La moisissure métallique n'a pas de valeurintrinsèque, mais pousse sur des tas
-de détritus saturés d'acier ou autres métaux. Elle extrait l'eau et l'oxygène de ces métaux, les laissant complètement purs.
+Les champignons négociables sont activement recherchés. Les champignons à perles par exemple, qui poussent très lentement et dont la chair contient de petites perles brillantes. La qualité de chaque perle dépend des polluants sur lesquels le champignon a poussé et de son âge. Les plus prisées sont les perles noires de Necromunda qui suffisent à assurer l'avenir d'un homme pour longtemps. La moisissure métallique n'a pas de valeur intrinsèque, mais pousse sur des tas de détritus saturés d'acier ou autres métaux. Elle extrait l'eau et l'oxygène de ces métaux, les laissant complètement purs.
 
 D'autres champignons ont des propriétés médicales ou toxiques. Par exemple, la dangereuse mais très chère pâte psychotrope. La possession de pâte psychotrope vivante est un des crimes les plus réprimés de la Pointe et son exportation hors de Necromunda est prohibée par décret impérial. Le champignon Esprit est un stimulant psychique plutôt commun mais assez dangereux. Plus utile, la moisissure appelée Aiguillon dont les effets curatifs et roboratifs sont appréciés autant que ses propriétés antibiotiques.
 
@@ -225,7 +224,7 @@ Les habitants du Sous-Monde sont plus tolérants envers les mutants. Tant qu'ils
 
 Tout le monde n'a pas cette tolérance, la Maison Cawdor en particulier, est prompte à traquer les mutants. D'autres groupes fanatiques, comme les Rédempteurs, haïssent toutes les mutations, même les plus mineures. Ils hurlent des sermons appelant à la destruction totale de tous les déviants.
 
-Pour ceux qui sont trop déformés pour vivre dans les grandes colonies, la Zone et sa quasi absence de lois offre de nombreuses cachettes. Les êtres arborant les mutations les plus monstrueuses hantent inévitablement les abords des niveaux les plus bas: ce sont des parias même dans la Zone.
+Pour ceux qui sont trop déformés pour vivre dans les grandes colonies, la Zone et sa quasi absence de lois offre de nombreuses cachettes. Les êtres arborant les mutations les plus monstrueuses hantent inévitablement les abords des niveaux les plus bas : ce sont des parias même dans la Zone.
 
 Les mutants n'ont pas tous une apparence grotesque. Certains paraissent normaux, mais possèdent des pouvoirs psychiques. Ils sont plus facilement acceptés dans le Sous-Monde. Certains, les guérisseurs psychiques ou les voyants, par exemple, sont même recherchés et protégés car leurs facultés sont très utiles.
 
@@ -363,13 +362,15 @@ Les kids sont des combattants jeunes et inexpérimentés. Les colonies sont plei
 
 #### LA FEUILLE DE GANG
 
-Vous aurez besoin de noter tous les détails concernant votre gang sur une feuille de gang. Vous en trouverez un exemplaire vierge ci-contre. Nous vous suggérons d'en faire autant de copies que vous aurez besoin.
+Vous aurez besoin de noter tous les détails concernant votre gang sur une feuille de gang. Vous en trouverez un exemplaire vierge plus bas. Nous vous suggérons d'en faire autant de copies que vous aurez besoin.
 
 Une fois que vous avez choisi votre gang, prenez une feuille de gang et inscrivez dans les cases correspondantes tous les détails concernant chaque combattant. Il est préférable de concevoir d'abord votre gang sur une feuille de brouillon car vous devrez probablement modifier l'attribution des armes pour vous rapprocher le plus possible des 1000 points autorisés. S'il vous reste quelques crédits après la constitution de votre gang, inscrivez-les dans la case "Magot". Vous trouverez dans les pages qui suivent un exemple de feuille de gang pour les Orlock de Grimm Ironhead. Vous pouvez commencer avec ce gang ou concevoir le vôtre.
 
 La feuille de gang est un enregistrement précis de l'état de votre gang et il est utile de la garder près de vous en cours de partie. Vous pourrez avoir besoin d'y noter certains détails pendant le jeu, tels que les explosions d'armes, des blessures légères, etc.
 
 Vous devez donner un nom à votre gang et à chacun de vos combattants. Vous pouvez inventer n'importe lesquels, mais vous trouverez tout au long de ce livre de nombreux exemples de noms nécromundiens.
+
+***INSERER ICI LA FEUILLE DE GANG***
 
 #### LISTE DES TERRITOIRES
 
@@ -385,7 +386,7 @@ La feuille de gang comprend un espace dans lequel vous inscrirez les territoires
 
 - 3 Combattants Minimum : Un gang est composé d'un minimum de 3 membres.
 - Chef : Votre gang doit avoir un chef et un seul.
-- Gangers:Vous pouvez avoir autant de gangers que vous pouvez en recruter.
+- Gangers : Vous pouvez avoir autant de gangers que vous pouvez en recruter.
 - Balaises : Un gang peut comprendre jusqu'à 2 balaises, pas plus.
 - Kids : La moitié maximum de votre gang peut être composée de kids.
 - Poignards : Tous les combattants possèdent un poignard même si la figurine semble ne pas en avoir.
@@ -402,8 +403,7 @@ Tout gang a besoin d'un chef, c'est le plus fort, le plus résistant et le plus 
 
 **Armement :** Le chef de gang peut être équipé d'armes choisies dans les listes armes de corps à corps, pistolets, armes de base, grenades et armes spéciales.
 
-**Règles Spéciales**
-Contrairement aux autres membres du gang, le chef est efficace même s'il est seul. Il est considéré comme ayant toujours un ami à 2ps, que ce soit réellement le cas ou non. Cela signifie donc qu'il peut toujours effectuer un test pour éviter d'être bloqué.
+**Règles Spéciales** : Contrairement aux autres membres du gang, le chef est efficace même s'il est seul. Il est considéré comme ayant toujours un ami à 2ps, que ce soit réellement le cas ou non. Cela signifie donc qu'il peut toujours effectuer un test pour éviter d'être bloqué.
 
 Tout combattant dans un rayon de 6ps autour de son chef peut utiliser le Cd du chef pour tous ses tests de Commandement. Ceci s'applique tant que le chef lui-même n'est pas démoralisé ou au tapis.
 
@@ -457,12 +457,9 @@ Un combattant ne peut porter qu'une arme lourde, par exemple une mitrailleuse ou
 
 Un combattant peut porter des grenades même si la figurine n'en possède apparemment pas, elles sont censées être cachées dans ses poches ou son sac. Le coût est celui de plusieurs grenades, pas d'une seule. Une fois équipé de grenades, un combattant peut en utiliser à chaque combat.
 
-**Armes réservées aux Chefs**
-Lorsque vous créez un gang, certaines armes sont réservées à son chef, comme indiqué dans la liste ci-contre. Cependant, sitôt qu'une campagne a commencé, ces armes sont accessibles à n'importe quel combattant, selon les règles des Comptoirs Commerciaux.
+**Armes réservées aux Chefs** : Lorsque vous créez un gang, certaines armes sont réservées à son chef, comme indiqué dans la liste plus bas. Cependant, sitôt qu'une campagne a commencé, ces armes sont accessibles à n'importe quel combattant, selon les règles des Comptoirs Commerciaux.
 
-**Grenades, Missiles & Cartouches de Fusil**
-Les grenades peuvent être transportées dans des sacs ou des poches, un combattant peut donc en porter même si la figurine n'en a apparemment pas. Une grenade peut être lancée lors de la phase de tir au lieu de faire feu avec une autre arme. Les grenades et les missiles pour les lance-grenades et les lance-missiles doivent être achetées séparément. Dans les deux cas, l'achat sert à équiper le combattant d'un type de munition qu'il utilisera toujours. C'est la même chose pour les cartouches de fusil spéciales, bien que les fusils aient des balles solides et des plombs en guise de munitions standards. Le coût des missiles et cartouches de fusil est le même pour tous
-les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir ci-dessous.
+**Grenades, Missiles & Cartouches de Fusil** : Les grenades peuvent être transportées dans des sacs ou des poches, un combattant peut donc en porter même si la figurine n'en a apparemment pas. Une grenade peut être lancée lors de la phase de tir au lieu de faire feu avec une autre arme. Les grenades et les missiles pour les lance-grenades et les lance-missiles doivent être achetées séparément. Dans les deux cas, l'achat sert à équiper le combattant d'un type de munition qu'il utilisera toujours. C'est la même chose pour les cartouches de fusil spéciales, bien que les fusils aient des balles solides et des plombs en guise de munitions standards. Le coût des missiles et cartouches de fusil est le même pour tous les combattants, quelle que soit la maison à laquelle ils appartiennent. Voir ci-dessous.
 
 | Grenades | Coût |
 | ---------------- | --- |
