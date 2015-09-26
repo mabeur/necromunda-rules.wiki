@@ -6,7 +6,7 @@
 
 ##### DEBUTER LA CAMPAGNE
 
-Pour débuter une campagne, il vous faudra être au moins deux joueurs ou, encore mieux, trois ou plus. Plus il y a de joueurs, mieux c'est! Chaque joueur peut avoir plus d'un gang, mais d'après notre expérience, les joueurs préfèrent n'en avoir qu'un à la fois car cela permet à chaque gang de livrer de nombreuses batailles en un laps de temps très court.
+Pour débuter une campagne, il vous faudra être au moins deux joueurs ou, encore mieux, trois ou plus. Plus il y a de joueurs, mieux c'est ! Chaque joueur peut avoir plus d'un gang, mais d'après notre expérience, les joueurs préfèrent n'en avoir qu'un à la fois car cela permet à chaque gang de livrer de nombreuses batailles en un laps de temps très court.
 
 Les gangs viennent d'une zone entourant une des colonies du Sous-Monde. Ils traînent autour des comptoirs et des bars, dans l'attente de nouvelles de découvertes ou d'offres d'emplois. Quand ils ne se battent pas, les gangs réparent leur matériel et commercent avec les habitants. Cela leur procure un certain revenu, qu'ils peuvent dépenser en recrutements, en nouvelles armes ou encore placer sur un compte chez les marchands locaux.
 
@@ -34,7 +34,7 @@ Le joueur dont le gang a la plus forte valeur est en tête de la campagne. Ce ga
 
 Un gang ne peut pas gagner complètement la campagne, mais peut parfois être tellement supérieur aux autres que personne n'ose plus se dresser contre lui. Lorsque cela arrive, le joueur peut retirer son gang, qui s'en va alors vers des territoires plus dangereux et plus profitables, et en recruter un nouveau.
 
-***Le Sous-monde est un immense champ de ruines: la plupart des secteurs sont inexplorés quand ils ne sont pas inaccessibles. Une vaste région constitue une espèce de poche, accessible uniquement par un tunnel. Tous les autres accès à cette zone se sont effondrés. Le tunnel lui-même est très large et contient une colonie, fermée à ses deux extrémités par un mur. Cet endroit est appelé la Passe de Cul-de-Sac et le secteur situé au-delà est connu sous le nom de Cul-de-Sac.***
+***Le Sous-monde est un immense champ de ruines : la plupart des secteurs sont inexplorés quand ils ne sont pas inaccessibles. Une vaste région constitue une espèce de poche, accessible uniquement par un tunnel. Tous les autres accès à cette zone se sont effondrés. Le tunnel lui-même est très large et contient une colonie, fermée à ses deux extrémités par un mur. Cet endroit est appelé la Passe de Cul-de-Sac et le secteur situé au-delà est connu sous le nom de Cul-de-Sac.***
 
 ***Pour atteindre Cul-de-Sac, les gang doivent emprunter la passe et s'acquitter d'un droit de passage. Pour quitter le secteur, le gang doit payer un tribut encore plus lourd, calculé suivant les richesses amassées. Ceci force les gangs à traiter avec les marchands de la Passe de Cul-de-Sac plutôt qu'avec d'autres qui leur auraient probablement proposé de meilleurs prix. Comme tous les endroits de ce genre, la passe est un paradis pour les brigands et les renégats et c'est un des endroits les plus dangereux mais aussi les plus attractifs de la Ruche.***
 
@@ -70,7 +70,7 @@ Pour déterminer ce qui arrive à des guerriers hors de combat, lancez deux dés
 | 33 | **BLESSURE A LA MAIN** - Une blessure à la main occasionne la perte d'1D3 doigts. Déterminez aléatoirement la main touchée. La Capacité de Combat du guerrier est réduite de 1. Si un guerrier perd les cinq doigts d'une main, il ne peut plus l'utiliser, ne peut rien porter avec et ne peut plus utiliser d'armes nécessitant deux mains. |
 | 34-36 | **VIEILLE BLESSURE** - Le guerrier récupère mais sa blessure le fait toujours souffrir. Lancez 1D6 avant chaque partie. Sur un 1, la blessure se fait sentir et le guerrier ne peut pas prendre part à la bataille. |
 | 41-55 | **RECUPERATION TOTALE** - Le guerrier n'a été qu'assommé et il récupère complètement sans séquelle. |
-| 56 | **RANCUNE** - Bien qu'il se soit totalement remis sur le plan physique, le combattant a été secoué par son expérience et développe une profonde animosité envers le gang responsable de sa blessure. A partir de maintenant, le combattant haitles adversaires suivants (lancez 1D6) : **1-2** L'individu responsable de sa blessure (si celui-ci est inconnu, il hait à la place le chef du gang). **3-4** Le chef du gang responsable de sa blessure. **5** Le gang entier responsable de sa blessure. **6** Tous les gangs issus de la même maison que celui qui lui a infligé sa blessure. Si ce gang est issu de la même maison que vous, relancez. |
+| 56 | **RANCUNE** - Bien qu'il se soit totalement remis sur le plan physique, le combattant a été secoué par son expérience et développe une profonde animosité envers le gang responsable de sa blessure. A partir de maintenant, le combattant hait les adversaires suivants (lancez 1D6) : **1-2** L'individu responsable de sa blessure (si celui-ci est inconnu, il hait à la place le chef du gang). **3-4** Le chef du gang responsable de sa blessure. **5** Le gang entier responsable de sa blessure. **6** Tous les gangs issus de la même maison que celui qui lui a infligé sa blessure. Si ce gang est issu de la même maison que vous, relancez. |
 | 61-63 | **CAPTURE** - Le guerrier reprend conscience et constate qu'il a été capturé par le gang adverse. Les prisonniers peuvent être échangés, rançonnés ou réduits en esclavage. Si les deux gangs ont des prisonniers, ils peuvent être échangés un contre un, en commençant par ceux ayant la valeur la plus élevée. Les prisonniers restants doivent être rendus contre rançon si le joueur est prêt à payer le prix fixé par le ravisseur. Il n'y a pas de valeur fixée pour la rançon, c'est aux joueurs de décider. Les guerriers qui ne sont ni échangés ni rançonnés doivent être vendus comme esclaves aux marchands, ce qui rapporte 1D6x5 crédits au ravisseur. Les prisonniers échangés ou rançonnés conservent armes et équipement mais les ravisseurs gardent les armes et l'équipement de ceux qui sont vendus. |
 | 64 | **CICATRICES HORRIBLES** - Le guerrier récupère mais reste horriblement défiguré. Ses traits déformés inspirent la peur, comme décrit dans le chapitre Règles Avancées du livre de règles. |
 | 65 | **CICATRICES IMPRESSIONNANTES** - Le guerrier récupère mais des cicatrices témoignent de sa bravoure. Ajoutez 1 au Commandement du personnage. Ce bonus ne s'applique qu'une seule fois, d'autres cicatrices impressionnantes n'ont pas d'effet. |
@@ -173,7 +173,7 @@ Faites les jets de progression autorisés après la bataille, afin que les deux 
 
 ##### NOUVELLES COMPETENCES
 
-Il y a sept types de compétences qui ont chacun leur tableau séparé: Agilité, Combat, Férocité, Muscle, Tir, Discrétion et Techno. Si vous vous référez à ces tableaux, vous constaterez qu'ils contiennent chacun six compétences différentes.
+Il y a sept types de compétences qui ont chacun leur tableau séparé : Agilité, Combat, Férocité, Muscle, Tir, Discrétion et Techno. Si vous vous référez à ces tableaux, vous constaterez qu'ils contiennent chacun six compétences différentes.
 
 Le type de compétences qu'un guerrier peut avoir est défini par la Maison du gang et par le type du guerrier (kid, ganger, balaise ou chef). Par exemple, les kids Goliath n'ont accès qu'aux compétences de Muscle et de Férocité, les gangers Goliath peuvent prendre Muscle, Férocité et Combat. Ces restrictions sont indiquées sur les tableaux de compétences.
 
@@ -181,7 +181,7 @@ Sur un résultat de 2 ou 12, le guerrier peut ignorer les restrictions normales 
 
 Pour déterminer une nouvelle compétence, choisissez le type de compétence désirée parmi ceux disponibles, puis lancez 1D6 pour déterminer celle qui est acquise. Si vous obtenez une compétence que le guerrier possède déjà ou qu'il n'a pas le droit de prendre, vous pouvez choisir n'importe quelle autre de ce type.
 
-*Exemple : un joueur lance un 3 indiquant une nouvelle compétence pour un kid Goliath. Se référant au tableau, il constate qu'il peut choisir entre Muscle et Férocité. Il décide de prendre une compétence de Muscle puis lance 1D6 et obtient 3: Coup Fatal. Cette compétence doit être notée avec les autres détails du guerrier sur la feuille de gang.*
+*Exemple : un joueur lance un 3 indiquant une nouvelle compétence pour un kid Goliath. Se référant au tableau, il constate qu'il peut choisir entre Muscle et Férocité. Il décide de prendre une compétence de Muscle puis lance 1D6 et obtient 3 : Coup Fatal. Cette compétence doit être notée avec les autres détails du guerrier sur la feuille de gang.*
 
 ##### AUGMENTATION DE CARACTERISTIQUE
 
@@ -191,7 +191,7 @@ Cependant, les caractéristiques ne peuvent pas dépasser les limites indiquées
 
 |  | M | CC | CT | F | E | PV | I | A | Cd |
 | :--------------: | :---: | :---: | :---: | :---: | :---: | :---: |:---: | :---: | :---: |
-| Valeur Maximum | 4 | 2 | 2 | 3 | 3 | 1 | 3 | 1 | 6 |
+| Valeur Maximum | 4 | 6 | 6 | 4 | 4 | 3 | 6 | 3 | 9 |
 
 Notez les augmentations de caractéristiques pour chaque guerrier sur la feuille de gang.
 
