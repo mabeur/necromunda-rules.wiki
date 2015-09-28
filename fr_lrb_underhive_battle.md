@@ -26,7 +26,7 @@ parlé la veille ne fut retrouvé nulle part. Les gardes de la porte indiquèren
 
 ***Des Valois eux-mêmes, l'expédition ne trouva rien. Il n'y avait pas le moindre signe de combat ni d'indications sur ce qui avait pu leur arriver. Mais à l'extérieur du terrier, sur une colline à côté des pales grinçantes de la pompe à eau, il y avait trois tombes fraîchement creusées dans les cendres blanches. Celui qui avait creusé les tombes n'avait pas laissé de nom mais y avait accroché des bouts de tissu blanc portant l'image d'un serpent transpercé par une épée.***
 
-***Le terrier des Valois fut abandonné, les affaires laissées en place. Personne ne voulait toucher quoi que ce soit dans cet endroit, pas même le marchand Azzlo. Il s'agenouilla à côté du puits contenant la gelée et passa instinctivement son doigt dans la matière verte. Au moins ceci pourrait-il rapporter quelque chose! Il passa la langue sur l'épaisse gelée luisante. Il cracha et grimaça. Elle avait le goût du sang.***
+***Le terrier des Valois fut abandonné, les affaires laissées en place. Personne ne voulait toucher quoi que ce soit dans cet endroit, pas même le marchand Azzlo. Il s'agenouilla à côté du puits contenant la gelée et passa instinctivement son doigt dans la matière verte. Au moins ceci pourrait-il rapporter quelque chose ! Il passa la langue sur l'épaisse gelée luisante. Il cracha et grimaça. Elle avait le goût du sang.***
 
 ### JOUER UNE CAMPAGNE
 
@@ -34,7 +34,7 @@ Dans une partie intégrée à une campagne, vous avez deux choses de plus à fai
 
 #### SEQUENCE D'AVANT-COMBAT
 
-Appliquez la séquence suivante avant le début de chaque bataille:
+Appliquez la séquence suivante avant le début de chaque bataille :
 
 1. Le gang avec la Valeur la plus basse détermine 
 le choix du scénario en faisant un jet sur le Tableau
@@ -96,7 +96,7 @@ Les joueurs placent un élément de terrain chacun leur tour, soit une structure
 
 #### GANGS
 
-Chaque joueur lance un dé. Celui qui obtient le plus petit résultat choisit son côté de table et place tous ,ses guerriers dans un rayon de 8ps du bord de la table. Puis son adversaire se place dans un rayon de 8ps à partir du bord opposé.
+Chaque joueur lance un dé. Celui qui obtient le plus petit résultat choisit son côté de table et place tous ses guerriers dans un rayon de 8ps du bord de la table. Puis son adversaire se place dans un rayon de 8ps à partir du bord opposé.
 
 #### DEBUT DE LA PARTIE
 
@@ -181,7 +181,7 @@ Exp. | Détails
 :----: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 +D6 | **Survie :** Si le guerrier survit à la bataille, il gagne 1D6 points. Même les guerriers qui sont blessés et mis hors de combat reçoivent ces points pour leur participation.
 +1 | **Par Pion Butin :** si un guerrier porte du butin à la fin de la partie, il reçoit +1 point par pion.
-+5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige durant la bataille. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5points sont marqués dans ce cas, pas 5points par blessure.
++5 | **Par Blessure Infligée :** Un guerrier reçoit 5 points pour chaque blessure qu'il inflige durant la bataille. Notez sur la feuille de gang chaque fois que le guerrier obtient une touche et blesse sa cible. Bien qu'il soit possible d'infliger plusieurs blessures en un tir avec certaines armes, seuls 5 points sont marqués dans ce cas, pas 5points par blessure.
 +10 | **Chef du Gang Vainqueur :** Le chef du gang vainqueur marque dix points d'expérience.
 
 #### BUTIN
@@ -208,7 +208,7 @@ Le défenseur peut placer le butin où il veut sur la table, et il peut placer l
 
 #### LA MISSION
 
-L'objectif du scénario Attaque éclair est l'un de ceux ci-dessous. L'attaquant lance 1D6 pour déterminer la mission entreprise après que le terrain a été placé.
+L'objectif du scénario Attaque éclair est l'un de ceux ci-dessous. L'attaquant lance 1D6 pour déterminer la mission entreprise après que le terrain ait été placé.
 
 1D6 | Résultat
 :---: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -336,14 +336,14 @@ Jusqu'à ce que l'alarme soit donnée (voir ci-dessous), les sentinelles se dép
 
 #### ALARME
 
-*Les gangs comptent sur leurs contacts et leurs amis pour leur fournir des ressources, que ce soit sous forme d'argent, de nourriture, d'abris ou en leur échangeant ce qu'ils découvrent dans les désolations. Dans le jeu, tout cela est appelé territoires, bien que certains â€œterritoiresâ€ soient plutôt des contacts que des endroits du Sous-monde. Les territoires d'un gang sont toujours vulnérables aux attaques des autres gangs et une des façons les plus efficaces d'asphyxier un gang est de s'en prendre à ses sources de revenus.*
+*Les gangs comptent sur leurs contacts et leurs amis pour leur fournir des ressources, que ce soit sous forme d'argent, de nourriture, d'abris ou en leur échangeant ce qu'ils découvrent dans les désolations. Dans le jeu, tout cela est appelé territoires, bien que certains "territoires" soient plutôt des contacts que des endroits du Sous-monde. Les territoires d'un gang sont toujours vulnérables aux attaques des autres gangs et une des façons les plus efficaces d'asphyxier un gang est de s'en prendre à ses sources de revenus.*
 
 Jusqu'à ce que l'alarme soit donnée, les sentinelles se déplacent comme indiqué ci-dessus. De plus, leur CC est divisée par 2 (arrondissez au chiffre supérieur) et elles ne peuvent pas tirer.
 
 Après que l'alarme a été donnée, les sentinelles peuvent se déplacer et attaquer librement. De plus, le défenseur
 peut amener des renforts comme décrit ci-dessous. L'alarme peut être donnée de plusieurs façons :
 
-**Localisation :** Lancez 2D6 à la fin du tour du défenseur. Les sentinelles peuvent essayer de localiser les attaquants se trouvant dans un rayon égal au résultat du dé, tant qu'ils peuvent être vus normalement, c'est à dire se trouvent dans leur champ de vision.
+**Localisation :** Lancez 2D6 à la fin du tour du défenseur. Les sentinelles peuvent essayer de localiser les attaquants se trouvant dans un rayon égal au résultat des dés, tant qu'ils peuvent être vus normalement, c'est-à-dire se trouvant dans leur champ de vision.
 
 Les attaquants à découvert sont localisés sur un résultat de 2 ou plus sur 1D6.
 
