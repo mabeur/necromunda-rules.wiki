@@ -356,7 +356,7 @@ celles des autres et approvisionnent le gang en munitions ou en fabriquent. Les 
 
 ##### EXPLOITATION DES TERRITOIRES
 
-Chaque ganger peut exploiter les ressources d'un territoire. Le joueur choisit le territoire qu'il veut exploiter et ajoute ses ressources à la valeur totale collectée. La plupart des territoires génèrent des ressources variables: 1D6x10 ou 2D6x10 crédits. Dans ce cas, le joueur effectue le jet approprié pour déterminer la somme obtenue.
+Chaque ganger peut exploiter les ressources d'un territoire. Le joueur choisit le territoire qu'il veut exploiter et ajoute ses ressources à la valeur totale collectée. La plupart des territoires génèrent des ressources variables : 1D6x10 ou 2D6x10 crédits. Dans ce cas, le joueur effectue le jet approprié pour déterminer la somme obtenue.
 
 Quel que soit le nombre de territoires que possède un gang et le nombre de ses membres envoyés en exploitation, il ne peut pas en exploiter plus de dix. Le gang doit dépenser une partie de ses ressources en nourriture, boissons, munitions et entretien général de ses armes. Cette dépense est déterminée en comparant le total des ressources collectées avec l'effectif du gang.
 
@@ -878,8 +878,7 @@ Résultat | Conséquence
 --- | ------------------------------------------------------------------------------------------------------------
 1 | Le ratskin disparaît et n'est jamais revu.
 2-5 | Il revient sans rien signaler d'intéressant.
-6 | Le ratskin a découvert un nouveau territoire. Reportez-vous au Tableau des Territoires et générez aléatoirement un nouveau territoire. Il est ajouté à ceux déjà possédés par le gang, sauf pour les territoires Archéotechnologie et Pieds Tendres. Le ratskin considère les lieux anciens comme sacrés et ne signalera pas sa découverte. De même, s'il découvre des pieds tendres, il ne dira rien et les laissera livrés à eux-mêmes, car tel
-est le souhait de l'Esprit de la Ruche. A la place, le pisteur ratskin annonce qu'il n'a rien trouvé.
+6 | Le ratskin a découvert un nouveau territoire. Reportez-vous au Tableau des Territoires et générez aléatoirement un nouveau territoire. Il est ajouté à ceux déjà possédés par le gang, sauf pour les territoires Archéotechnologie et Pieds Tendres. Le ratskin considère les lieux anciens comme sacrés et ne signalera pas sa découverte. De même, s'il découvre des pieds tendres, il ne dira rien et les laissera livrés à eux-mêmes, car tel est le souhait de l'Esprit de la Ruche. A la place, le pisteur ratskin annonce qu'il n'a rien trouvé.
 
 ###### Résistance à la Douleur
 
